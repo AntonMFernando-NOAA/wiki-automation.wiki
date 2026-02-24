@@ -23,7 +23,7 @@ Automatically generated daily activity summaries across all AntonMFernando-NOAA 
   - Changed `HOMEgfs` references to `HOMEglobal` for consistency
 
 ### Context
-Work continues on the EE2 (Enterprise Environmental 2) compliance effort, migrating environment variables from NET-specific naming (VARgfs) to global naming (VARglobal) conventions across the global-workflow and GDASApp repositories.
+Work continues on the EE2 compliance effort, migrating environment variables from NET-specific naming (VARgfs) to global naming (VARglobal) conventions across the global-workflow and GDASApp repositories.
 
 </details>
 
