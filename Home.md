@@ -4,5 +4,6 @@ Personal activity log for work on [NOAA-EMC/global-workflow](https://github.com/
 
 ## Pages
 
-* [[Daily Updates|Daily-Updates]] — weekday-by-weekday commit, PR, and issue activity (auto-updated Mon–Fri at 06:00 UTC)
-* [[Weekly Updates|Weekly-Updates]] — weekly narrative summaries (auto-updated every Friday at 11:00 UTC)
+* [[Daily Updates|Daily-Updates]] — weekday-by-weekday commit, PR, and issue activity (auto-updated Mon–Fri at 23:59 UTC)
+* [[Weekly Updates|Weekly-Updates]] — weekly narrative summaries (auto-updated every Friday at 23:59 UTC)
+* [[Monthly Progress Reports|Monthly-Updates]] — end-of-month progress reports (auto-updated last day of each month at 23:30 UTC)
