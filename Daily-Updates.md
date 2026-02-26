@@ -1,3 +1,26 @@
+## Wednesday, February 25, 2026
+**5 commits pushed** across EMC_verif-global, global-workflow, wiki-automation.
+
+<details>
+<summary>Details</summary>
+
+### Commits
+
+**AntonMFernando-NOAA/EMC_verif-global**
+- [`d20c05d`](https://github.com/AntonMFernando-NOAA/EMC_verif-global/commit/d20c05d40988b63093d12e7f5f80fafef5f2fa44): Update HOMEverif_global path to use HOMEglobal (#216)
+
+**AntonMFernando-NOAA/global-workflow**
+- [`d7296db`](https://github.com/AntonMFernando-NOAA/global-workflow/commit/d7296db14143a5df9cf34a62be45f460ef9ff66c): Add MCP server integration instructions and update Copilot guidance (#4494)
+- [`733bbf3`](https://github.com/AntonMFernando-NOAA/global-workflow/commit/733bbf3e9c8f54c6238d94fcba4fa3c2b0fb9009): Update code owners and default assignees (#4584)
+- [`0087adf`](https://github.com/AntonMFernando-NOAA/global-workflow/commit/0087adf3fe82904804f2727cc324414d76bec965): Update GSI hash for 2m T and q ob gross check (#4581)
+
+**AntonMFernando-NOAA/wiki-automation**
+- [`fe39f53`](https://github.com/AntonMFernando-NOAA/wiki-automation/commit/fe39f53e5a6153583f4b693caf6e42733d07b0d6): Improve weekly summary: add commit themes, reviews, comments, and narrative context
+
+</details>
+
+---
+
 ## Tuesday, February 24, 2026
 - Built an automated GitHub activity tracker for AntonMFernando-NOAA, posting daily and weekly summaries to a dedicated wiki. The system migrated from global-workflow to wiki-automation, with scripts and docs for setup. Scheduling was optimized to 23:59 UTC, and summaries now include categorized commit themes, review tracking, and collaboration metrics. All runs occur on GitHub infrastructure, delivering narrative analytics without HPC usage.
 - Updated the UFS_UTILS submodule to ensure compatibility with the gfsv17 branch of the global-workflow. This change aligns the workflow with the latest utilities, supporting ongoing development and integration for the upcoming release.
