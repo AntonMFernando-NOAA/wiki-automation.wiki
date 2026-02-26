@@ -1,21 +1,30 @@
 ## Wednesday, February 25, 2026
-**5 commits pushed** across EMC_verif-global, global-workflow, wiki-automation.
+
+- Completed the EE2 environment variable rename in NOAA-EMC/EMC_verif-global by merging [PR #216](https://github.com/NOAA-EMC/EMC_verif-global/pull/216), replacing `HOMEverif_global` with `HOMEglobal` in `ush/run_verif_global_in_global_workflow.sh`. This finalizes the EE2 compliance rename in the verification component, aligning it with the global naming standards being adopted across the global-workflow ecosystem.
+- Opened [PR #1133](https://github.com/ufs-community/UFS_UTILS/pull/1133) against ufs-community/UFS_UTILS to update the gfsv17 branch for compatibility with the global-workflow gfsv17 branch. This ensures the UFS_UTILS submodule can be correctly referenced downstream and supports the upcoming GFSv17 release integration.
+- Enhanced the wiki-automation weekly summary script with commit theme categorization, pull request review tracking, issue comment counting, and richer narrative generation, improving the usefulness of automated activity reports.
 
 <details>
 <summary>Details</summary>
 
+### Pull Requests
+
+**NOAA-EMC/EMC_verif-global**
+- [#216](https://github.com/NOAA-EMC/EMC_verif-global/pull/216): Rename EE2 Environment Variables: Replace NET-Specific (VARgfs) with Global Naming — **merged**
+
+**ufs-community/UFS_UTILS**
+- [#1133](https://github.com/ufs-community/UFS_UTILS/pull/1133): Update UFS_UTILS gfsv17 Branch to Ensure Compatibility with the g-w gfsv17 Branch — **opened**
+
 ### Commits
 
-**AntonMFernando-NOAA/EMC_verif-global**
-- [`d20c05d`](https://github.com/AntonMFernando-NOAA/EMC_verif-global/commit/d20c05d40988b63093d12e7f5f80fafef5f2fa44): Update HOMEverif_global path to use HOMEglobal (#216)
-
-**AntonMFernando-NOAA/global-workflow**
-- [`d7296db`](https://github.com/AntonMFernando-NOAA/global-workflow/commit/d7296db14143a5df9cf34a62be45f460ef9ff66c): Add MCP server integration instructions and update Copilot guidance (#4494)
-- [`733bbf3`](https://github.com/AntonMFernando-NOAA/global-workflow/commit/733bbf3e9c8f54c6238d94fcba4fa3c2b0fb9009): Update code owners and default assignees (#4584)
-- [`0087adf`](https://github.com/AntonMFernando-NOAA/global-workflow/commit/0087adf3fe82904804f2727cc324414d76bec965): Update GSI hash for 2m T and q ob gross check (#4581)
+**NOAA-EMC/EMC_verif-global**
+- [`a696b88`](https://github.com/NOAA-EMC/EMC_verif-global/commit/a696b88): Update HOMEverif_global path to use HOMEglobal
 
 **AntonMFernando-NOAA/wiki-automation**
 - [`fe39f53`](https://github.com/AntonMFernando-NOAA/wiki-automation/commit/fe39f53e5a6153583f4b693caf6e42733d07b0d6): Improve weekly summary: add commit themes, reviews, comments, and narrative context
+
+### Context
+The EE2 compliance rename effort continues across the global-workflow ecosystem. With EMC_verif-global's PR #216 merged, the `HOMEverif_global` → `HOMEglobal` rename is complete in the verification component, following the work done in GDASApp on Feb 23. The new UFS_UTILS PR advances submodule compatibility for the GFSv17 release, picking up from the submodule update started on Feb 24.
 
 </details>
 
@@ -68,4 +77,3 @@ Work continues on the EE2 compliance effort, migrating environment variables fro
 </details>
 
 ---
-
