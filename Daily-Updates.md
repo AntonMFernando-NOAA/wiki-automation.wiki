@@ -1,3 +1,27 @@
+## Thursday, February 26, 2026
+**1 PR merged**: [GSI-Monitor#202](https://github.com/NOAA-EMC/GSI-Monitor/pull/202). **3 commits pushed** across GSI-Monitor, wiki-automation.
+
+<details>
+<summary>Details</summary>
+
+### Pull Requests
+
+**NOAA-EMC/GSI-Monitor**
+- [#202](https://github.com/NOAA-EMC/GSI-Monitor/pull/202): Rename EE2 Environment Variables: Replace NET-Specific (VARgfs) with Global Naming
+
+### Commits
+
+**AntonMFernando-NOAA/GSI-Monitor**
+- [`0040687`](https://github.com/AntonMFernando-NOAA/GSI-Monitor/commit/004068715e2fbffef745353416e20277c5214728): Rename EE2 Environment Variables: Replace NET-Specific (VARgfs) with Global Naming (#202)
+
+**AntonMFernando-NOAA/wiki-automation**
+- [`225e3d9`](https://github.com/AntonMFernando-NOAA/wiki-automation/commit/225e3d9f8128a7d71c05d3c158d9ca20e0bfc1c3): Add monthly progress report: script and workflow
+- [`f6fe1fd`](https://github.com/AntonMFernando-NOAA/wiki-automation/commit/f6fe1fd6d519de26c412fa7cceaa5a5755c24af7): Fix daily summary: filter commits by author, use search API for PRs/issues
+
+</details>
+
+---
+
 ## Wednesday, February 25, 2026
 
 - Completed the EE2 environment variable rename in NOAA-EMC/EMC_verif-global by merging [PR #216](https://github.com/NOAA-EMC/EMC_verif-global/pull/216), replacing `HOMEverif_global` with `HOMEglobal` in `ush/run_verif_global_in_global_workflow.sh`. This finalizes the EE2 compliance rename in the verification component, aligning it with the global naming standards being adopted across the global-workflow ecosystem.
