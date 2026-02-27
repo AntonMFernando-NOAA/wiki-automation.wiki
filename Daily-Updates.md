@@ -1,5 +1,8 @@
 ## Thursday, February 26, 2026
-**1 PR merged**: [GSI-Monitor#202](https://github.com/NOAA-EMC/GSI-Monitor/pull/202). **3 commits pushed** across GSI-Monitor, wiki-automation.
+
+- Merged [NOAA-EMC/GSI-Monitor#202](https://github.com/NOAA-EMC/GSI-Monitor/pull/202), completing the EE2 environment variable rename in GSI-Monitor by replacing NET-specific `gfs`-prefixed variables with global naming conventions. Two commits (`fd74290`, `59f4598`) updated variable references across the codebase and removed now-redundant variable definitions.
+- Fixed the daily wiki automation script to filter commits strictly by author (using the GitHub API `author` parameter), preventing upstream/fork commits from appearing as Anton's own activity. Also switched PR and issue collection to the GitHub Search API to correctly capture cross-org activity.
+- Added the monthly progress report system: `generate_monthly_summary.py` and the `monthly-wiki-update.yml` workflow, which runs on the last day of each month at 23:30 UTC and publishes a structured report to `Monthly-Updates.md`.
 
 <details>
 <summary>Details</summary>
@@ -7,16 +10,20 @@
 ### Pull Requests
 
 **NOAA-EMC/GSI-Monitor**
-- [#202](https://github.com/NOAA-EMC/GSI-Monitor/pull/202): Rename EE2 Environment Variables: Replace NET-Specific (VARgfs) with Global Naming
+- [#202](https://github.com/NOAA-EMC/GSI-Monitor/pull/202): Rename EE2 Environment Variables: Replace NET-Specific (VARgfs) with Global Naming — **merged**
 
 ### Commits
 
-**AntonMFernando-NOAA/GSI-Monitor**
-- [`0040687`](https://github.com/AntonMFernando-NOAA/GSI-Monitor/commit/004068715e2fbffef745353416e20277c5214728): Rename EE2 Environment Variables: Replace NET-Specific (VARgfs) with Global Naming (#202)
+**NOAA-EMC/GSI-Monitor**
+- [`fd74290`](https://github.com/AntonMFernando-NOAA/GSI-Monitor/commit/fd74290): update gfs->global
+- [`59f4598`](https://github.com/AntonMFernando-NOAA/GSI-Monitor/commit/59f4598): remove vars
 
 **AntonMFernando-NOAA/wiki-automation**
-- [`225e3d9`](https://github.com/AntonMFernando-NOAA/wiki-automation/commit/225e3d9f8128a7d71c05d3c158d9ca20e0bfc1c3): Add monthly progress report: script and workflow
 - [`f6fe1fd`](https://github.com/AntonMFernando-NOAA/wiki-automation/commit/f6fe1fd6d519de26c412fa7cceaa5a5755c24af7): Fix daily summary: filter commits by author, use search API for PRs/issues
+- [`225e3d9`](https://github.com/AntonMFernando-NOAA/wiki-automation/commit/225e3d9f8128a7d71c05d3c158d9ca20e0bfc1c3): Add monthly progress report: script and workflow
+
+### Context
+The EE2 compliance rename effort now covers GSI-Monitor in addition to global-workflow, GDASApp, and EMC_verif-global. The wiki automation improvements ensure future daily summaries attribute activity accurately across all organisations Anton contributes to.
 
 </details>
 
