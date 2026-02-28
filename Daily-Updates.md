@@ -1,3 +1,26 @@
+## Friday, February 27, 2026
+
+- Merged [ufs-community/UFS_UTILS#1133](https://github.com/ufs-community/UFS_UTILS/pull/1133), updating a submodule / dependency in UFS_UTILS. If there are changes to the build or source code, the tests below must be conducted. Contact a repository manager if you need assistance.
+- Committed to AntonMFernando-NOAA/wiki-automation: improved wiki/automation tooling in wiki-automation — "Rewrite daily summary: narrative bullets per activity, context section" ([`aad52e0`](https://github.com/AntonMFernando-NOAA/wiki-automation/commit/aad52e0143d92fcb5aac8d90091c96923ce9f44b)).
+
+<details>
+<summary>Details</summary>
+
+### Pull Requests
+- [#1133](https://github.com/ufs-community/UFS_UTILS/pull/1133): Update UFS_UTILS gfsv17 Branch to Ensure Compatibility with the g-w gfsv17 Branch — **merged**
+
+### Commits
+
+**AntonMFernando-NOAA/wiki-automation**
+- [`aad52e0`](https://github.com/AntonMFernando-NOAA/wiki-automation/commit/aad52e0143d92fcb5aac8d90091c96923ce9f44b): Rewrite daily summary: narrative bullets per activity, context section
+
+### Context
+Submodule and dependency updates in UFS_UTILS, wiki-automation support ongoing integration and release preparation.
+
+</details>
+
+---
+
 ## Thursday, February 26, 2026
 
 - Merged [NOAA-EMC/GSI-Monitor#202](https://github.com/NOAA-EMC/GSI-Monitor/pull/202), completing the EE2 environment variable rename in GSI-Monitor by replacing NET-specific `gfs`-prefixed variables with global naming conventions. Two commits (`fd74290`, `59f4598`) updated variable references across the codebase and removed now-redundant variable definitions.
