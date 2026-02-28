@@ -1,3 +1,72 @@
+## Week of February 23, 2026 (Week 9)
+Active development week with **16 commits** across 9 repositories (EMC_verif-global, GSI-Monitor, wiki-automation, EMC_verif-global, GDASApp, GSI-Monitor, global-workflow, wxflow, UFS_UTILS). **3 PRs merged**. **6 PRs opened**. **1 issue closed**. Collaboration: 2 PR reviews, 6 issue comments, 2 PR comments.
+
+### Work Summary
+
+**Bug Fixes**
+- wiki-automation: Fix daily summary: filter commits by author, use search API for PRs/issues
+- wiki-automation: Fix repository name: use wiki-automation instead of wiki
+
+**CI/Testing**
+- GSI-Monitor: Rename EE2 Environment Variables: Replace NET-Specific (VARgfs) with Global Naming (#202)
+- GSI-Monitor: Rename EE2 Environment Variables: Replace NET-Specific (VARgfs) with Global Naming (#202)
+
+**New Features**
+- wiki-automation: Add monthly progress report: script and workflow
+- wiki-automation: Improve weekly summary: add commit themes, reviews, comments, and narrative context
+- wiki-automation: Add weekly automation and update daily to 10 UTC
+- wiki-automation: Add comprehensive setup script with wiki migration
+
+**Other Changes**
+- wiki-automation: Rewrite daily summary: narrative bullets per activity, context section
+
+**Updates**
+- EMC_verif-global: Update HOMEverif_global path to use HOMEglobal (#216)
+- wiki-automation: Update scheduled execution time to 23:59 UTC
+- wiki-automation: Update wiki automation to run at 23:59 UTC (11:59 PM)
+- wiki-automation: Update automation schedule to 18:00 UTC (6pm)
+- wiki-automation: Update wiki automation to use wiki-automation repo wiki
+- _2 more..._
+
+### Pull Requests
+
+**Merged:**
+- [EMC_verif-global#216](https://github.com/NOAA-EMC/EMC_verif-global/pull/216): Rename EE2 Environment Variables: Replace NET-Specific (VARgfs) with Global Naming
+- [GSI-Monitor#202](https://github.com/NOAA-EMC/GSI-Monitor/pull/202): Rename EE2 Environment Variables: Replace NET-Specific (VARgfs) with Global Naming
+- [UFS_UTILS#1133](https://github.com/ufs-community/UFS_UTILS/pull/1133): Update UFS_UTILS gfsv17 Branch to Ensure Compatibility with the g-w gfsv17 Branch
+
+**Opened:**
+- [GDASApp#2073](https://github.com/NOAA-EMC/GDASApp/pull/2073): Update EE2 Environment Variables: Replace NET-Specific (VARgfs) with Global (VARglobal)
+- [global-workflow#4591](https://github.com/NOAA-EMC/global-workflow/pull/4591): Update g-w gfsv17 Branch to the Latest UFS_UTILS Submodule Update in gfsv17 Branch
+- [UFS_UTILS#1132](https://github.com/ufs-community/UFS_UTILS/pull/1132): Update EE2 Environment Variables: Replace NET-Specific (VARgfs) with Global (VARglobal)
+
+### Issues
+
+**Closed:**
+- [wxflow#67](https://github.com/NOAA-EMC/wxflow/issues/67): Add `link_skip` Method to `FileHandler` for Hybrid Linking Behavior
+
+### Collaboration Activity
+
+**Code Reviews (2):**
+- 💬 [GDASApp#2073](https://github.com/NOAA-EMC/GDASApp/pull/2073#pullrequestreview-3843701724): Update EE2 Environment Variables: Replace NET-Specific (VARgfs) with Global (VARglobal)
+- 💬 [GSI-Monitor#202](https://github.com/NOAA-EMC/GSI-Monitor/pull/202#pullrequestreview-3862838296): Rename EE2 Environment Variables: Replace NET-Specific (VARgfs) with Global Naming
+
+**Comments:** 8 (6 on issues, 2 on PRs)
+
+<details>
+<summary>Statistics</summary>
+
+- **Repositories Active**: 9
+- **Total Commits**: 16
+- **PRs**: 3 merged, 6 opened
+- **Issues**: 0 opened, 1 closed
+- **Reviews**: 2
+- **Comments**: 8
+
+</details>
+
+---
+
 # Weekly Updates
 
 Automatically maintained log of weekly activity across `NOAA-EMC/global-workflow`.
