@@ -1,3 +1,31 @@
+## Progress Report, workflow for operational GEFS
+### January 2026
+
+**Major Accomplishments**
+- **Automation / wiki tooling**: 2 PRs merged ([global-workflow#4497](https://github.com/NOAA-EMC/global-workflow/pull/4497), [global-workflow#4458](https://github.com/NOAA-EMC/global-workflow/pull/4458)); 4 commits in CommunityClassroom, global-workflow.
+- **CI / testing infrastructure**: 1 PR merged ([global-workflow#4486](https://github.com/NOAA-EMC/global-workflow/pull/4486)); 3 commits in CommunityClassroom, global-workflow.
+- **General workflow / feature development**: 2 PRs merged ([global-workflow#4392](https://github.com/NOAA-EMC/global-workflow/pull/4392), [global-workflow#4336](https://github.com/NOAA-EMC/global-workflow/pull/4336)); 5 commits in CommunityClassroom, global-workflow.
+
+**Blockers / Issues**
+- 1 PR in progress ([global-workflow#4492](https://github.com/NOAA-EMC/global-workflow/pull/4492)).
+
+<details>
+<summary>Details</summary>
+
+### Merged Pull Requests
+- [global-workflow#4497](https://github.com/NOAA-EMC/global-workflow/pull/4497): Hotfix PR: Fix Missing Cron Script Creation for Regular Crontab Title:
+- [global-workflow#4486](https://github.com/NOAA-EMC/global-workflow/pull/4486): Link `upp.fd` Before Referencing Its Files in Workflow Setup
+- [global-workflow#4458](https://github.com/NOAA-EMC/global-workflow/pull/4458): Add Email Notification System for scrontab-Launched Rocoto Workflows
+- [global-workflow#4392](https://github.com/NOAA-EMC/global-workflow/pull/4392): Replace Links with `cpfs/cpreq` in Workflow Scripts
+- [global-workflow#4336](https://github.com/NOAA-EMC/global-workflow/pull/4336): Refactor Tar Archiving Logic to Python-Based Implementation
+
+### Open Pull Requests
+- [global-workflow#4492](https://github.com/NOAA-EMC/global-workflow/pull/4492): Remove `path_exists` Calls from `stage_ic` YAMLs or Move them to `link_opt` Sections
+
+</details>
+
+---
+
 # Monthly Progress Reports
 
 Automatically generated end-of-month progress reports.
