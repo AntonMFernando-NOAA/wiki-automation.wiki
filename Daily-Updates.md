@@ -1,3 +1,20 @@
+## Tuesday, March 03, 2026
+
+- Merged [NOAA-EMC/global-workflow#4591](https://github.com/NOAA-EMC/global-workflow/pull/4591), updating a submodule / dependency in global-workflow. Any PRs not following this template will be closed.
+
+<details>
+<summary>Details</summary>
+
+### Pull Requests
+- [#4591](https://github.com/NOAA-EMC/global-workflow/pull/4591): Update g-w gfsv17 Branch to the Latest UFS_UTILS Submodule Update in gfsv17 Branch — **merged**
+
+### Context
+Submodule and dependency updates in global-workflow support ongoing integration and release preparation.
+
+</details>
+
+---
+
 ## Monday, March 02, 2026
 
 - No activity recorded.
