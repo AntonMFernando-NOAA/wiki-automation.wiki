@@ -1,3 +1,20 @@
+## Wednesday, March 04, 2026
+
+- Merged [ufs-community/UFS_UTILS#1132](https://github.com/ufs-community/UFS_UTILS/pull/1132), completing the EE2 environment variable rename in UFS_UTILS. Add any links to pending PRs that are required prior to merging this PR. - NONE.
+
+<details>
+<summary>Details</summary>
+
+### Pull Requests
+- [#1132](https://github.com/ufs-community/UFS_UTILS/pull/1132): Update EE2 Environment Variables: Replace NET-Specific (VARgfs) with Global (VARglobal) — **merged**
+
+### Context
+Work continues on the EE2 compliance effort, migrating environment variables from NET-specific naming to global standards across UFS_UTILS.
+
+</details>
+
+---
+
 ## Tuesday, March 03, 2026
 
 - Merged [NOAA-EMC/global-workflow#4591](https://github.com/NOAA-EMC/global-workflow/pull/4591), updating a submodule / dependency in global-workflow. Any PRs not following this template will be closed.
