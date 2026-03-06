@@ -1,3 +1,26 @@
+## Thursday, March 05, 2026
+
+- Merged [NOAA-EMC/GDASApp#2073](https://github.com/NOAA-EMC/GDASApp/pull/2073), completing the EE2 environment variable rename in GDASApp. Ref: [#4540](https://github.com/NOAA-EMC/global-workflow/pull/4540).
+- Committed to AntonMFernando-NOAA/GDASApp: continued EE2 environment variable rename work in GDASApp — "Update EE2 Environment Variables: Replace NET-Specific (VARgfs) with Global (VARglobal) (#2073)" ([`4273b1a`](https://github.com/AntonMFernando-NOAA/GDASApp/commit/4273b1add55068f0c6693ad3f2b001c88e64cd36)).
+
+<details>
+<summary>Details</summary>
+
+### Pull Requests
+- [#2073](https://github.com/NOAA-EMC/GDASApp/pull/2073): Update EE2 Environment Variables: Replace NET-Specific (VARgfs) with Global (VARglobal) — **merged**
+
+### Commits
+
+**AntonMFernando-NOAA/GDASApp**
+- [`4273b1a`](https://github.com/AntonMFernando-NOAA/GDASApp/commit/4273b1add55068f0c6693ad3f2b001c88e64cd36): Update EE2 Environment Variables: Replace NET-Specific (VARgfs) with Global (VARglobal) (#2073)
+
+### Context
+Work continues on the EE2 compliance effort, migrating environment variables from NET-specific naming to global standards across GDASApp.
+
+</details>
+
+---
+
 ## Wednesday, March 04, 2026
 
 - Merged [ufs-community/UFS_UTILS#1132](https://github.com/ufs-community/UFS_UTILS/pull/1132), completing the EE2 environment variable rename in UFS_UTILS. Add any links to pending PRs that are required prior to merging this PR. - NONE.
