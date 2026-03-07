@@ -1,3 +1,26 @@
+## Friday, March 06, 2026
+
+- Merged [NOAA-EMC/global-workflow#4540](https://github.com/NOAA-EMC/global-workflow/pull/4540), completing the EE2 environment variable rename in global-workflow. Any PRs not following this template will be closed.
+- Committed to AntonMFernando-NOAA/global-workflow: continued EE2 environment variable rename work in global-workflow — "Rename EE2 Environment Variables: Replace NET-Specific (VARgfs) with Global (VARglobal) Naming (#4540)" ([`202c5ff`](https://github.com/AntonMFernando-NOAA/global-workflow/commit/202c5ff929fec117bc0f9073bc7f71b241c02d8f)).
+
+<details>
+<summary>Details</summary>
+
+### Pull Requests
+- [#4540](https://github.com/NOAA-EMC/global-workflow/pull/4540): Rename EE2 Environment Variables: Replace NET-Specific (VARgfs) with Global (VARglobal) Naming — **merged**
+
+### Commits
+
+**AntonMFernando-NOAA/global-workflow**
+- [`202c5ff`](https://github.com/AntonMFernando-NOAA/global-workflow/commit/202c5ff929fec117bc0f9073bc7f71b241c02d8f): Rename EE2 Environment Variables: Replace NET-Specific (VARgfs) with Global (VARglobal) Naming (#4540)
+
+### Context
+Work continues on the EE2 compliance effort, migrating environment variables from NET-specific naming to global standards across global-workflow.
+
+</details>
+
+---
+
 ## Thursday, March 05, 2026
 
 - Merged [NOAA-EMC/GDASApp#2073](https://github.com/NOAA-EMC/GDASApp/pull/2073), completing the EE2 environment variable rename in GDASApp. Ref: [#4540](https://github.com/NOAA-EMC/global-workflow/pull/4540).
