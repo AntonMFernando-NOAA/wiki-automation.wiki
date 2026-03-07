@@ -1,3 +1,48 @@
+## Week of March 02, 2026 (Week 10)
+Active development week with **6 commits** across 6 repositories (GDASApp, UFS_UTILS, global-workflow, GDASApp, global-workflow, UFS_UTILS). **4 PRs merged**. Collaboration: 2 PR reviews, 11 issue comments, 2 PR comments.
+
+### Work Summary
+
+**CI/Testing**
+- global-workflow: Rename EE2 Environment Variables: Replace NET-Specific (VARgfs) with Global (VARglobal) Naming (#4540)
+- global-workflow: Rename EE2 Environment Variables: Replace NET-Specific (VARgfs) with Global (VARglobal) Naming (#4540)
+
+**Updates**
+- GDASApp: Update EE2 Environment Variables: Replace NET-Specific (VARgfs) with Global (VARglobal) (#2073)
+- UFS_UTILS: change gfs var -> global (#1132)
+- GDASApp: Update EE2 Environment Variables: Replace NET-Specific (VARgfs) with Global (VARglobal) (#2073)
+- UFS_UTILS: change gfs var -> global (#1132)
+
+### Pull Requests
+
+**Merged:**
+- [GDASApp#2073](https://github.com/NOAA-EMC/GDASApp/pull/2073): Update EE2 Environment Variables: Replace NET-Specific (VARgfs) with Global (VARglobal)
+- [global-workflow#4591](https://github.com/NOAA-EMC/global-workflow/pull/4591): Update g-w gfsv17 Branch to the Latest UFS_UTILS Submodule Update in gfsv17 Branch
+- [global-workflow#4540](https://github.com/NOAA-EMC/global-workflow/pull/4540): Rename EE2 Environment Variables: Replace NET-Specific (VARgfs) with Global (VARglobal) Naming
+- [UFS_UTILS#1132](https://github.com/ufs-community/UFS_UTILS/pull/1132): Update EE2 Environment Variables: Replace NET-Specific (VARgfs) with Global (VARglobal)
+
+### Collaboration Activity
+
+**Code Reviews (2):**
+- 💬 [global-workflow#4540](https://github.com/NOAA-EMC/global-workflow/pull/4540#pullrequestreview-3899255457): Rename EE2 Environment Variables: Replace NET-Specific (VARgfs) with Global (VARglobal) Naming
+- 💬 [global-workflow#4540](https://github.com/NOAA-EMC/global-workflow/pull/4540#pullrequestreview-3899951932): Rename EE2 Environment Variables: Replace NET-Specific (VARgfs) with Global (VARglobal) Naming
+
+**Comments:** 13 (11 on issues, 2 on PRs)
+
+<details>
+<summary>Statistics</summary>
+
+- **Repositories Active**: 6
+- **Total Commits**: 6
+- **PRs**: 4 merged, 0 opened
+- **Issues**: 0 opened, 0 closed
+- **Reviews**: 2
+- **Comments**: 13
+
+</details>
+
+---
+
 ## Week of February 23, 2026 (Week 9)
 Active development week with **16 commits** across 9 repositories (EMC_verif-global, GSI-Monitor, wiki-automation, EMC_verif-global, GDASApp, GSI-Monitor, global-workflow, wxflow, UFS_UTILS). **3 PRs merged**. **6 PRs opened**. **1 issue closed**. Collaboration: 2 PR reviews, 6 issue comments, 2 PR comments.
 
