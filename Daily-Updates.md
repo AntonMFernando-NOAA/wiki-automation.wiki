@@ -1,3 +1,32 @@
+## Monday, March 09, 2026
+
+- Merged [NOAA-EMC/EMC_verif-global#223](https://github.com/NOAA-EMC/EMC_verif-global/pull/223), fixing a bug in EMC_verif-global. HOTFIX: Replace All GFS Variables with Global Variables.
+- Merged [NOAA-EMC/global-workflow#4634](https://github.com/NOAA-EMC/global-workflow/pull/4634), updating a submodule / dependency in global-workflow. Any PRs not following this template will be closed.
+- Committed to AntonMFernando-NOAA/EMC_verif-global: fixed bugs in EMC_verif-global — "update FIXglobal (#223)" ([`d7991ea`](https://github.com/AntonMFernando-NOAA/EMC_verif-global/commit/d7991eae9e73845b8feea11c9173eeec3c7e08f2)).
+- Committed to AntonMFernando-NOAA/global-workflow: updated submodules / dependencies in global-workflow — "HOTFIX: Update `verif_global` Submodule to Fix GFS-to-Global Variable Conversion Bug (#4634)" ([`bbe3091`](https://github.com/AntonMFernando-NOAA/global-workflow/commit/bbe30912a27ee72fda857bcd7abeb01b7507889c)).
+
+<details>
+<summary>Details</summary>
+
+### Pull Requests
+- [#223](https://github.com/NOAA-EMC/EMC_verif-global/pull/223): HOTFIX: Replace All GFS Variables with Global Variables — **merged**
+- [#4634](https://github.com/NOAA-EMC/global-workflow/pull/4634): HOTFIX: Update `verif_global` Submodule to Fix GFS-to-Global Variable Conversion Bug — **merged**
+
+### Commits
+
+**AntonMFernando-NOAA/EMC_verif-global**
+- [`d7991ea`](https://github.com/AntonMFernando-NOAA/EMC_verif-global/commit/d7991eae9e73845b8feea11c9173eeec3c7e08f2): update FIXglobal (#223)
+
+**AntonMFernando-NOAA/global-workflow**
+- [`bbe3091`](https://github.com/AntonMFernando-NOAA/global-workflow/commit/bbe30912a27ee72fda857bcd7abeb01b7507889c): HOTFIX: Update `verif_global` Submodule to Fix GFS-to-Global Variable Conversion Bug (#4634)
+
+### Context
+Submodule and dependency updates in EMC_verif-global, global-workflow support ongoing integration and release preparation.
+
+</details>
+
+---
+
 ## Friday, March 06, 2026
 
 - Merged [NOAA-EMC/global-workflow#4540](https://github.com/NOAA-EMC/global-workflow/pull/4540), completing the EE2 environment variable rename in global-workflow. Any PRs not following this template will be closed.
