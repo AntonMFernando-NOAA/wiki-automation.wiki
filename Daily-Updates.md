@@ -1,3 +1,20 @@
+## Tuesday, March 10, 2026
+
+- Opened [NOAA-EMC/global-workflow#4638](https://github.com/NOAA-EMC/global-workflow/pull/4638) — Any PRs not following this template will be closed.
+
+<details>
+<summary>Details</summary>
+
+### Opened Pull Requests
+- [NOAA-EMC/global-workflow#4638](https://github.com/NOAA-EMC/global-workflow/pull/4638): Standard Variables Separation and Dedicated Scripts for Bash_Utils and Preamble Functions
+
+### Context
+Development activity across global-workflow.
+
+</details>
+
+---
+
 ## Monday, March 09, 2026
 
 - Merged [NOAA-EMC/EMC_verif-global#223](https://github.com/NOAA-EMC/EMC_verif-global/pull/223), fixing a bug in EMC_verif-global. HOTFIX: Replace All GFS Variables with Global Variables.
