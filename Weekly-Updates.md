@@ -1,3 +1,51 @@
+## Week of March 09, 2026 (Week 11)
+Active development week with **6 commits** across 4 repositories (EMC_verif-global, global-workflow, EMC_verif-global, global-workflow). **3 PRs merged**. **5 PRs opened**. Collaboration: 2 PR reviews, 3 issue comments, 2 PR comments.
+
+### Work Summary
+
+**Bug Fixes**
+- EMC_verif-global: update FIXglobal (#223)
+- global-workflow: HOTFIX: Update `verif_global` Submodule to Fix GFS-to-Global Variable Conversion Bug (#4634)
+- EMC_verif-global: update FIXglobal (#223)
+- global-workflow: HOTFIX: Update `verif_global` Submodule to Fix GFS-to-Global Variable Conversion Bug (#4634)
+
+**Other Changes**
+- global-workflow: Standard Variables Separation and Dedicated Scripts for Bash_Utils and Preamble Functions (#4638)
+- global-workflow: Standard Variables Separation and Dedicated Scripts for Bash_Utils and Preamble Functions (#4638)
+
+### Pull Requests
+
+**Merged:**
+- [EMC_verif-global#223](https://github.com/NOAA-EMC/EMC_verif-global/pull/223): HOTFIX: Replace All GFS Variables with Global Variables
+- [global-workflow#4638](https://github.com/NOAA-EMC/global-workflow/pull/4638): Standard Variables Separation and Dedicated Scripts for Bash_Utils and Preamble Functions
+- [global-workflow#4634](https://github.com/NOAA-EMC/global-workflow/pull/4634): HOTFIX: Update `verif_global` Submodule to Fix GFS-to-Global Variable Conversion Bug
+
+**Opened:**
+- [global-workflow#4661](https://github.com/NOAA-EMC/global-workflow/pull/4661): Convert network/global conversion scripts from Bash to Python
+- [global-workflow#4658](https://github.com/NOAA-EMC/global-workflow/pull/4658): Add GFS Low-Resolution Test Case
+
+### Collaboration Activity
+
+**Code Reviews (2):**
+- 💬 [global-workflow#4661](https://github.com/NOAA-EMC/global-workflow/pull/4661#pullrequestreview-3946887086): Convert network/global conversion scripts from Bash to Python
+- 💬 [global-workflow#4638](https://github.com/NOAA-EMC/global-workflow/pull/4638#pullrequestreview-3923735771): Standard Variables Separation and Dedicated Scripts for Bash_Utils and Preamble Functions
+
+**Comments:** 5 (3 on issues, 2 on PRs)
+
+<details>
+<summary>Statistics</summary>
+
+- **Repositories Active**: 4
+- **Total Commits**: 6
+- **PRs**: 3 merged, 5 opened
+- **Issues**: 0 opened, 0 closed
+- **Reviews**: 2
+- **Comments**: 5
+
+</details>
+
+---
+
 ## Week of March 02, 2026 (Week 10)
 Active development week with **6 commits** across 6 repositories (GDASApp, UFS_UTILS, global-workflow, GDASApp, global-workflow, UFS_UTILS). **4 PRs merged**. Collaboration: 2 PR reviews, 11 issue comments, 2 PR comments.
 
