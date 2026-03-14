@@ -1,3 +1,22 @@
+## Friday, March 13, 2026
+
+- Opened [NOAA-EMC/global-workflow#4661](https://github.com/NOAA-EMC/global-workflow/pull/4661) — Any PRs not following this template will be closed.
+- Opened [NOAA-EMC/global-workflow#4658](https://github.com/NOAA-EMC/global-workflow/pull/4658) — Any PRs not following this template will be closed.
+
+<details>
+<summary>Details</summary>
+
+### Opened Pull Requests
+- [NOAA-EMC/global-workflow#4661](https://github.com/NOAA-EMC/global-workflow/pull/4661): Convert network/global conversion scripts from Bash to Python
+- [NOAA-EMC/global-workflow#4658](https://github.com/NOAA-EMC/global-workflow/pull/4658): Add GFS Low-Resolution Test Case
+
+### Context
+CI and testing infrastructure changes in global-workflow improve build reliability and test coverage.
+
+</details>
+
+---
+
 ## Thursday, March 12, 2026
 
 - Merged [NOAA-EMC/global-workflow#4638](https://github.com/NOAA-EMC/global-workflow/pull/4638), completing work in global-workflow. Any PRs not following this template will be closed.
