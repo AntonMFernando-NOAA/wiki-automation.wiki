@@ -1,3 +1,36 @@
+## Monday, March 16, 2026
+
+- Merged [NOAA-EMC/global-workflow#4661](https://github.com/NOAA-EMC/global-workflow/pull/4661), completing work in global-workflow. Any PRs not following this template will be closed.
+- Opened [NOAA-EMC/global-workflow#4662](https://github.com/NOAA-EMC/global-workflow/pull/4662) — Any PRs not following this template will be closed.
+- Committed to AntonMFernando-NOAA/global-workflow: pushed 1 commit to global-workflow — "Convert NET/global conversion scripts from Bash to Python (#4661)" ([`5264907`](https://github.com/AntonMFernando-NOAA/global-workflow/commit/5264907fdd20977af25b2fb19b007f99a8374bf4)).
+- Opened issue [GDASApp#2092](https://github.com/NOAA-EMC/GDASApp/issues/2092): Remove Preamble Sourcing in GDAS Scripts.
+- Closed issue [GDASApp#2092](https://github.com/NOAA-EMC/GDASApp/issues/2092): Remove Preamble Sourcing in GDAS Scripts.
+
+<details>
+<summary>Details</summary>
+
+### Pull Requests
+- [#4661](https://github.com/NOAA-EMC/global-workflow/pull/4661): Convert NET/global conversion scripts from Bash to Python — **merged**
+
+### Opened Pull Requests
+- [NOAA-EMC/global-workflow#4662](https://github.com/NOAA-EMC/global-workflow/pull/4662): HOTFIX: Remove Preamble Sourcing in `gempak` Scripts
+
+### Commits
+
+**AntonMFernando-NOAA/global-workflow**
+- [`5264907`](https://github.com/AntonMFernando-NOAA/global-workflow/commit/5264907fdd20977af25b2fb19b007f99a8374bf4): Convert NET/global conversion scripts from Bash to Python (#4661)
+
+### Issues
+- Opened [GDASApp#2092](https://github.com/NOAA-EMC/GDASApp/issues/2092): Remove Preamble Sourcing in GDAS Scripts
+- Closed [GDASApp#2092](https://github.com/NOAA-EMC/GDASApp/issues/2092): Remove Preamble Sourcing in GDAS Scripts
+
+### Context
+Bug fixes applied in global-workflow.
+
+</details>
+
+---
+
 ## Friday, March 13, 2026
 
 - Opened [NOAA-EMC/global-workflow#4661](https://github.com/NOAA-EMC/global-workflow/pull/4661) — Any PRs not following this template will be closed.
