@@ -1,3 +1,30 @@
+## Tuesday, March 17, 2026
+
+- Merged [NOAA-EMC/global-workflow#4662](https://github.com/NOAA-EMC/global-workflow/pull/4662), fixing a bug in global-workflow. Any PRs not following this template will be closed.
+- Opened [NOAA-EMC/global-workflow#4664](https://github.com/NOAA-EMC/global-workflow/pull/4664) — Any PRs not following this template will be closed.
+- Committed to AntonMFernando-NOAA/global-workflow: fixed bugs in global-workflow — "HOTFIX: Remove Preamble Sourcing in `gempak` Scripts (#4662)" ([`c1f6cc5`](https://github.com/AntonMFernando-NOAA/global-workflow/commit/c1f6cc5d74b5e2c1fcced70045ff8c271c237903)).
+
+<details>
+<summary>Details</summary>
+
+### Pull Requests
+- [#4662](https://github.com/NOAA-EMC/global-workflow/pull/4662): HOTFIX: Remove Preamble Sourcing in `gempak` Scripts — **merged**
+
+### Opened Pull Requests
+- [NOAA-EMC/global-workflow#4664](https://github.com/NOAA-EMC/global-workflow/pull/4664): Eliminate Reliance on CI Platform Settings in `generate_workflows.sh` and Prioritize Hosts Configuration
+
+### Commits
+
+**AntonMFernando-NOAA/global-workflow**
+- [`c1f6cc5`](https://github.com/AntonMFernando-NOAA/global-workflow/commit/c1f6cc5d74b5e2c1fcced70045ff8c271c237903): HOTFIX: Remove Preamble Sourcing in `gempak` Scripts (#4662)
+
+### Context
+CI and testing infrastructure changes in global-workflow improve build reliability and test coverage.
+
+</details>
+
+---
+
 ## Monday, March 16, 2026
 
 - Merged [NOAA-EMC/global-workflow#4661](https://github.com/NOAA-EMC/global-workflow/pull/4661), completing work in global-workflow. Any PRs not following this template will be closed.
