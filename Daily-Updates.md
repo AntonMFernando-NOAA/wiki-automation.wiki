@@ -1,3 +1,9 @@
+## Wednesday, March 18, 2026
+
+- No activity recorded.
+
+---
+
 ## Tuesday, March 17, 2026
 
 - Merged [NOAA-EMC/global-workflow#4662](https://github.com/NOAA-EMC/global-workflow/pull/4662), fixing a bug in global-workflow. Any PRs not following this template will be closed.
