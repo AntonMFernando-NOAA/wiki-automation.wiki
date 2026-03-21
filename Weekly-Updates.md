@@ -1,3 +1,54 @@
+## Week of March 16, 2026 (Week 12)
+Active development week with **4 commits** across 3 repositories (global-workflow, GDASApp, global-workflow). **2 PRs merged**. **1 issue opened**. **1 issue closed**. Collaboration: 1 PR review, 3 issue comments.
+
+### Work Summary
+
+**Bug Fixes**
+- global-workflow: HOTFIX: Remove Preamble Sourcing in `gempak` Scripts (#4662)
+- global-workflow: HOTFIX: Remove Preamble Sourcing in `gempak` Scripts (#4662)
+
+**Other Changes**
+- global-workflow: Convert NET/global conversion scripts from Bash to Python (#4661)
+- global-workflow: Convert NET/global conversion scripts from Bash to Python (#4661)
+
+### Pull Requests
+
+**Merged:**
+- [global-workflow#4662](https://github.com/NOAA-EMC/global-workflow/pull/4662): HOTFIX: Remove Preamble Sourcing in `gempak` Scripts
+- [global-workflow#4661](https://github.com/NOAA-EMC/global-workflow/pull/4661): Convert NET/global conversion scripts from Bash to Python
+
+**Opened:**
+- [global-workflow#4664](https://github.com/NOAA-EMC/global-workflow/pull/4664): Eliminate Reliance on CI Platform Settings in `generate_workflows.sh` and Prioritize Hosts Configuration
+
+### Issues
+
+**Opened:**
+- [GDASApp#2092](https://github.com/NOAA-EMC/GDASApp/issues/2092): Remove Preamble Sourcing in GDAS Scripts
+
+**Closed:**
+- [GDASApp#2092](https://github.com/NOAA-EMC/GDASApp/issues/2092): Remove Preamble Sourcing in GDAS Scripts
+
+### Collaboration Activity
+
+**Code Reviews (1):**
+- ✅ [GDASApp#2093](https://github.com/NOAA-EMC/GDASApp/pull/2093#pullrequestreview-3955320614): Remove preamble.sh sourcing from GDAS scripts
+
+**Comments:** 3 (3 on issues, 0 on PRs)
+
+<details>
+<summary>Statistics</summary>
+
+- **Repositories Active**: 3
+- **Total Commits**: 4
+- **PRs**: 2 merged, 2 opened
+- **Issues**: 1 opened, 1 closed
+- **Reviews**: 1
+- **Comments**: 3
+
+</details>
+
+---
+
 ## Week of March 09, 2026 (Week 11)
 Active development week with **6 commits** across 4 repositories (EMC_verif-global, global-workflow, EMC_verif-global, global-workflow). **3 PRs merged**. **5 PRs opened**. Collaboration: 2 PR reviews, 3 issue comments, 2 PR comments.
 
