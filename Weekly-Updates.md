@@ -1,3 +1,16 @@
+## Week of March 23–27, 2026
+_Automatically maintained log of weekly activity across NOAA-EMC/global-workflow._
+
+### 🔀 Pull Requests
+| # | Repository | Title | Status |
+|---|------------|-------|--------|
+| [#4664](https://github.com/NOAA-EMC/global-workflow/pull/4664) | global-workflow | Eliminate Reliance on CI Platform Settings in `generate_workflows.sh` and Prioritize Hosts Configuration | 🟢 Open |
+| [#4658](https://github.com/NOAA-EMC/global-workflow/pull/4658) | global-workflow | Add GFS Low-Resolution Test Case | 🟢 Open |
+
+### 💾 Work Summary
+During the week of March 23–March 27, 2026, the developer focused on enhancing the global workflow by addressing configuration dependencies in the `generate_workflows.sh` script, as outlined in PR #4664. This effort aims to eliminate reliance on CI platform settings and prioritize hosts configuration for improved flexibility. Additionally, PR #4658 was opened to introduce a low-resolution test case for the GFS, contributing to the robustness of the testing framework. The developer also worked on rewriting summaries for pull request tables and LLM narratives, streamlining documentation and improving clarity.
+
+---
 ## Week of March 16, 2026 (Week 12)
 Active development week with **4 commits** across 3 repositories (global-workflow, GDASApp, global-workflow). **2 PRs merged**. **1 issue opened**. **1 issue closed**. Collaboration: 1 PR review, 3 issue comments.
 
