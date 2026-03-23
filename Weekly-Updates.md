@@ -1,90 +1,152 @@
 # Weekly Updates
 
-Automatically maintained log of weekly activity across NOAA-EMC/global-workflow.
+Weekly summaries of commits, pull requests, and issues by AntonMFernando-NOAA.
 
 ---
 
-## Week of March 23–27, 2026
-_Automatically maintained log of weekly activity across NOAA-EMC/global-workflow._
+## Week of Mar 16 – Mar 20, 2026
 
-### 🔀 Pull Requests
-| # | Repository | Title | Status |
-|---|------------|-------|--------|
-| [#4664](https://github.com/NOAA-EMC/global-workflow/pull/4664) | global-workflow | Eliminate Reliance on CI Platform Settings in `generate_workflows.sh` and Prioritize Hosts Configuration | 🟢 Open |
-| [#4658](https://github.com/NOAA-EMC/global-workflow/pull/4658) | global-workflow | Add GFS Low-Resolution Test Case | 🟢 Open |
+- Merged 2 pull requests: [global-workflow#4662](https://github.com/NOAA-EMC/global-workflow/pull/4662), [global-workflow#4661](https://github.com/NOAA-EMC/global-workflow/pull/4661)
+- Opened 1 pull request: [global-workflow#4664](https://github.com/NOAA-EMC/global-workflow/pull/4664)
+- Commits across **global-workflow** (2 commits)
 
-### 💾 Work Summary
-During the week of March 23–27, 2026, the developer focused on enhancing the global workflow by addressing configuration dependencies and adding test cases. The open pull request #4664 aims to eliminate reliance on CI platform settings in the `generate_workflows.sh` script, emphasizing a more robust hosts configuration. Additionally, pull request #4658 introduces a low-resolution test case for GFS, contributing to the overall testing framework. These efforts reflect a commitment to improving workflow reliability and testing capabilities.
+_The week's focus was on EE2 compliance work — migrating environment variables from NET-specific to global naming conventions._
 
----
+<details>
+<summary>Details</summary>
 
-## Week of March 16–20, 2026
-_Automatically maintained log of weekly activity across NOAA-EMC/global-workflow._
+### Merged Pull Requests
 
-### 🔀 Pull Requests
-| # | Repository | Title | Status |
-|---|------------|-------|--------|
-| [#4662](https://github.com/NOAA-EMC/global-workflow/pull/4662) | global-workflow | HOTFIX: Remove Preamble Sourcing in `gempak` Scripts | 🟣 Merged |
-| [#4661](https://github.com/NOAA-EMC/global-workflow/pull/4661) | global-workflow | Convert NET/global conversion scripts from Bash to Python | 🟣 Merged |
+- [#4662](https://github.com/NOAA-EMC/global-workflow/pull/4662) **global-workflow**: HOTFIX: Remove Preamble Sourcing in `gempak` Scripts
+- [#4661](https://github.com/NOAA-EMC/global-workflow/pull/4661) **global-workflow**: Convert NET/global conversion scripts from Bash to Python
 
-### 💾 Work Summary
-During the week of March 16–20, 2026, the developer focused on enhancing the global workflow by merging two significant pull requests. The first, a hotfix, addressed issues related to preamble sourcing in `gempak` scripts, ensuring cleaner execution. The second pull request transitioned NET/global conversion scripts from Bash to Python, aiming to improve maintainability and performance. These updates reflect a commitment to refining the codebase and adopting more efficient programming practices.
+### Opened Pull Requests
 
----
+- [#4664](https://github.com/NOAA-EMC/global-workflow/pull/4664) **global-workflow**: Eliminate Reliance on CI Platform Settings in `generate_workflows.sh` and Prioritize Hosts Configuration
 
-## Week of March 09–13, 2026
-_Automatically maintained log of weekly activity across NOAA-EMC/global-workflow._
+### Commits
 
-### 🔀 Pull Requests
-| # | Repository | Title | Status |
-|---|------------|-------|--------|
-| [#4638](https://github.com/NOAA-EMC/global-workflow/pull/4638) | global-workflow | Standard Variables Separation and Dedicated Scripts for Bash_Utils and Preamble Functions | 🟣 Merged |
-| [#4634](https://github.com/NOAA-EMC/global-workflow/pull/4634) | global-workflow | HOTFIX: Update `verif_global` Submodule to Fix GFS-to-Global Variable Conversion Bug | 🟣 Merged |
-| [#223](https://github.com/NOAA-EMC/EMC_verif-global/pull/223) | EMC_verif-global | HOTFIX: Replace All GFS Variables with Global Variables | 🟣 Merged |
+**global-workflow**
+- [`c1f6cc5`](https://github.com/AntonMFernando-NOAA/global-workflow/commit/c1f6cc5d74b5e2c1fcced70045ff8c271c237903): HOTFIX: Remove Preamble Sourcing in `gempak` Scripts (#4662)
+- [`5264907`](https://github.com/AntonMFernando-NOAA/global-workflow/commit/5264907fdd20977af25b2fb19b007f99a8374bf4): Convert NET/global conversion scripts from Bash to Python (#4661)
 
-### 💾 Work Summary
-During the week of March 09–March 13, 2026, the developer focused on enhancing the global workflow by merging three significant pull requests. The first two PRs addressed critical updates, including the separation of standard variables and a hotfix for the `verif_global` submodule to resolve a bug in GFS-to-global variable conversion. Additionally, a hotfix was implemented in the EMC_verif-global repository to ensure all GFS variables were correctly replaced with their global counterparts, correcting an oversight from a previous update. This activity underscores a commitment to improving code reliability and maintaining consistency across variable usage in the project.
+</details>
 
 ---
 
-## Week of March 02–06, 2026
-_Automatically maintained log of weekly activity across NOAA-EMC/global-workflow._
+## Week of Mar 9 – Mar 13, 2026
 
-### 🔀 Pull Requests
-| # | Repository | Title | Status |
-|---|------------|-------|--------|
-| [#4591](https://github.com/NOAA-EMC/global-workflow/pull/4591) | global-workflow | Update g-w gfsv17 Branch to the Latest UFS_UTILS Submodule Update in gfsv17 Branch | 🟣 Merged |
-| [#2073](https://github.com/NOAA-EMC/GDASApp/pull/2073) | GDASApp | Update EE2 Environment Variables: Replace NET-Specific (VARgfs) with Global (VARglobal) | 🟣 Merged |
-| [#1132](https://github.com/ufs-community/UFS_UTILS/pull/1132) | UFS_UTILS | Update EE2 Environment Variables: Replace NET-Specific (VARgfs) with Global (VARglobal) | 🟣 Merged |
-| [#4540](https://github.com/NOAA-EMC/global-workflow/pull/4540) | global-workflow | Rename EE2 Environment Variables: Replace NET-Specific (VARgfs) with Global (VARglobal) Naming | 🟣 Merged |
+- Merged 3 pull requests: [global-workflow#4638](https://github.com/NOAA-EMC/global-workflow/pull/4638), [global-workflow#4634](https://github.com/NOAA-EMC/global-workflow/pull/4634), [EMC_verif-global#223](https://github.com/NOAA-EMC/EMC_verif-global/pull/223)
+- Opened 2 pull requests: [global-workflow#4661](https://github.com/NOAA-EMC/global-workflow/pull/4661), [global-workflow#4658](https://github.com/NOAA-EMC/global-workflow/pull/4658)
+- Commits across **EMC_verif-global** (1 commit), **global-workflow** (2 commits)
 
-### 💾 Work Summary
-During the week of March 02–March 06, 2026, the developer focused on enhancing the EE2 global workflow across multiple repositories. Key contributions included merging pull requests that updated environment variables from NET-specific to global naming conventions in both GDASApp and UFS_UTILS, ensuring consistency in script naming and functionality. Additionally, the developer updated the g-w gfsv17 branch to incorporate the latest UFS_UTILS submodule changes, aligning with the overall goal of streamlining workflows and improving code maintainability.
+_The week's focus was on EE2 compliance work — migrating environment variables from NET-specific to global naming conventions._
+
+<details>
+<summary>Details</summary>
+
+### Merged Pull Requests
+
+- [#4638](https://github.com/NOAA-EMC/global-workflow/pull/4638) **global-workflow**: Standard Variables Separation and Dedicated Scripts for Bash_Utils and Preamble Functions
+- [#4634](https://github.com/NOAA-EMC/global-workflow/pull/4634) **global-workflow**: HOTFIX: Update `verif_global` Submodule to Fix GFS-to-Global Variable Conversion Bug
+- [#223](https://github.com/NOAA-EMC/EMC_verif-global/pull/223) **EMC_verif-global**: HOTFIX: Replace All GFS Variables with Global Variables
+
+### Opened Pull Requests
+
+- [#4661](https://github.com/NOAA-EMC/global-workflow/pull/4661) **global-workflow**: Convert NET/global conversion scripts from Bash to Python
+- [#4658](https://github.com/NOAA-EMC/global-workflow/pull/4658) **global-workflow**: Add GFS Low-Resolution Test Case
+
+### Commits
+
+**EMC_verif-global**
+- [`d7991ea`](https://github.com/AntonMFernando-NOAA/EMC_verif-global/commit/d7991eae9e73845b8feea11c9173eeec3c7e08f2): update FIXglobal (#223)
+
+**global-workflow**
+- [`76dea63`](https://github.com/AntonMFernando-NOAA/global-workflow/commit/76dea6326568a9dc984c3bbd68ff0ea78762d823): Standard Variables Separation and Dedicated Scripts for Bash_Utils and Preamble Functions (#4638)
+- [`bbe3091`](https://github.com/AntonMFernando-NOAA/global-workflow/commit/bbe30912a27ee72fda857bcd7abeb01b7507889c): HOTFIX: Update `verif_global` Submodule to Fix GFS-to-Global Variable Conversion Bug (#4634)
+
+</details>
+
+---
+
+## Week of Mar 2 – Mar 6, 2026
+
+- Merged 4 pull requests: [global-workflow#4591](https://github.com/NOAA-EMC/global-workflow/pull/4591), [GDASApp#2073](https://github.com/NOAA-EMC/GDASApp/pull/2073), [UFS_UTILS#1132](https://github.com/ufs-community/UFS_UTILS/pull/1132), [global-workflow#4540](https://github.com/NOAA-EMC/global-workflow/pull/4540)
+- Commits across **GDASApp** (1 commit), **UFS_UTILS** (1 commit), **global-workflow** (1 commit)
+
+_The week's focus was on EE2 compliance work — migrating environment variables from NET-specific to global naming conventions._
+
+<details>
+<summary>Details</summary>
+
+### Merged Pull Requests
+
+- [#4591](https://github.com/NOAA-EMC/global-workflow/pull/4591) **global-workflow**: Update g-w gfsv17 Branch to the Latest UFS_UTILS Submodule Update in gfsv17 Branch
+- [#2073](https://github.com/NOAA-EMC/GDASApp/pull/2073) **GDASApp**: Update EE2 Environment Variables: Replace NET-Specific (VARgfs) with Global (VARglobal)
+- [#1132](https://github.com/ufs-community/UFS_UTILS/pull/1132) **UFS_UTILS**: Update EE2 Environment Variables: Replace NET-Specific (VARgfs) with Global (VARglobal)
+- [#4540](https://github.com/NOAA-EMC/global-workflow/pull/4540) **global-workflow**: Rename EE2 Environment Variables: Replace NET-Specific (VARgfs) with Global (VARglobal) Naming
+
+### Commits
+
+**GDASApp**
+- [`4273b1a`](https://github.com/AntonMFernando-NOAA/GDASApp/commit/4273b1add55068f0c6693ad3f2b001c88e64cd36): Update EE2 Environment Variables: Replace NET-Specific (VARgfs) with Global (VARglobal) (#2073)
+
+**UFS_UTILS**
+- [`a5001f9`](https://github.com/AntonMFernando-NOAA/UFS_UTILS/commit/a5001f9574e21e6c0dc6432cb635d2c779bc0422): change gfs var -> global (#1132)
+
+**global-workflow**
+- [`202c5ff`](https://github.com/AntonMFernando-NOAA/global-workflow/commit/202c5ff929fec117bc0f9073bc7f71b241c02d8f): Rename EE2 Environment Variables: Replace NET-Specific (VARgfs) with Global (VARglobal) Naming (#4540)
+
+</details>
 
 ---
 
-## Week of February 23–27, 2026
-_Automatically maintained log of weekly activity across NOAA-EMC/global-workflow._
+## Week of Feb 23 – Feb 27, 2026
 
-### 🔀 Pull Requests
-| # | Repository | Title | Status |
-|---|------------|-------|--------|
-| [#1133](https://github.com/ufs-community/UFS_UTILS/pull/1133) | UFS_UTILS | Update UFS_UTILS gfsv17 Branch to Ensure Compatibility with the g-w gfsv17 Branch | 🟣 Merged |
-| [#216](https://github.com/NOAA-EMC/EMC_verif-global/pull/216) | EMC_verif-global | Rename EE2 Environment Variables: Replace NET-Specific (VARgfs) with Global Naming | 🟣 Merged |
-| [#202](https://github.com/NOAA-EMC/GSI-Monitor/pull/202) | GSI-Monitor | Rename EE2 Environment Variables: Replace NET-Specific (VARgfs) with Global Naming | 🟣 Merged |
+- Merged 3 pull requests: [UFS_UTILS#1133](https://github.com/ufs-community/UFS_UTILS/pull/1133), [EMC_verif-global#216](https://github.com/NOAA-EMC/EMC_verif-global/pull/216), [GSI-Monitor#202](https://github.com/NOAA-EMC/GSI-Monitor/pull/202)
+- Opened 3 pull requests: [global-workflow#4591](https://github.com/NOAA-EMC/global-workflow/pull/4591), [GDASApp#2073](https://github.com/NOAA-EMC/GDASApp/pull/2073), [UFS_UTILS#1132](https://github.com/ufs-community/UFS_UTILS/pull/1132)
+- Commits across **EMC_verif-global** (1 commit), **GSI-Monitor** (1 commit), **wiki-automation** (12 commits)
 
-### 💾 Work Summary
-During the week of February 23–27, 2026, significant progress was made in enhancing compatibility across various projects. The developer merged three pull requests aimed at standardizing environment variable naming conventions to align with the EE2 global workflow, impacting both the EMC_verif-global and GSI-monitor projects. Additionally, an update to the UFS_UTILS submodule was completed to ensure its compatibility with the g-w gfsv17 branch. These changes reflect a focused effort to streamline workflows and improve integration across the codebase.
+_The week's focus was on EE2 compliance work — migrating environment variables from NET-specific to global naming conventions._
+
+<details>
+<summary>Details</summary>
+
+### Merged Pull Requests
+
+- [#1133](https://github.com/ufs-community/UFS_UTILS/pull/1133) **UFS_UTILS**: Update UFS_UTILS gfsv17 Branch to Ensure Compatibility with the g-w gfsv17 Branch
+- [#216](https://github.com/NOAA-EMC/EMC_verif-global/pull/216) **EMC_verif-global**: Rename EE2 Environment Variables: Replace NET-Specific (VARgfs) with Global Naming
+- [#202](https://github.com/NOAA-EMC/GSI-Monitor/pull/202) **GSI-Monitor**: Rename EE2 Environment Variables: Replace NET-Specific (VARgfs) with Global Naming
+
+### Opened Pull Requests
+
+- [#4591](https://github.com/NOAA-EMC/global-workflow/pull/4591) **global-workflow**: Update g-w gfsv17 Branch to the Latest UFS_UTILS Submodule Update in gfsv17 Branch
+- [#2073](https://github.com/NOAA-EMC/GDASApp/pull/2073) **GDASApp**: Update EE2 Environment Variables: Replace NET-Specific (VARgfs) with Global (VARglobal)
+- [#1132](https://github.com/ufs-community/UFS_UTILS/pull/1132) **UFS_UTILS**: Update EE2 Environment Variables: Replace NET-Specific (VARgfs) with Global (VARglobal)
+
+### Commits
+
+**EMC_verif-global**
+- [`d20c05d`](https://github.com/AntonMFernando-NOAA/EMC_verif-global/commit/d20c05d40988b63093d12e7f5f80fafef5f2fa44): Update HOMEverif_global path to use HOMEglobal (#216)
+
+**GSI-Monitor**
+- [`0040687`](https://github.com/AntonMFernando-NOAA/GSI-Monitor/commit/004068715e2fbffef745353416e20277c5214728): Rename EE2 Environment Variables: Replace NET-Specific (VARgfs) with Global Naming (#202)
+
+**wiki-automation**
+- [`aad52e0`](https://github.com/AntonMFernando-NOAA/wiki-automation/commit/aad52e0143d92fcb5aac8d90091c96923ce9f44b): Rewrite daily summary: narrative bullets per activity, context section
+- [`225e3d9`](https://github.com/AntonMFernando-NOAA/wiki-automation/commit/225e3d9f8128a7d71c05d3c158d9ca20e0bfc1c3): Add monthly progress report: script and workflow
+- [`f6fe1fd`](https://github.com/AntonMFernando-NOAA/wiki-automation/commit/f6fe1fd6d519de26c412fa7cceaa5a5755c24af7): Fix daily summary: filter commits by author, use search API for PRs/issues
+- [`fe39f53`](https://github.com/AntonMFernando-NOAA/wiki-automation/commit/fe39f53e5a6153583f4b693caf6e42733d07b0d6): Improve weekly summary: add commit themes, reviews, comments, and narrative context
+- [`d28afc3`](https://github.com/AntonMFernando-NOAA/wiki-automation/commit/d28afc373b74c07a39adcbdfd82226d0bd6c858d): Update scheduled execution time to 23:59 UTC
+- [`fa84efb`](https://github.com/AntonMFernando-NOAA/wiki-automation/commit/fa84efbcebb8a4c530ca36164afeb1412b2e82b4): Update wiki automation to run at 23:59 UTC (11:59 PM)
+- [`3a25784`](https://github.com/AntonMFernando-NOAA/wiki-automation/commit/3a257841e3ed6fa435f6ca91ad85821952c4412b): Update automation schedule to 18:00 UTC (6pm)
+- [`3b36f2c`](https://github.com/AntonMFernando-NOAA/wiki-automation/commit/3b36f2cae0dd454120685f2f7b43a3aaa4c1c6ff): Add weekly automation and update daily to 10 UTC
+- [`da29b99`](https://github.com/AntonMFernando-NOAA/wiki-automation/commit/da29b99e10cb98f3cef9275f52c4c5561699d3a9): Fix repository name: use wiki-automation instead of wiki
+- [`87b62fa`](https://github.com/AntonMFernando-NOAA/wiki-automation/commit/87b62fa9b2f6a031379828c7c4c1726cd8faed12): Add comprehensive setup script with wiki migration
+- [`d59f3c9`](https://github.com/AntonMFernando-NOAA/wiki-automation/commit/d59f3c9ccd40314a7abe4b946a2a2999be0b1eda): Update wiki automation to use wiki-automation repo wiki
+- [`c0b8d5a`](https://github.com/AntonMFernando-NOAA/wiki-automation/commit/c0b8d5a7a1d6b26dcb10d6edf3fea17ba3a6417f): Initial commit: Automated wiki updates for all AntonMFernando-NOAA repos
+
+</details>
 
 ---
 
-## Week of February 16–20, 2026
-_Automatically maintained log of weekly activity across NOAA-EMC/global-workflow._
-
-### 🔀 Pull Requests
-_No pull request activity._
-
-### 💾 Work Summary
-No pull request activity was recorded for the week of February 16–February 20, 2026.
-
----
