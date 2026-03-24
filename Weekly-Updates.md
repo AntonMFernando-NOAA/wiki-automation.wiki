@@ -4,22 +4,6 @@ Automatically maintained log of weekly activity across NOAA-EMC/global-workflow.
 
 ---
 
-## Week of March 23–27, 2026
-_Automatically maintained log of weekly activity._
-
-### 🔀 Pull Requests
-_No pull request activity._
-
-### 💻 Commits
-
-**wiki-automation**
-- [`820e24e`](https://github.com/AntonMFernando-NOAA/wiki-automation/commit/820e24e83314b58da632741cfe4f4506a7247738): Rewrite summaries: PR tables + LLM narrative, remove commit-message lists
-
-### 💾 Work Summary
-During the week of March 23–27, 2026, the developer committed to **wiki-automation**: Rewrite summaries: PR tables + LLM narrative, remove commit-message lists.
-
----
-
 ## Week of March 16–20, 2026
 _Automatically maintained log of weekly activity._
 
