@@ -1,3 +1,38 @@
+## Progress Report, workflow for operational GEFS
+### March 2026
+
+**Major Accomplishments**
+- **Automation / wiki tooling**: 4 commits in wiki-automation.
+- **Bug fixes**: 1 PR merged ([EMC_verif-global#223](https://github.com/NOAA-EMC/EMC_verif-global/pull/223)); 2 commits in EMC_verif-global, wiki-automation.
+- **CI / testing infrastructure**: 1 PR merged ([global-workflow#4662](https://github.com/NOAA-EMC/global-workflow/pull/4662)); 1 commit in global-workflow.
+- **Documentation / code owners**: 1 commit in wiki-automation.
+- **EE2 compliance / environment variable rename**: 3 PRs merged ([GDASApp#2073](https://github.com/NOAA-EMC/GDASApp/pull/2073), [UFS_UTILS#1132](https://github.com/ufs-community/UFS_UTILS/pull/1132), [global-workflow#4540](https://github.com/NOAA-EMC/global-workflow/pull/4540)); 2 commits in GDASApp, global-workflow.
+
+**Blockers / Issues**
+- 2 PRs pending review/merge ([global-workflow#4664](https://github.com/NOAA-EMC/global-workflow/pull/4664), [global-workflow#4658](https://github.com/NOAA-EMC/global-workflow/pull/4658)).
+
+<details>
+<summary>Details</summary>
+
+### Merged Pull Requests
+- [global-workflow#4662](https://github.com/NOAA-EMC/global-workflow/pull/4662): HOTFIX: Remove Preamble Sourcing in `gempak` Scripts
+- [global-workflow#4661](https://github.com/NOAA-EMC/global-workflow/pull/4661): Convert NET/global conversion scripts from Bash to Python
+- [global-workflow#4638](https://github.com/NOAA-EMC/global-workflow/pull/4638): Standard Variables Separation and Dedicated Scripts for Bash_Utils and Preamble Functions
+- [global-workflow#4634](https://github.com/NOAA-EMC/global-workflow/pull/4634): HOTFIX: Update `verif_global` Submodule to Fix GFS-to-Global Variable Conversion Bug
+- [EMC_verif-global#223](https://github.com/NOAA-EMC/EMC_verif-global/pull/223): HOTFIX: Replace All GFS Variables with Global Variables
+- [global-workflow#4591](https://github.com/NOAA-EMC/global-workflow/pull/4591): Update g-w gfsv17 Branch to the Latest UFS_UTILS Submodule Update in gfsv17 Branch
+- [GDASApp#2073](https://github.com/NOAA-EMC/GDASApp/pull/2073): Update EE2 Environment Variables: Replace NET-Specific (VARgfs) with Global (VARglobal)
+- [UFS_UTILS#1132](https://github.com/ufs-community/UFS_UTILS/pull/1132): Update EE2 Environment Variables: Replace NET-Specific (VARgfs) with Global (VARglobal)
+- [global-workflow#4540](https://github.com/NOAA-EMC/global-workflow/pull/4540): Rename EE2 Environment Variables: Replace NET-Specific (VARgfs) with Global (VARglobal) Naming
+
+### Open Pull Requests
+- [global-workflow#4664](https://github.com/NOAA-EMC/global-workflow/pull/4664): Eliminate Reliance on CI Platform Settings in `generate_workflows.sh` and Prioritize Hosts Configuration
+- [global-workflow#4658](https://github.com/NOAA-EMC/global-workflow/pull/4658): Add GFS Low-Resolution Test Case
+
+</details>
+
+---
+
 # Monthly Progress Reports
 
 Monthly summaries of work by AntonMFernando-NOAA.
