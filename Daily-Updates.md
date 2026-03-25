@@ -4,21 +4,6 @@ _Monday_
 ### 🔀 Pull Requests
 | # | Repository | Title | Status |
 |---|------------|-------|--------|
-| [#4658](https://github.com/NOAA-EMC/global-workflow/pull/4658) | global-workflow | Add GFS Low-Resolution Test Case | 🟢 Open |
-
-### 🐛 Issues
-_No issue activity for this date._
-
-### 💾 Work Summary
-On March 23, 2026, development focused on enhancing the global workflow by opening PR #4658, which introduces a low-resolution test case for the GFS model. Additionally, the commit activity involved rewriting summaries for pull request tables and the LLM narrative, streamlining the documentation process by removing unnecessary commit-message lists.
-
----
-## March 23, 2026
-_Monday_
-
-### 🔀 Pull Requests
-| # | Repository | Title | Status |
-|---|------------|-------|--------|
 | [#4664](https://github.com/NOAA-EMC/global-workflow/pull/4664) | global-workflow | Eliminate Reliance on CI Platform Settings in `generate_workflows.sh` and Prioritize Hosts Configuration | 🟢 Open |
 | [#4658](https://github.com/NOAA-EMC/global-workflow/pull/4658) | global-workflow | Add GFS Low-Resolution Test Case | 🟢 Open |
 
