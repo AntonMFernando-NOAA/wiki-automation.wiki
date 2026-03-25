@@ -1,3 +1,18 @@
+## March 24, 2026
+_Tuesday_
+
+### 🔀 Pull Requests
+| # | Repository | Title | Status |
+|---|------------|-------|--------|
+| [#4664](https://github.com/NOAA-EMC/global-workflow/pull/4664) | global-workflow | Eliminate Reliance on CI Platform Settings in `generate_workflows.sh` and Prioritize Hosts Configuration | 🟢 Open |
+
+### 🐛 Issues
+_No issue activity for this date._
+
+### 💾 Work Summary
+Pull request activity centred on: Eliminate Reliance on CI Platform Settings in `generate_workflows.sh` . Commit work included: Fix links for Daily, Weekly, and Monthly updates; update monthly summary; update monthly updates; update readme.md.
+
+---
 ## March 23, 2026
 _Monday_
 
