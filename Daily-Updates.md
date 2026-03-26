@@ -23,15 +23,13 @@ Today, I focused on refining our workflows by adjusting the schedule from 19:59 
 _Tuesday_
 
 ### 🔀 Pull Requests
-| # | Repository | Title | Status |
-|---|------------|-------|--------|
-| [#4664](https://github.com/NOAA-EMC/global-workflow/pull/4664) | global-workflow | Eliminate Reliance on CI Platform Settings in `generate_workflows.sh` and Prioritize Hosts Configuration | 🟢 Open |
+_No pull request activity for this date._
 
 ### 🐛 Issues
 _No issue activity for this date._
 
 ### 💾 Work Summary
-Pull request activity centred on: Eliminate Reliance on CI Platform Settings in `generate_workflows.sh` . Commit work included: Fix links for Daily, Weekly, and Monthly updates; update monthly summary; update monthly updates; update readme.md.
+Today, I focused on refining the documentation and updating the scheduling for the GitHub Activity Wiki Automation and Daily Wiki Update Automation. I revised the README files to clarify the usage and fixed the hardcoded schedule times, ensuring everything is set to 19:59 UTC for consistency. Additionally, I removed obsolete files that were no longer needed, which helped clean up the project structure. Overall, these changes aimed to enhance the usability and clarity of the project for future contributors.
 
 ---
 
@@ -138,7 +136,6 @@ _Monday_
 |--------|------------------|
 | `global-workflow/bug/generate_wf_hostfiles` | Revert "update generate_workflow" · remove icsdir_root |
 | `global-workflow/hotfix/gempak` | update gempak jobs · update file copy requirement · add else and warning |
-
 
 ### 💾 Work Summary
 Today, I focused on enhancing the global workflow by converting the NET/global conversion scripts from Bash to Python, which I successfully merged in [#4661](https://github.com/NOAA-EMC/global-workflow/pull/4661). Additionally, I reverted a previous update to the `generate_workflow` function to remove the `icsdir_root` variable, ensuring stability in the bug fix branch. I also made updates to the gempak jobs in the hotfix branch, refining the file copy requirements and adding error handling to improve robustness.
