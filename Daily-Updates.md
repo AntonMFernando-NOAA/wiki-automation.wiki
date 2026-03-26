@@ -359,7 +359,6 @@ _No issue activity for this date._
 |--------|------------------|
 | `global-workflow/feature/stnd_vars_jjob` | Move NCO standard vars from config.base.j2 to jjob_standard_vars.sh · update JJOBS · seperate shell setup and variables |
 
-
 ### 💾 Work Summary
 Today, I focused on enhancing the NCO standard variables by moving them from `config.base.j2` to `jjob_standard_vars.sh`. This change aims to streamline the JJOBS configuration and improve the separation between shell setup and variable definitions. By organizing these components more effectively, I hope to make future modifications easier and more intuitive.
 
@@ -435,8 +434,9 @@ _No issue activity for this date._
 |--------|------------------|
 | `UFS_UTILS/maint/update_hash` | update sorc/global_cycle.fd/cycle.F90 · typo |
 
+
 ### 💾 Work Summary
-Today, I merged the changes from PR [#216](https://github.com/NOAA-EMC/EMC_verif-global/pull/216), which involved renaming EE2 environment variables to align with the global naming convention across multiple scripts in the EMC_verif-global repository. This update ensures compatibility with the global workflow. Additionally, I made improvements to the weekly summary by adding commit themes, reviews, comments, and narrative context, and I updated the HOMEverif_global path to use HOMEglobal as part of the PR. I also corrected a typo in the cycle.F90 file within the UFS_UTILS/maint/update_hash branch.
+Today, I focused on enhancing the EMC_verif-global repository by merging [#216](https://github.com/NOAA-EMC/EMC_verif-global/pull/216), which involved renaming EE2 environment variables to align with the global workflow naming convention. This update ensures better compatibility across our systems. Additionally, I improved the weekly summary documentation by adding commit themes, reviews, comments, and narrative context. I also corrected a typo in the cycle.F90 file within the UFS_UTILS branch, ensuring our code remains clean and maintainable.
 
 ---
 
