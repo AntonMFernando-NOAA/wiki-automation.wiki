@@ -105,9 +105,7 @@ _No activity recorded for March 18, 2026._
 _Tuesday_
 
 ### 🔀 Pull Requests
-| # | Repository | Title | Status |
-|---|------------|-------|--------|
-| [#4662](https://github.com/NOAA-EMC/global-workflow/pull/4662) | global-workflow | HOTFIX: Remove Preamble Sourcing in `gempak` Scripts | 🟣 Merged |
+_No pull request activity for this date._
 
 ### 🐛 Issues
 _No issue activity for this date._
@@ -117,8 +115,9 @@ _No issue activity for this date._
 |--------|------------------|
 | `global-workflow/bug/generate_wf_hostfiles` | changed ICSDIR_ROOT in yamls · Update dev/workflow/generate_workflows.sh · Add default argument to create_experiment test |
 
+
 ### 💾 Work Summary
-Today, I focused on a hotfix for the `gempak` scripts, which involved removing unnecessary preamble sourcing to streamline the execution process. I successfully merged the changes in [#4662](https://github.com/NOAA-EMC/global-workflow/pull/4662). Additionally, I worked on the `global-workflow/bug/generate_wf_hostfiles` branch, where I updated the ICSDIR_ROOT variable in the YAML files, modified the `dev/workflow/generate_workflows.sh` script, and added a default argument to the `create_experiment` test to enhance its functionality.
+Today, I focused on a hotfix to remove preamble sourcing in `gempak` scripts as part of [#4662](url). Additionally, I made several updates to the `global-workflow/bug/generate_wf_hostfiles` branch, including changing the ICSDIR_ROOT in YAML files and enhancing the `generate_workflows.sh` script by adding a default argument to the `create_experiment` test. These changes aim to streamline our workflow processes and improve the overall functionality of the scripts.
 
 ---
 
@@ -161,7 +160,6 @@ _No issue activity for this date._
 | `global-workflow/bug/generate_wf_hostfiles` | update generate_workflow |
 | `global-workflow/feature/lowres_CI` | add CI test files · add separate arch_tars config files · fixed shellcheck error |
 | `global-workflow/fixture/convert_scripts_py` | Fix import statement in global_net_converter.py · update script · update docstring |
-
 
 ### 💾 Work Summary
 Today, I focused on enhancing the global workflow by updating the `generate_workflow` function and addressing some shellcheck errors in the CI test files for the low-resolution configuration. I also made improvements to the `global_net_converter.py` script, fixing an import statement and updating the documentation to ensure clarity and accuracy. These changes are aimed at streamlining our processes and improving the overall reliability of our workflows.
