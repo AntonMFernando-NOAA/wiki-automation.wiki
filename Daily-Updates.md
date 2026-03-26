@@ -176,7 +176,7 @@ _No issue activity for this date._
 
 
 ### 💾 Work Summary
-Today, I focused on enhancing the GFS Low-Resolution Test Case by working on the open PR [#4658](https://github.com/NOAA-EMC/global-workflow/pull/4658), where I added CI test files and separate arch_tars configuration files while also addressing some shellcheck errors. Additionally, I updated the generate_workflow function in the bug branch and made improvements to the global_net_converter.py script in the fixture branch, ensuring that the import statements were corrected and the documentation was updated accordingly. Overall, my work aimed to improve the testing framework and streamline the workflow for low-resolution configurations.
+Today, I focused on enhancing the CI testing framework for the global-workflow project, specifically by adding CI test files and separate arch_tars config files in the global-workflow/feature/lowres_CI branch. I also addressed some shellcheck errors to improve code quality. Additionally, I updated the generate_workflow function in the global-workflow/bug/generate_wf_hostfiles branch and made necessary adjustments to the global_net_converter.py script in the global-workflow/fixture/convert_scripts_py branch, ensuring that the import statements were correct and the documentation was up to date. I submitted a pull request for these changes, which can be found at [#4658](https://github.com/NOAA-EMC/global-workflow/pull/4658).
 
 ---
 
