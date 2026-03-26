@@ -262,31 +262,6 @@ Today, I focused on addressing critical hotfixes related to variable conversions
 
 ---
 
-## March 9, 2026
-_Monday_
-
-### 🔀 Pull Requests
-| # | Repository | Title | Status |
-|---|------------|-------|--------|
-| [#4634](https://github.com/NOAA-EMC/global-workflow/pull/4634) | global-workflow | HOTFIX: Update `verif_global` Submodule to Fix GFS-to-Global Variable Conversion Bug | 🟣 Merged |
-| [#223](https://github.com/NOAA-EMC/EMC_verif-global/pull/223) | EMC_verif-global | HOTFIX: Replace All GFS Variables with Global Variables | 🟣 Merged |
-
-### 🐛 Issues
-_No issue activity._
-
-### 💻 Commits
-
-**EMC_verif-global**
-- [`d7991ea`](https://github.com/AntonMFernando-NOAA/EMC_verif-global/commit/d7991eae9e73845b8feea11c9173eeec3c7e08f2): update FIXglobal (#223)
-
-**global-workflow**
-- [`bbe3091`](https://github.com/AntonMFernando-NOAA/global-workflow/commit/bbe30912a27ee72fda857bcd7abeb01b7507889c): HOTFIX: Update `verif_global` Submodule to Fix GFS-to-Global Variable Conversion Bug (#4634)
-
-### 💾 Work Summary
-On March 9, 2026, the developer applied a hotfix in **global-workflow** that updated `verif_global` Submodule to Fix GFS-to-Global Variable Conversion Bug ([#4634](https://github.com/NOAA-EMC/global-workflow/pull/4634)); applied a hotfix in **EMC_verif-global** that replaced All GFS Variables with Global Variables ([#223](https://github.com/NOAA-EMC/EMC_verif-global/pull/223)); and updated FIXglobal in **EMC_verif-global**.
-
----
-
 ## March 06, 2026
 _Friday_
 
