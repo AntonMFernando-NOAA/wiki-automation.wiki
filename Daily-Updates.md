@@ -394,7 +394,6 @@ _No issue activity for this date._
 |--------|------------------|
 | `GSI-Monitor/maint/EE2_rename_global` | remove vars |
 
-
 ### 💾 Work Summary
 Today, I focused on updating the GSI-Monitor project to align with the EE2 global workflow naming conventions. I merged the PR [#202](https://github.com/NOAA-EMC/GSI-Monitor/pull/202), which involved renaming NET-specific environment variables to a global naming scheme, ensuring compatibility with the broader workflow. Additionally, I worked on the maint/EE2_rename_global branch to remove obsolete variables, further streamlining the codebase.
 
@@ -457,7 +456,8 @@ _No pull request activity for this date._
 |--------|------------------|
 | `GDASApp/main/EE2_global` | update HOMEgfs->HOMEglobal |
 
+
 ### 💾 Work Summary
-Today, I focused on updating the global configuration in the GDASApp by changing the variable from HOMEgfs to HOMEglobal in the EE2_global branch. This adjustment is aimed at ensuring that the application correctly references the new global home directory structure. While I didn't create any pull requests or make commits on existing PR branches, the work I did was essential for aligning our codebase with the latest project requirements.
+Today, I focused on updating the global configuration in the GDASApp by changing the variable from HOMEgfs to HOMEglobal in the EE2_global branch. This adjustment is aimed at ensuring consistency across the application's environment settings. I didn't work on any pull requests or other branches today, but this change is a crucial step toward improving our deployment process.
 
 ---
