@@ -462,15 +462,13 @@ _No activity recorded._
 _Friday_
 
 ### 🔀 Pull Requests
-| # | Repository | Title | Status |
-|---|------------|-------|--------|
-| [#1133](https://github.com/ufs-community/UFS_UTILS/pull/1133) | UFS_UTILS | Update UFS_UTILS gfsv17 Branch to Ensure Compatibility with the g-w gfsv17 Branch | 🟣 Merged |
+_No pull request activity for this date._
 
 ### 🐛 Issues
 _No issue activity for this date._
 
 ### 💾 Work Summary
-Today, I focused on merging the pull request [#1133](https://github.com/ufs-community/UFS_UTILS/pull/1133), which updates the UFS_UTILS gfsv17 branch to ensure compatibility with the g-w gfsv17 branch. This involved verifying that the ufs_utils submodule (GFS.v17.0.0) aligns with the necessary changes for seamless integration. I also took the time to rewrite the daily summary for better clarity and context, ensuring that future activities are documented effectively.
+Today, I focused on rewriting the daily summary to enhance clarity and context for my activities. I structured the narrative into bullet points, making it easier to digest and understand the progress made. This update will help in providing a clearer overview of my work and its impact on the project.
 
 ---
 
@@ -487,7 +485,6 @@ _No issue activity for this date._
 | Branch | Work Description |
 |--------|------------------|
 | `GSI-Monitor/maint/EE2_rename_global` | remove vars |
-
 
 ### 💾 Work Summary
 Today, I focused on enhancing our reporting capabilities and improving the environment variable naming conventions. I developed a script and workflow for generating a monthly progress report, which should streamline our tracking process. Additionally, I refined the daily summary feature by filtering commits by author and utilizing the search API for better integration with PRs and issues. In the EE2 environment, I replaced NET-specific variable names with a global naming scheme to ensure consistency across our projects, and I also removed unnecessary variables from the GSI-Monitor branch to clean up the codebase.
