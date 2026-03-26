@@ -131,7 +131,6 @@ _No issue activity for this date._
 |--------|------------------|
 | `global-workflow/bug/generate_wf_hostfiles` | changed ICSDIR_ROOT in yamls · Update dev/workflow/generate_workflows.sh · Add default argument to create_experiment test |
 
-
 ### 💾 Work Summary
 Today, I focused on addressing a couple of issues in our workflow and scripts. I implemented a hotfix to remove preamble sourcing in the `gempak` scripts as part of [#4662](url), which should streamline our processes. Additionally, I made several updates to the `generate_workflows.sh` script and adjusted the `ICSDIR_ROOT` variable in the YAML files within the `global-workflow/bug/generate_wf_hostfiles` branch, ensuring that the create_experiment test now has a default argument for better usability.
 
