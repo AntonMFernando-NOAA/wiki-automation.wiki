@@ -1,3 +1,24 @@
+## March 25, 2026
+_Wednesday_
+
+### 🔀 Pull Requests
+| # | Repository | Title | Status |
+|---|------------|-------|--------|
+| [#4664](https://github.com/NOAA-EMC/global-workflow/pull/4664) | global-workflow | Eliminate Reliance on CI Platform Settings in `generate_workflows.sh` and Prioritize Hosts Configuration | 🟢 Open |
+
+### 🐛 Issues
+_No issue activity for this date._
+
+### 🌿 Branch Work
+| Branch | Work Commits |
+|--------|--------------|
+| `global-workflow/bug/warning_wave` | update cpfs · add NET specific logic · create restart dirs only when copying · update wave_sbs |
+
+
+### 💾 Work Summary
+Today, I focused on refining our workflows by adjusting the schedule from 19:59 UTC to 23:59 UTC, ensuring better alignment with our operational needs. I also corrected the shell operator precedence in the git commit and push steps to prevent any unintended behavior during our CI/CD process. Additionally, I worked on the `global-workflow/bug/warning_wave` branch, where I updated the cpfs and implemented NET-specific logic, along with creating restart directories only when copying to enhance our error recovery processes.
+
+---
 ## March 24, 2026
 _Tuesday_
 
