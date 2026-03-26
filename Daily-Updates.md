@@ -495,9 +495,7 @@ Today, I focused on enhancing our reporting capabilities and improving the envir
 _Wednesday_
 
 ### 🔀 Pull Requests
-| # | Repository | Title | Status |
-|---|------------|-------|--------|
-| [#216](https://github.com/NOAA-EMC/EMC_verif-global/pull/216) | EMC_verif-global | Rename EE2 Environment Variables: Replace NET-Specific (VARgfs) with Global Naming | 🟣 Merged |
+_No pull request activity for this date._
 
 ### 🐛 Issues
 _No issue activity for this date._
@@ -507,8 +505,9 @@ _No issue activity for this date._
 |--------|------------------|
 | `UFS_UTILS/maint/update_hash` | update sorc/global_cycle.fd/cycle.F90 · typo |
 
+
 ### 💾 Work Summary
-Today, I focused on enhancing the EMC_verif-global repository by merging [#216](https://github.com/NOAA-EMC/EMC_verif-global/pull/216), which involved renaming EE2 environment variables to align with the global workflow naming convention. This update ensures better compatibility across our systems. Additionally, I improved the weekly summary documentation by adding commit themes, reviews, comments, and narrative context. I also corrected a typo in the cycle.F90 file within the UFS_UTILS branch, ensuring our code remains clean and maintainable.
+Today, I focused on enhancing the weekly summary feature by adding commit themes, reviews, comments, and narrative context to provide more clarity and insight into our development process. Additionally, I updated the HOMEverif_global path to use HOMEglobal in [#216](url), ensuring consistency across our codebase. I also corrected a typo in the `cycle.F90` file within the `sorc/global_cycle.fd` directory, which was part of my ongoing maintenance work on the UFS_UTILS repository.
 
 ---
 
@@ -526,7 +525,6 @@ _No issue activity for this date._
 |--------|------------------|
 | `UFS_UTILS/EE2_gfs17` | update sorc/global_cycle.fd/cycle.F90 · typo |
 | `UFS_UTILS/maint/gfs17_EE2_global` | Reapply "point to production/GFS.v17 in ccpp-physics" |
-
 
 ### 💾 Work Summary
 Today, I focused on automating the wiki updates for the AntonMFernando-NOAA repositories, ensuring that the scheduled execution times align with UTC standards. I made several updates to the automation scripts, including a comprehensive setup script that facilitates wiki migration and adjusts the execution times to 23:59 UTC and 18:00 UTC for different tasks. Additionally, I addressed a typo in the global cycle file and reapplied a previous change to point to the production GFS.v17 in the ccpp-physics component. Overall, my work aimed to streamline the automation process and enhance the functionality of the wiki across the repositories.
