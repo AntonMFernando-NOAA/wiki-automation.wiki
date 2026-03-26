@@ -402,7 +402,6 @@ _No issue activity for this date._
 |--------|------------------|
 | `global-workflow/feature/gfsv17_lowres_test` | Update g-w gfsv17 Branch to the Latest UFS_UTILS Submodule Update in gfs… |
 
-
 ### 💾 Work Summary
 I merged the pull request [#4591](https://github.com/NOAA-EMC/global-workflow/pull/4591), which updated the g-w gfsv17 branch to incorporate the latest UFS_UTILS submodule changes. Additionally, I worked on the branch `global-workflow/feature/gfsv17_lowres_test`, ensuring that it reflects these updates as well. This work is crucial for maintaining compatibility with the latest utilities and improving the overall functionality of our global workflow system.
 
@@ -441,8 +440,9 @@ _No issue activity for this date._
 |--------|------------------|
 | `global-workflow/feature/stnd_vars_jjob` | Move NCO standard vars from config.base.j2 to jjob_standard_vars.sh · update JJOBS · seperate shell setup and variables |
 
+
 ### 💾 Work Summary
-Today, I focused on enhancing the NCO standard variables by moving them from `config.base.j2` to `jjob_standard_vars.sh`. This change aims to streamline the JJOBS configuration and improve the separation between shell setup and variable definitions. By organizing these components more effectively, I hope to make future modifications easier and more intuitive.
+Today, I focused on enhancing the NCO standard variables by moving them from `config.base.j2` to `jjob_standard_vars.sh`. This change aims to streamline the configuration process for JJOBS and improve the organization of shell setup and variable definitions. By separating these components, I hope to make future updates easier and more efficient.
 
 ---
 
