@@ -49,7 +49,6 @@ _No issue activity for this date._
 |--------|------------------|
 | `global-workflow/bug/generate_wf_hostfiles` | remove numbering · update -I option · update dev/workflow/hosts.py |
 
-
 ### 💾 Work Summary
 Today, I focused on refining the documentation and functionality of our workflow generation process. I rewrote the summaries for the PR tables and the LLM narrative, ensuring clarity by removing the commit-message lists. Additionally, I made updates to the `dev/workflow/hosts.py` file in the `global-workflow/bug/generate_wf_hostfiles` branch, where I removed unnecessary numbering and updated the `-I` option to enhance usability.
 
@@ -104,18 +103,18 @@ _Tuesday_
 | # | Repository | Title | Status |
 |---|------------|-------|--------|
 | [#4662](https://github.com/NOAA-EMC/global-workflow/pull/4662) | global-workflow | HOTFIX: Remove Preamble Sourcing in `gempak` Scripts | 🟣 Merged |
-| [#4664](https://github.com/NOAA-EMC/global-workflow/pull/4664) | global-workflow | Eliminate Reliance on CI Platform Settings in `generate_workflows.sh` and Prioritize Hosts Configuration | 🟢 Open |
 
 ### 🐛 Issues
-_No issue activity._
+_No issue activity for this date._
 
-### 💻 Commits
+### 🌿 Branch Work
+| Branch | Work Description |
+|--------|------------------|
+| `global-workflow/bug/generate_wf_hostfiles` | changed ICSDIR_ROOT in yamls · Update dev/workflow/generate_workflows.sh · Add default argument to create_experiment test |
 
-**global-workflow**
-- [`c1f6cc5`](https://github.com/AntonMFernando-NOAA/global-workflow/commit/c1f6cc5d74b5e2c1fcced70045ff8c271c237903): HOTFIX: Remove Preamble Sourcing in `gempak` Scripts (#4662)
 
 ### 💾 Work Summary
-On March 17, 2026, the developer applied a hotfix in **global-workflow** that removed Preamble Sourcing in `gempak` Scripts ([#4662](https://github.com/NOAA-EMC/global-workflow/pull/4662)), and opened a pull request in **global-workflow** to eliminate Reliance on CI Platform Settings in `generate_workflows.sh` and Prioritize Hosts Configuration ([#4664](https://github.com/NOAA-EMC/global-workflow/pull/4664)).
+Today, I focused on a hotfix for the `gempak` scripts, which involved removing unnecessary preamble sourcing to streamline the execution process. I successfully merged the changes in [#4662](https://github.com/NOAA-EMC/global-workflow/pull/4662). Additionally, I worked on the `global-workflow/bug/generate_wf_hostfiles` branch, where I updated the ICSDIR_ROOT variable in the YAML files, modified the `dev/workflow/generate_workflows.sh` script, and added a default argument to the `create_experiment` test to enhance its functionality.
 
 ---
 
