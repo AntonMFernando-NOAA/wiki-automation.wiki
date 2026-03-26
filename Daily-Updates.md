@@ -112,7 +112,6 @@ _No issue activity for this date._
 |--------|------------------|
 | `global-workflow/bug/generate_wf_hostfiles` | changed ICSDIR_ROOT in yamls · Update dev/workflow/generate_workflows.sh · Add default argument to create_experiment test |
 
-
 ### 💾 Work Summary
 Today, I focused on a hotfix for the `gempak` scripts, which involved removing unnecessary preamble sourcing to streamline the execution process. I successfully merged the changes in [#4662](https://github.com/NOAA-EMC/global-workflow/pull/4662). Additionally, I worked on the `global-workflow/bug/generate_wf_hostfiles` branch, where I updated the ICSDIR_ROOT variable in the YAML files, modified the `dev/workflow/generate_workflows.sh` script, and added a default argument to the `create_experiment` test to enhance its functionality.
 
@@ -129,15 +128,17 @@ _Monday_
 ### 🐛 Issues
 | # | Repository | Title | Status |
 |---|------------|-------|--------|
-| [#2092](https://github.com/NOAA-EMC/GDASApp/issues/2092) | GDASApp | Remove Preamble Sourcing in GDAS Scripts | 🔵 Opened |
+| [#2092](https://github.com/NOAA-EMC/GDASApp/issues/2092) | GDASApp | Remove Preamble Sourcing in GDAS Scripts | ✅ Closed |
 
-### 💻 Commits
+### 🌿 Branch Work
+| Branch | Work Description |
+|--------|------------------|
+| `global-workflow/bug/generate_wf_hostfiles` | Revert "update generate_workflow" · remove icsdir_root |
+| `global-workflow/hotfix/gempak` | update gempak jobs · update file copy requirement · add else and warning |
 
-**global-workflow**
-- [`5264907`](https://github.com/AntonMFernando-NOAA/global-workflow/commit/5264907fdd20977af25b2fb19b007f99a8374bf4): Convert NET/global conversion scripts from Bash to Python (#4661)
 
 ### 💾 Work Summary
-On March 16, 2026, the developer converted NET/global conversion scripts from Bash to Python in **global-workflow** ([#4661](https://github.com/NOAA-EMC/global-workflow/pull/4661)); opened an issue in **GDASApp** to remove Preamble Sourcing in GDAS Scripts ([#2092](https://github.com/NOAA-EMC/GDASApp/issues/2092)); and resolved an issue in **GDASApp** regarding Remove Preamble Sourcing in GDAS Scripts ([#2092](https://github.com/NOAA-EMC/GDASApp/issues/2092)).
+Today, I focused on converting the NET/global conversion scripts from Bash to Python, successfully merging the changes in [#4661](https://github.com/NOAA-EMC/global-workflow/pull/4661). I also reverted a previous update in the `generate_workflow` function to remove the `icsdir_root`, ensuring the workflow generation remains stable. Additionally, I updated the GEMPAK jobs in the hotfix branch, refining the file copy requirements and adding error handling to improve robustness.
 
 ---
 
