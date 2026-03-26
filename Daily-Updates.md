@@ -382,7 +382,7 @@ _Wednesday_
 _No issue activity for this date._
 
 ### 💾 Work Summary
-Today, I merged [#1132](https://github.com/ufs-community/UFS_UTILS/pull/1132), which involved updating multiple scripts in UFS_UTILS to align with the EE2 global workflow naming convention. I focused on replacing NET-specific variables with their global counterparts, specifically changing instances of VARgfs to VARglobal in the test scripts for global_cycle and ice_blend. This change is crucial for maintaining consistency across our workflows and ensuring that our scripts are compatible with the latest standards.
+Today, I merged the pull request [#1132](https://github.com/ufs-community/UFS_UTILS/pull/1132), which involved updating multiple scripts in UFS_UTILS to align with the EE2 global workflow naming convention. Specifically, I replaced NET-specific variables with their global counterparts, ensuring that the test scripts for global_cycle and ice_blend are now consistent with this new naming standard. This change is crucial for maintaining uniformity across our workflows and improving overall clarity in our codebase.
 
 ---
 
@@ -460,7 +460,6 @@ _No issue activity for this date._
 | Branch | Work Description |
 |--------|------------------|
 | `global-workflow/feature/stnd_vars_jjob` | Move NCO standard vars from config.base.j2 to jjob_standard_vars.sh · update JJOBS · seperate shell setup and variables |
-
 
 ### 💾 Work Summary
 Today, I focused on enhancing the NCO standard variables by moving them from `config.base.j2` to `jjob_standard_vars.sh` within the `global-workflow/feature/stnd_vars_jjob` branch. This change aims to streamline the JJOBS configuration and improve the separation of shell setup and variable definitions, making the overall workflow more efficient and maintainable.
