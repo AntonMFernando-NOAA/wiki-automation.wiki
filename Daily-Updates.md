@@ -82,7 +82,6 @@ _No issue activity for this date._
 |--------|------------------|
 | `global-workflow/bug/generate_wf_hostfiles` | update generate_workflow.sh · Update dev/workflow/generate_workflows.sh · double quotes |
 
-
 ### 💾 Work Summary
 Today, I focused on refining the workflow generation process by updating the `generate_workflow.sh` script in the `global-workflow/bug/generate_wf_hostfiles` branch. I made adjustments to ensure that double quotes are used consistently throughout the script, which should help prevent potential issues with variable parsing. Although I didn't create any pull requests today, these changes are crucial for improving the reliability of our workflow generation.
 
@@ -479,9 +478,7 @@ Today, I focused on merging the pull request [#1133](https://github.com/ufs-comm
 _Thursday_
 
 ### 🔀 Pull Requests
-| # | Repository | Title | Status |
-|---|------------|-------|--------|
-| [#202](https://github.com/NOAA-EMC/GSI-Monitor/pull/202) | GSI-Monitor | Rename EE2 Environment Variables: Replace NET-Specific (VARgfs) with Global Naming | 🟣 Merged |
+_No pull request activity for this date._
 
 ### 🐛 Issues
 _No issue activity for this date._
@@ -491,8 +488,9 @@ _No issue activity for this date._
 |--------|------------------|
 | `GSI-Monitor/maint/EE2_rename_global` | remove vars |
 
+
 ### 💾 Work Summary
-Today, I focused on updating the GSI-Monitor project to align with the EE2 global workflow naming conventions. I merged the PR [#202](https://github.com/NOAA-EMC/GSI-Monitor/pull/202), which involved renaming NET-specific environment variables to a global naming scheme, ensuring compatibility with the broader workflow. Additionally, I worked on the maint/EE2_rename_global branch to remove obsolete variables, further streamlining the codebase.
+Today, I focused on enhancing our reporting capabilities and improving the environment variable naming conventions. I developed a script and workflow for generating a monthly progress report, which should streamline our tracking process. Additionally, I refined the daily summary feature by filtering commits by author and utilizing the search API for better integration with PRs and issues. In the EE2 environment, I replaced NET-specific variable names with a global naming scheme to ensure consistency across our projects, and I also removed unnecessary variables from the GSI-Monitor branch to clean up the codebase.
 
 ---
 
