@@ -166,20 +166,20 @@ Today, I focused on enhancing the global workflow by updating the `generate_work
 _Thursday_
 
 ### 🔀 Pull Requests
-| # | Repository | Title | Status |
-|---|------------|-------|--------|
-| [#4638](https://github.com/NOAA-EMC/global-workflow/pull/4638) | global-workflow | Standard Variables Separation and Dedicated Scripts for Bash_Utils and Preamble Functions | 🟣 Merged |
+_No pull request activity for this date._
 
 ### 🐛 Issues
-_No issue activity._
+_No issue activity for this date._
 
-### 💻 Commits
+### 🌿 Branch Work
+| Branch | Work Description |
+|--------|------------------|
+| `global-workflow/feature/gfsv17_lowres_test` | update yaml · update script to add ARCH_WARMICFREQ · update all the arch_tars configs for consistencey |
+| `global-workflow/fixture/convert_scripts_py` | update variable_name_converter.py · remove scripts · update script name |
 
-**global-workflow**
-- [`76dea63`](https://github.com/AntonMFernando-NOAA/global-workflow/commit/76dea6326568a9dc984c3bbd68ff0ea78762d823): Standard Variables Separation and Dedicated Scripts for Bash_Utils and Preamble Functions (#4638)
 
 ### 💾 Work Summary
-On March 12, 2026, the developer worked on standard variables separation in **global-workflow** ([#4638](https://github.com/NOAA-EMC/global-workflow/pull/4638)).
+Today, I focused on enhancing the global workflow by improving the consistency of architecture configurations and refining the script organization. I updated the YAML files and scripts in the `global-workflow/feature/gfsv17_lowres_test` branch, specifically adding `ARCH_WARMICFREQ` and ensuring all `arch_tars` configurations were aligned. Additionally, I worked on the `global-workflow/fixture/convert_scripts_py` branch, where I streamlined the `variable_name_converter.py` by removing unnecessary scripts and updating the script name for clarity.
 
 ---
 
@@ -230,7 +230,6 @@ _No issue activity for this date._
 | Branch | Work Description |
 |--------|------------------|
 | `global-workflow/feature/stnd_vars_jjob` | update strict functions · update data wipe function · update data function |
-
 
 ### 💾 Work Summary
 Today, I focused on addressing a bug related to the GFS-to-Global variable conversion by updating the `verif_global` submodule in the hotfix branch, which is part of my work on [#4634](url). Additionally, I made enhancements to the `FIXglobal` functionality in [#223](url) and improved the strict functions, data wipe function, and overall data handling in the `global-workflow/feature/stnd_vars_jjob` branch. These updates are aimed at ensuring better data integrity and functionality across our global workflow processes.
