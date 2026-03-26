@@ -302,8 +302,9 @@ _No issue activity for this date._
 | `global-workflow/feature/stnd_vars_jjob` | replace gfs->global · update dev/jobs/JGLOBAL_ATMOS_ANALYSIS · upadte script path |
 | `EMC_verif-global/maint/rename_hotfix` | update FIXglobal |
 
+
 ### 💾 Work Summary
-Today, I focused on renaming environment variables in the global-workflow to replace NET-specific naming conventions with a more global approach. I merged the changes from [#4540](https://github.com/NOAA-EMC/global-workflow/pull/4540), which involved updating references from VARgfs to VARglobal. Additionally, I made further adjustments in the `feature/stnd_vars_jjob` branch, where I replaced instances of gfs with global and updated the `dev/jobs/JGLOBAL_ATMOS_ANALYSIS` script path. I also worked on the `maint/rename_hotfix` branch to update the FIXglobal file, ensuring consistency across our codebase.
+Today, I focused on renaming environment variables in the global workflow to enhance clarity and consistency, successfully merging [#4540](https://github.com/NOAA-EMC/global-workflow/pull/4540) to replace NET-specific naming with a global standard. I also made updates in the `dev/jobs/JGLOBAL_ATMOS_ANALYSIS` file and adjusted the script path in the `global-workflow/feature/stnd_vars_jjob` branch to reflect these changes. Additionally, I worked on the `EMC_verif-global/maint/rename_hotfix` branch to update the FIXglobal, ensuring that all references are aligned with the new naming conventions.
 
 ---
 
@@ -343,7 +344,6 @@ _No issue activity for this date._
 | Branch | Work Description |
 |--------|------------------|
 | `global-workflow/feature/stnd_vars_jjob` | add separate scripts · remove and shuffle functions · update strict fucntions |
-
 
 ### 💾 Work Summary
 Today, I focused on updating the GDASApp to align with the EE2 global workflow naming conventions, culminating in the successful merge of [#2073](https://github.com/NOAA-EMC/GDASApp/pull/2073). This involved modifying various test and driver scripts to replace NET-specific variables with their global counterparts, specifically transitioning from VARgfs to VARglobal. Additionally, I worked on the `global-workflow/feature/stnd_vars_jjob` branch, where I added separate scripts, shuffled functions, and updated strict functions to enhance the overall structure and maintainability of the code.
