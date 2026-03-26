@@ -140,14 +140,10 @@ Today, I focused on a hotfix to remove preamble sourcing in `gempak` scripts as 
 _Monday_
 
 ### 🔀 Pull Requests
-| # | Repository | Title | Status |
-|---|------------|-------|--------|
-| [#4661](https://github.com/NOAA-EMC/global-workflow/pull/4661) | global-workflow | Convert NET/global conversion scripts from Bash to Python | 🟣 Merged |
+_No pull request activity for this date._
 
 ### 🐛 Issues
-| # | Repository | Title | Status |
-|---|------------|-------|--------|
-| [#2092](https://github.com/NOAA-EMC/GDASApp/issues/2092) | GDASApp | Remove Preamble Sourcing in GDAS Scripts | ✅ Closed |
+_No issue activity for this date._
 
 ### 🌿 Branch Work
 | Branch | Work Description |
@@ -155,8 +151,9 @@ _Monday_
 | `global-workflow/bug/generate_wf_hostfiles` | Revert "update generate_workflow" · remove icsdir_root |
 | `global-workflow/hotfix/gempak` | update gempak jobs · update file copy requirement · add else and warning |
 
+
 ### 💾 Work Summary
-Today, I focused on enhancing the global workflow by converting the NET/global conversion scripts from Bash to Python, which I successfully merged in [#4661](https://github.com/NOAA-EMC/global-workflow/pull/4661). Additionally, I reverted a previous update to the `generate_workflow` function to remove the `icsdir_root` variable, ensuring stability in the bug fix branch. I also made updates to the gempak jobs in the hotfix branch, refining the file copy requirements and adding error handling to improve robustness.
+Today, I focused on improving our workflow scripts by converting the NET/global conversion scripts from Bash to Python as part of [#4661](url). Additionally, I made a couple of adjustments in the global workflow branches: I reverted a previous update to the generate_workflow script to remove the icsdir_root, and I updated the gempak jobs to enhance file copy requirements while adding conditional checks and warnings for better error handling.
 
 ---
 
@@ -197,7 +194,6 @@ _No issue activity for this date._
 |--------|------------------|
 | `global-workflow/feature/gfsv17_lowres_test` | update yaml · update script to add ARCH_WARMICFREQ · update all the arch_tars configs for consistencey |
 | `global-workflow/fixture/convert_scripts_py` | update variable_name_converter.py · remove scripts · update script name |
-
 
 ### 💾 Work Summary
 Today, I merged the PR [#4638](https://github.com/NOAA-EMC/global-workflow/pull/4638), which focused on separating standard variables and creating dedicated scripts for Bash utilities and preamble functions. Additionally, I updated the `gfsv17_lowres_test` branch by modifying the YAML configuration and adding the `ARCH_WARMICFREQ` variable, ensuring consistency across all architecture tarball configurations. I also worked on the `convert_scripts_py` branch, where I updated the `variable_name_converter.py`, removed obsolete scripts, and renamed the main script to better reflect its purpose.
