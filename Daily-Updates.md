@@ -353,13 +353,15 @@ On March 5, 2026, the developer updated EE2 Environment Variables: Replace NET-S
 _Wednesday_
 
 ### 🔀 Pull Requests
-_No pull request activity for this date._
+| # | Repository | Title | Status |
+|---|------------|-------|--------|
+| [#1132](https://github.com/ufs-community/UFS_UTILS/pull/1132) | UFS_UTILS | Update EE2 Environment Variables: Replace NET-Specific (VARgfs) with Global (VARglobal) | 🟣 Merged |
 
 ### 🐛 Issues
 _No issue activity for this date._
 
 ### 💾 Work Summary
-Today, I focused on updating the variable naming conventions in the codebase, specifically changing instances of "gfs var" to "global" in preparation for the upcoming refactor. This change is part of my ongoing efforts to improve code clarity and maintainability. I committed these updates to the branch associated with PR [#1132](url), ensuring that the code aligns with our naming standards before merging.
+Today, I merged [#1132](https://github.com/ufs-community/UFS_UTILS/pull/1132), which involved updating multiple scripts in UFS_UTILS to align with the EE2 global workflow naming convention. I focused on replacing NET-specific variables with their global counterparts, specifically changing instances of VARgfs to VARglobal in the test scripts for global_cycle and ice_blend. This change is crucial for maintaining consistency across our workflows and ensuring that our scripts are compatible with the latest standards.
 
 ---
 
@@ -504,7 +506,6 @@ _No issue activity for this date._
 | Branch | Work Description |
 |--------|------------------|
 | `UFS_UTILS/maint/update_hash` | update sorc/global_cycle.fd/cycle.F90 · typo |
-
 
 ### 💾 Work Summary
 Today, I focused on enhancing the weekly summary feature by adding commit themes, reviews, comments, and narrative context to provide more clarity and insight into our development process. Additionally, I updated the HOMEverif_global path to use HOMEglobal in [#216](url), ensuring consistency across our codebase. I also corrected a typo in the `cycle.F90` file within the `sorc/global_cycle.fd` directory, which was part of my ongoing maintenance work on the UFS_UTILS repository.
