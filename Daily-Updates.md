@@ -13,8 +13,9 @@ _No issue activity for this date._
 | `wiki-automation/my_wiki` | Add 'wiki-automation' to ignored repositories |
 | `global-workflow/bug/warning_wave` | remove input files |
 
+
 ### 💾 Work Summary
-Today, I focused on enhancing the pull request management system by refining the logic for tracking active PR branches and ensuring that draft PRs are properly displayed in the table. I also worked on improving the wiki automation by inserting entries in the correct chronological order during backfill and addressing issues with YAML-breaking heredocs. Additionally, I made several updates to our Node.js actions and Python scripts to ensure compatibility and efficiency, while also cleaning up the repository by removing unnecessary input files and adjusting ignored repositories. Overall, my efforts aimed to streamline our workflow and improve the organization of both PRs and wiki entries.
+Today, I focused on enhancing the pull request management system and improving the wiki automation. I restored the logic for tracking active PR branches while ensuring draft PR support remains intact, and I updated the PR table to only display PRs with commits. Additionally, I implemented a feature to insert wiki entries in the correct chronological order during backfill and made several updates to scripts, including upgrading actions to Node.js 24. I also addressed some issues with YAML-breaking heredocs and eliminated the use of wrong commits, while refining the tracking of branch commits and updating the ignored repositories list for the wiki automation.
 
 ---
 
@@ -64,7 +65,6 @@ _No issue activity for this date._
 | Branch | Work Description |
 |--------|------------------|
 | `global-workflow/bug/generate_wf_hostfiles` | remove numbering · update -I option · update dev/workflow/hosts.py |
-
 
 ### 💾 Work Summary
 Today, I focused on refining the summaries for the PR tables and enhancing the LLM narrative by removing the commit-message lists to streamline the documentation process. Additionally, I worked on the `global-workflow/bug/generate_wf_hostfiles` branch, where I removed unnecessary numbering and updated the `-I` option in the workflow generation logic, along with making adjustments to the `dev/workflow/hosts.py` file to improve overall functionality.
