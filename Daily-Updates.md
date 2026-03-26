@@ -321,7 +321,6 @@ _No issue activity for this date._
 |--------|------------------|
 | `global-workflow/feature/gfsv17_lowres_test` | Update g-w gfsv17 Branch to the Latest UFS_UTILS Submodule Update in gfs… |
 
-
 ### 💾 Work Summary
 Today, I merged the pull request [#4591](https://github.com/NOAA-EMC/global-workflow/pull/4591), which updated the g-w gfsv17 branch to incorporate the latest UFS_UTILS submodule updates. This change was essential for ensuring that our workflow remains aligned with the most recent developments in the UFS_UTILS library. Additionally, I worked on the branch `global-workflow/feature/gfsv17_lowres_test`, preparing it for future testing scenarios that leverage these updates.
 
@@ -449,17 +448,20 @@ Today, I focused on enhancing the automation for the wiki updates across the Ant
 _Monday_
 
 ### 🔀 Pull Requests
-_No pull request activity._
+_No pull request activity for this date._
 
 ### 🐛 Issues
 | # | Repository | Title | Status |
 |---|------------|-------|--------|
 | [#67](https://github.com/NOAA-EMC/wxflow/issues/67) | wxflow | Add `link_skip` Method to `FileHandler` for Hybrid Linking Behavior | ✅ Closed |
 
-### 💻 Commits
-_No commits._
+### 🌿 Branch Work
+| Branch | Work Description |
+|--------|------------------|
+| `GDASApp/main/EE2_global` | update HOMEgfs->HOMEglobal |
+
 
 ### 💾 Work Summary
-On February 23, 2026, the developer resolved an issue in **wxflow** regarding Add `link_skip` Method to `FileHandler` for Hybrid Linking Behavior ([#67](https://github.com/NOAA-EMC/wxflow/issues/67)).
+Today, I focused on updating the global configuration in the GDASApp by changing the variable from HOMEgfs to HOMEglobal in the EE2_global branch. This adjustment is aimed at ensuring that the application correctly references the new global home directory structure. While I didn't create any pull requests or make commits on existing PR branches, the work I did was essential for aligning our codebase with the latest project requirements.
 
 ---
