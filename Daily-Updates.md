@@ -176,7 +176,6 @@ _No issue activity for this date._
 | `global-workflow/feature/lowres_CI` | add CI test files · add separate arch_tars config files · fixed shellcheck error |
 | `global-workflow/fixture/convert_scripts_py` | Fix import statement in global_net_converter.py · update script · update docstring |
 
-
 ### 💾 Work Summary
 Today, I focused on enhancing the global workflow by updating the `generate_workflow` function to improve its efficiency. I also added CI test files and configured separate archive tar files in the `lowres_CI` branch, while addressing a shellcheck error to ensure better code quality. Additionally, I fixed an import statement in `global_net_converter.py` and updated the script and its docstring in the `convert_scripts_py` fixture branch, which will help clarify its usage for future developers.
 
@@ -186,7 +185,9 @@ Today, I focused on enhancing the global workflow by updating the `generate_work
 _Thursday_
 
 ### 🔀 Pull Requests
-_No pull request activity for this date._
+| # | Repository | Title | Status |
+|---|------------|-------|--------|
+| [#4638](https://github.com/NOAA-EMC/global-workflow/pull/4638) | global-workflow | Standard Variables Separation and Dedicated Scripts for Bash_Utils and Preamble Functions | 🟣 Merged |
 
 ### 🐛 Issues
 _No issue activity for this date._
@@ -197,8 +198,9 @@ _No issue activity for this date._
 | `global-workflow/feature/gfsv17_lowres_test` | update yaml · update script to add ARCH_WARMICFREQ · update all the arch_tars configs for consistencey |
 | `global-workflow/fixture/convert_scripts_py` | update variable_name_converter.py · remove scripts · update script name |
 
+
 ### 💾 Work Summary
-Today, I focused on enhancing the global workflow by improving the consistency of architecture configurations and refining the script organization. I updated the YAML files and scripts in the `global-workflow/feature/gfsv17_lowres_test` branch, specifically adding `ARCH_WARMICFREQ` and ensuring all `arch_tars` configurations were aligned. Additionally, I worked on the `global-workflow/fixture/convert_scripts_py` branch, where I streamlined the `variable_name_converter.py` by removing unnecessary scripts and updating the script name for clarity.
+Today, I merged the PR [#4638](https://github.com/NOAA-EMC/global-workflow/pull/4638), which focused on separating standard variables and creating dedicated scripts for Bash utilities and preamble functions. Additionally, I updated the `gfsv17_lowres_test` branch by modifying the YAML configuration and adding the `ARCH_WARMICFREQ` variable, ensuring consistency across all architecture tarball configurations. I also worked on the `convert_scripts_py` branch, where I updated the `variable_name_converter.py`, removed obsolete scripts, and renamed the main script to better reflect its purpose.
 
 ---
 
