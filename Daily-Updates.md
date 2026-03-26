@@ -202,7 +202,6 @@ _No issue activity for this date._
 | `global-workflow/feature/stnd_vars_jjob` | Update dev/jobs/JGLOBAL_FORECAST |
 | `global-workflow/fixture/convert_scripts_py` | update scripts example · update scripts · update slash issue |
 
-
 ### 💾 Work Summary
 Today, I focused on enhancing the global workflow by updating the `dev/jobs/JGLOBAL_FORECAST` file to improve its functionality. Additionally, I worked on the `convert_scripts_py` fixture, refining several scripts to ensure they align with our current standards and provide clearer examples for future use. Although I didn't create any pull requests today, these updates are essential for streamlining our processes and improving script usability.
 
@@ -319,7 +318,9 @@ On March 6, 2026, the developer renamed EE2 Environment Variables: Replace NET-S
 _Thursday_
 
 ### 🔀 Pull Requests
-_No pull request activity for this date._
+| # | Repository | Title | Status |
+|---|------------|-------|--------|
+| [#2073](https://github.com/NOAA-EMC/GDASApp/pull/2073) | GDASApp | Update EE2 Environment Variables: Replace NET-Specific (VARgfs) with Global (VARglobal) | 🟣 Merged |
 
 ### 🐛 Issues
 _No issue activity for this date._
@@ -329,8 +330,9 @@ _No issue activity for this date._
 |--------|------------------|
 | `global-workflow/feature/stnd_vars_jjob` | add separate scripts · remove and shuffle functions · update strict fucntions |
 
+
 ### 💾 Work Summary
-Today, I focused on refining the environment variables for our EE2 setup by replacing NET-specific variables with global ones in the context of [#2073](url). Additionally, I worked on the `global-workflow/feature/stnd_vars_jjob` branch, where I added separate scripts, shuffled some functions around, and updated strict functions to improve overall code organization and clarity. This work is aimed at enhancing the maintainability and scalability of our project as we prepare for upcoming features.
+Today, I merged the PR [#2073](https://github.com/NOAA-EMC/GDASApp/pull/2073), which updated the EE2 environment variables in the GDASApp to replace NET-specific naming conventions with global ones, ensuring consistency across our scripts. Additionally, I worked on the `global-workflow/feature/stnd_vars_jjob` branch, where I added separate scripts, shuffled functions around, and updated strict functions to enhance the overall structure and maintainability of the code. These changes are aimed at improving our workflow and aligning with the global standards we are implementing.
 
 ---
 
