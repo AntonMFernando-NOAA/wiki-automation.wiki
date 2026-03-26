@@ -344,8 +344,9 @@ _No issue activity for this date._
 |--------|------------------|
 | `global-workflow/feature/stnd_vars_jjob` | add separate scripts · remove and shuffle functions · update strict fucntions |
 
+
 ### 💾 Work Summary
-Today, I merged the PR [#2073](https://github.com/NOAA-EMC/GDASApp/pull/2073), which updated the EE2 environment variables in the GDASApp to replace NET-specific naming conventions with global ones, ensuring consistency across our scripts. Additionally, I worked on the `global-workflow/feature/stnd_vars_jjob` branch, where I added separate scripts, shuffled functions around, and updated strict functions to enhance the overall structure and maintainability of the code. These changes are aimed at improving our workflow and aligning with the global standards we are implementing.
+Today, I focused on updating the GDASApp to align with the EE2 global workflow naming conventions, culminating in the successful merge of [#2073](https://github.com/NOAA-EMC/GDASApp/pull/2073). This involved modifying various test and driver scripts to replace NET-specific variables with their global counterparts, specifically transitioning from VARgfs to VARglobal. Additionally, I worked on the `global-workflow/feature/stnd_vars_jjob` branch, where I added separate scripts, shuffled functions, and updated strict functions to enhance the overall structure and maintainability of the code.
 
 ---
 
@@ -549,7 +550,6 @@ _No issue activity for this date._
 |--------|------------------|
 | `UFS_UTILS/EE2_gfs17` | update sorc/global_cycle.fd/cycle.F90 · typo |
 | `UFS_UTILS/maint/gfs17_EE2_global` | Reapply "point to production/GFS.v17 in ccpp-physics" |
-
 
 ### 💾 Work Summary
 Today, I focused on enhancing the automation processes for the wiki associated with the AntonMFernando-NOAA repositories, ensuring that updates run at optimal times, specifically at 23:59 UTC and 10:00 UTC for daily updates. I also made adjustments to the repository name to reflect the correct usage of "wiki-automation" and created a comprehensive setup script that includes wiki migration. Additionally, I addressed a typo in the global cycle file and reapplied a previous change to point to the production GFS.v17 in the ccpp-physics component. Overall, my work aimed to streamline the automation and improve the accuracy of our repository configurations.
