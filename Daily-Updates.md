@@ -319,7 +319,6 @@ _No issue activity for this date._
 |--------|------------------|
 | `global-workflow/feature/gfsv17_lowres_test` | Update g-w gfsv17 Branch to the Latest UFS_UTILS Submodule Update in gfs… |
 
-
 ### 💾 Work Summary
 Today, I focused on updating the `g-w gfsv17` branch to incorporate the latest changes from the UFS_UTILS submodule as part of the ongoing work on the global workflow. This update is crucial for ensuring that our model runs are aligned with the most recent improvements and fixes in the UFS_UTILS library. I committed the changes directly to the `global-workflow/feature/gfsv17_lowres_test` branch, preparing it for future integration into our main workflow.
 
@@ -453,8 +452,9 @@ _No issue activity for this date._
 | `UFS_UTILS/EE2_gfs17` | update sorc/global_cycle.fd/cycle.F90 · typo |
 | `UFS_UTILS/maint/gfs17_EE2_global` | Reapply "point to production/GFS.v17 in ccpp-physics" |
 
+
 ### 💾 Work Summary
-Today, I focused on enhancing the automation for the wiki updates across the AntonMFernando-NOAA repositories, ensuring that the scheduled execution times align with our operational needs. I implemented a comprehensive setup script to facilitate the migration of the wiki and adjusted the automation schedules to run at specific times, including updates at 23:59 UTC and 10 UTC. Additionally, I made minor corrections in the UFS_UTILS branches, addressing a typo in the cycle.F90 file and reapplying a previous change to point to the production GFS.v17 in ccpp-physics.
+Today, I focused on enhancing the automation processes for the wiki associated with the AntonMFernando-NOAA repositories, ensuring that updates occur at specific times to improve efficiency. I implemented a comprehensive setup script to facilitate wiki migration and adjusted the execution schedules to align with UTC timings. Additionally, I made minor corrections in the UFS_UTILS branches, including fixing a typo in the cycle.F90 file and reapplying a previous change to point to the production GFS.v17 in ccpp-physics. Overall, my work aimed to streamline the automation and ensure consistency across the repositories.
 
 ---
 
