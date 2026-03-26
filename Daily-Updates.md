@@ -309,9 +309,7 @@ On March 4, 2026, the developer updated EE2 Environment Variables: Replace NET-S
 _Tuesday_
 
 ### 🔀 Pull Requests
-| # | Repository | Title | Status |
-|---|------------|-------|--------|
-| [#4591](https://github.com/NOAA-EMC/global-workflow/pull/4591) | global-workflow | Update g-w gfsv17 Branch to the Latest UFS_UTILS Submodule Update in gfsv17 Branch | 🟣 Merged |
+_No pull request activity for this date._
 
 ### 🐛 Issues
 _No issue activity for this date._
@@ -321,8 +319,9 @@ _No issue activity for this date._
 |--------|------------------|
 | `global-workflow/feature/gfsv17_lowres_test` | Update g-w gfsv17 Branch to the Latest UFS_UTILS Submodule Update in gfs… |
 
+
 ### 💾 Work Summary
-Today, I merged the pull request [#4591](https://github.com/NOAA-EMC/global-workflow/pull/4591), which updated the g-w gfsv17 branch to incorporate the latest UFS_UTILS submodule updates. This change was essential for ensuring that our workflow remains aligned with the most recent developments in the UFS_UTILS library. Additionally, I worked on the branch `global-workflow/feature/gfsv17_lowres_test`, preparing it for future testing scenarios that leverage these updates.
+Today, I focused on updating the `g-w gfsv17` branch to incorporate the latest changes from the UFS_UTILS submodule as part of the ongoing work on the global workflow. This update is crucial for ensuring that our model runs are aligned with the most recent improvements and fixes in the UFS_UTILS library. I committed the changes directly to the `global-workflow/feature/gfsv17_lowres_test` branch, preparing it for future integration into our main workflow.
 
 ---
 
@@ -433,7 +432,6 @@ _No issue activity for this date._
 | Branch | Work Description |
 |--------|------------------|
 | `UFS_UTILS/maint/update_hash` | update sorc/global_cycle.fd/cycle.F90 · typo |
-
 
 ### 💾 Work Summary
 Today, I focused on enhancing the EMC_verif-global repository by merging [#216](https://github.com/NOAA-EMC/EMC_verif-global/pull/216), which involved renaming EE2 environment variables to align with the global workflow naming convention. This update ensures better compatibility across our systems. Additionally, I improved the weekly summary documentation by adding commit themes, reviews, comments, and narrative context. I also corrected a typo in the cycle.F90 file within the UFS_UTILS branch, ensuring our code remains clean and maintainable.
