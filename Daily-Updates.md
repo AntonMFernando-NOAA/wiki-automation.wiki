@@ -538,16 +538,15 @@ _Monday_
 _No pull request activity for this date._
 
 ### 🐛 Issues
-| # | Repository | Title | Status |
-|---|------------|-------|--------|
-| [#67](https://github.com/NOAA-EMC/wxflow/issues/67) | wxflow | Add `link_skip` Method to `FileHandler` for Hybrid Linking Behavior | ✅ Closed |
+_No issue activity for this date._
 
 ### 🌿 Branch Work
 | Branch | Work Description |
 |--------|------------------|
 | `GDASApp/main/EE2_global` | update HOMEgfs->HOMEglobal |
 
+
 ### 💾 Work Summary
-Today, I focused on updating the global configuration in the GDASApp by changing the variable from HOMEgfs to HOMEglobal in the EE2_global branch. This adjustment is aimed at ensuring consistency across the application's environment settings. I didn't work on any pull requests or other branches today, but this change is a crucial step toward improving our deployment process.
+Today, I focused on updating the global configuration for the GDASApp by modifying the variable HOMEgfs to HOMEglobal in the EE2_global branch. This change is aimed at streamlining the path references within the application, ensuring consistency across the environment settings. Although I didn't create any pull requests or make commits on existing PR branches, this adjustment is a crucial step towards improving the overall functionality of the app.
 
 ---
