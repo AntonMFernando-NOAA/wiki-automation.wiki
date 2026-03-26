@@ -216,7 +216,6 @@ _No issue activity for this date._
 | `global-workflow/feature/stnd_vars_jjob` | Update dev/jobs/JGLOBAL_FORECAST |
 | `global-workflow/fixture/convert_scripts_py` | update scripts example · update scripts · update slash issue |
 
-
 ### 💾 Work Summary
 Today, I focused on enhancing the global workflow by updating the job configurations in the `dev/jobs/JGLOBAL_FORECAST` file, which is crucial for our forecasting processes. Additionally, I worked on the `convert_scripts_py` branch, where I made several updates to the example scripts to improve their clarity and functionality. These changes are aimed at streamlining our script usage and ensuring they align with our current standards.
 
@@ -246,7 +245,10 @@ Today, I focused on enhancing the functionality of our workflow by updating the 
 _Monday_
 
 ### 🔀 Pull Requests
-_No pull request activity for this date._
+| # | Repository | Title | Status |
+|---|------------|-------|--------|
+| [#4634](https://github.com/NOAA-EMC/global-workflow/pull/4634) | global-workflow | HOTFIX: Update `verif_global` Submodule to Fix GFS-to-Global Variable Conversion Bug | 🟣 Merged |
+| [#223](https://github.com/NOAA-EMC/EMC_verif-global/pull/223) | EMC_verif-global | HOTFIX: Replace All GFS Variables with Global Variables | 🟣 Merged |
 
 ### 🐛 Issues
 _No issue activity for this date._
@@ -256,8 +258,9 @@ _No issue activity for this date._
 |--------|------------------|
 | `global-workflow/feature/stnd_vars_jjob` | update strict functions · update data wipe function · update data function |
 
+
 ### 💾 Work Summary
-Today, I focused on addressing a bug related to the GFS-to-Global variable conversion by updating the `verif_global` submodule in the hotfix branch, which is part of my work on [#4634](url). Additionally, I made enhancements to the `FIXglobal` functionality in [#223](url) and improved the strict functions, data wipe function, and overall data handling in the `global-workflow/feature/stnd_vars_jjob` branch. These updates are aimed at ensuring better data integrity and functionality across our global workflow processes.
+Today, I focused on addressing critical hotfixes related to variable conversions in the global workflow. I merged [#4634](https://github.com/NOAA-EMC/global-workflow/pull/4634) to update the `verif_global` submodule, which resolved a bug in the GFS-to-global variable conversion process. Additionally, I merged [#223](https://github.com/NOAA-EMC/EMC_verif-global/pull/223) to ensure that all instances of `gfs` variables were replaced with `global` variables, correcting an oversight from a previous update. I also made updates to the `strict functions`, `data wipe function`, and `data function` in the `global-workflow/feature/stnd_vars_jjob` branch to enhance overall functionality and maintain code integrity.
 
 ---
 
