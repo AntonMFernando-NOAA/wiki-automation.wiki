@@ -550,8 +550,9 @@ _No issue activity for this date._
 | `UFS_UTILS/EE2_gfs17` | update sorc/global_cycle.fd/cycle.F90 · typo |
 | `UFS_UTILS/maint/gfs17_EE2_global` | Reapply "point to production/GFS.v17 in ccpp-physics" |
 
+
 ### 💾 Work Summary
-Today, I focused on automating the wiki updates for the AntonMFernando-NOAA repositories, ensuring that the scheduled execution times align with UTC standards. I made several updates to the automation scripts, including a comprehensive setup script that facilitates wiki migration and adjusts the execution times to 23:59 UTC and 18:00 UTC for different tasks. Additionally, I addressed a typo in the global cycle file and reapplied a previous change to point to the production GFS.v17 in the ccpp-physics component. Overall, my work aimed to streamline the automation process and enhance the functionality of the wiki across the repositories.
+Today, I focused on enhancing the automation processes for the wiki associated with the AntonMFernando-NOAA repositories, ensuring that updates run at optimal times, specifically at 23:59 UTC and 10:00 UTC for daily updates. I also made adjustments to the repository name to reflect the correct usage of "wiki-automation" and created a comprehensive setup script that includes wiki migration. Additionally, I addressed a typo in the global cycle file and reapplied a previous change to point to the production GFS.v17 in the ccpp-physics component. Overall, my work aimed to streamline the automation and improve the accuracy of our repository configurations.
 
 ---
 
@@ -568,7 +569,6 @@ _No issue activity for this date._
 | Branch | Work Description |
 |--------|------------------|
 | `GDASApp/main/EE2_global` | update HOMEgfs->HOMEglobal |
-
 
 ### 💾 Work Summary
 Today, I focused on updating the global configuration for the GDASApp by changing the variable HOMEgfs to HOMEglobal in the EE2_global branch. This adjustment is part of my ongoing efforts to streamline our environment setup and ensure consistency across our deployment configurations. I didn't create any pull requests today, but I made sure to commit the changes directly to the branch to keep the workflow moving forward.
