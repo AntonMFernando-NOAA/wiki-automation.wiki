@@ -2,9 +2,7 @@
 _Wednesday_
 
 ### 🔀 Pull Requests
-| # | Repository | Title | Status |
-|---|------------|-------|--------|
-| [#4664](https://github.com/NOAA-EMC/global-workflow/pull/4664) | global-workflow | Eliminate Reliance on CI Platform Settings in `generate_workflows.sh` and Prioritize Hosts Configuration | 🟢 Open |
+_No pull request activity for this date._
 
 ### 🐛 Issues
 _No issue activity for this date._
@@ -14,8 +12,9 @@ _No issue activity for this date._
 |--------|------------------|
 | `global-workflow/bug/warning_wave` | update wave_sbs · create restart dirs only when copying · add NET specific logic |
 
+
 ### 💾 Work Summary
-Today, I focused on refining our workflows by adjusting the schedule from 19:59 UTC to 23:59 UTC across all relevant processes, ensuring better alignment with our deployment strategy. I also addressed an issue with shell operator precedence in the git commit/push step, which should streamline our version control operations. Additionally, I made updates to the `wave_sbs` in the `global-workflow/bug/warning_wave` branch, implementing logic specific to NET and creating restart directories only when necessary during the copying process. These changes will enhance the reliability and efficiency of our workflows moving forward.
+Today, I focused on enhancing the workflows by adjusting the schedule from 19:59 UTC to 23:59 UTC across all relevant processes, ensuring better alignment with our deployment strategy. Additionally, I corrected the shell operator precedence in the git commit/push step to prevent potential issues during automated deployments. I also made significant updates to the `wave_sbs` component in the `global-workflow/bug/warning_wave` branch, implementing logic to create restart directories only when copying and adding specific logic for NET configurations.
 
 ---
 
@@ -46,7 +45,6 @@ _No issue activity for this date._
 | Branch | Work Description |
 |--------|------------------|
 | `global-workflow/bug/generate_wf_hostfiles` | remove numbering · update -I option · update dev/workflow/hosts.py |
-
 
 ### 💾 Work Summary
 Today, I focused on refining the summaries in the PR tables and enhancing the LLM narrative by removing the commit-message lists to streamline the presentation. Additionally, I worked on the `global-workflow/bug/generate_wf_hostfiles` branch, where I removed unnecessary numbering and updated the `-I` option, along with making adjustments to the `dev/workflow/hosts.py` file to improve its functionality. These changes aim to enhance clarity and efficiency in our workflow processes.
