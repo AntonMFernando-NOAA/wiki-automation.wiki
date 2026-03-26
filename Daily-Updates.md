@@ -136,7 +136,6 @@ _Monday_
 | `global-workflow/bug/generate_wf_hostfiles` | Revert "update generate_workflow" · remove icsdir_root |
 | `global-workflow/hotfix/gempak` | update gempak jobs · update file copy requirement · add else and warning |
 
-
 ### 💾 Work Summary
 Today, I focused on converting the NET/global conversion scripts from Bash to Python, successfully merging the changes in [#4661](https://github.com/NOAA-EMC/global-workflow/pull/4661). I also reverted a previous update in the `generate_workflow` function to remove the `icsdir_root`, ensuring the workflow generation remains stable. Additionally, I updated the GEMPAK jobs in the hotfix branch, refining the file copy requirements and adding error handling to improve robustness.
 
@@ -146,18 +145,21 @@ Today, I focused on converting the NET/global conversion scripts from Bash to Py
 _Friday_
 
 ### 🔀 Pull Requests
-| # | Repository | Title | Status |
-|---|------------|-------|--------|
-| [#4658](https://github.com/NOAA-EMC/global-workflow/pull/4658) | global-workflow | Add GFS Low-Resolution Test Case | 🟢 Open |
+_No pull request activity for this date._
 
 ### 🐛 Issues
-_No issue activity._
+_No issue activity for this date._
 
-### 💻 Commits
-_No commits._
+### 🌿 Branch Work
+| Branch | Work Description |
+|--------|------------------|
+| `global-workflow/bug/generate_wf_hostfiles` | update generate_workflow |
+| `global-workflow/feature/lowres_CI` | add CI test files · add separate arch_tars config files · fixed shellcheck error |
+| `global-workflow/fixture/convert_scripts_py` | Fix import statement in global_net_converter.py · update script · update docstring |
+
 
 ### 💾 Work Summary
-On March 13, 2026, the developer opened a pull request in **global-workflow** to add GFS Low-Resolution Test Case ([#4658](https://github.com/NOAA-EMC/global-workflow/pull/4658)).
+Today, I focused on enhancing the global workflow by updating the `generate_workflow` function and refining the CI process for low-resolution configurations. I added new CI test files and separate configuration files for `arch_tars`, while also addressing a shellcheck error to improve code quality. Additionally, I fixed an import statement in `global_net_converter.py`, updated the script, and improved the docstring for clarity. These changes aim to streamline our workflow and ensure better maintainability moving forward.
 
 ---
 
