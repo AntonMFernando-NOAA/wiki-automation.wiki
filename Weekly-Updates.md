@@ -20,33 +20,6 @@ _Automatically maintained log of weekly GitHub activity._
 This week, I focused on addressing critical issues within the global workflow, particularly by implementing a hotfix to remove preamble sourcing in the `gempak` scripts, which I successfully merged in PR #4662. Additionally, I converted the NET/global conversion scripts from Bash to Python, enhancing their maintainability and performance, as reflected in PR #4661. I also took the opportunity to refactor the argument parsing and improve YAML list handling in `generate_workflows.sh`, ensuring better functionality and code clarity. These changes not only resolved existing bugs but also set the stage for future enhancements in our workflow processes.
 
 ---
-# Weekly Updates
-
-Automatically maintained log of weekly activity across NOAA-EMC/global-workflow.
-
----
-
-## Week of March 16–20, 2026
-_Automatically maintained log of weekly activity._
-
-### 🔀 Pull Requests
-| # | Repository | Title | Status |
-|---|------------|-------|--------|
-| [#4662](https://github.com/NOAA-EMC/global-workflow/pull/4662) | global-workflow | HOTFIX: Remove Preamble Sourcing in `gempak` Scripts | 🟣 Merged |
-| [#4661](https://github.com/NOAA-EMC/global-workflow/pull/4661) | global-workflow | Convert NET/global conversion scripts from Bash to Python | 🟣 Merged |
-| [#4664](https://github.com/NOAA-EMC/global-workflow/pull/4664) | global-workflow | Eliminate Reliance on CI Platform Settings in `generate_workflows.sh` and Prioritize Hosts Configuration | 🟢 Open |
-
-### 💻 Commits
-
-**global-workflow**
-- [`5264907`](https://github.com/AntonMFernando-NOAA/global-workflow/commit/5264907fdd20977af25b2fb19b007f99a8374bf4): Convert NET/global conversion scripts from Bash to Python (#4661)
-- [`c1f6cc5`](https://github.com/AntonMFernando-NOAA/global-workflow/commit/c1f6cc5d74b5e2c1fcced70045ff8c271c237903): HOTFIX: Remove Preamble Sourcing in `gempak` Scripts (#4662)
-
-### 💾 Work Summary
-During the week of March 16–20, 2026, the developer applied a hotfix in **global-workflow** that removed Preamble Sourcing in `gempak` Scripts ([#4662](https://github.com/NOAA-EMC/global-workflow/pull/4662)); converted NET/global conversion scripts from Bash to Python in **global-workflow** ([#4661](https://github.com/NOAA-EMC/global-workflow/pull/4661)); and opened a pull request in **global-workflow** to eliminate Reliance on CI Platform Settings in `generate_workflows.sh` and Prioritize Hosts Configuration ([#4664](https://github.com/NOAA-EMC/global-workflow/pull/4664)).
-
----
-
 ## Week of March 09–13, 2026
 _Automatically maintained log of weekly activity._
 
