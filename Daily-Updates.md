@@ -345,6 +345,26 @@ On March 3, 2026, the developer updated g-w gfsv17 Branch to the Latest UFS_UTIL
 
 ---
 
+## March 02, 2026
+_Monday_
+
+### 🔀 Pull Requests
+_No pull request activity for this date._
+
+### 🐛 Issues
+_No issue activity for this date._
+
+### 🌿 Branch Work
+| Branch | Work Description |
+|--------|------------------|
+| `global-workflow/feature/stnd_vars_jjob` | Move NCO standard vars from config.base.j2 to jjob_standard_vars.sh · update JJOBS · seperate shell setup and variables |
+
+
+### 💾 Work Summary
+Today, I focused on enhancing the NCO standard variables by moving them from `config.base.j2` to `jjob_standard_vars.sh`. This change aims to streamline the JJOBS configuration and improve the separation between shell setup and variable definitions. By organizing these components more effectively, I hope to make future modifications easier and more intuitive.
+
+---
+
 ## March 2, 2026
 _Monday_
 
@@ -455,7 +475,6 @@ _No pull request activity for this date._
 | Branch | Work Description |
 |--------|------------------|
 | `GDASApp/main/EE2_global` | update HOMEgfs->HOMEglobal |
-
 
 ### 💾 Work Summary
 Today, I focused on updating the global configuration in the GDASApp by changing the variable from HOMEgfs to HOMEglobal in the EE2_global branch. This adjustment is aimed at ensuring consistency across the application's environment settings. I didn't work on any pull requests or other branches today, but this change is a crucial step toward improving our deployment process.
