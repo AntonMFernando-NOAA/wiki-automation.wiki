@@ -115,7 +115,6 @@ _No issue activity for this date._
 |--------|------------------|
 | `global-workflow/bug/generate_wf_hostfiles` | changed ICSDIR_ROOT in yamls · Update dev/workflow/generate_workflows.sh · Add default argument to create_experiment test |
 
-
 ### 💾 Work Summary
 Today, I focused on a hotfix to remove preamble sourcing in `gempak` scripts as part of [#4662](url). Additionally, I made several updates to the `global-workflow/bug/generate_wf_hostfiles` branch, including changing the ICSDIR_ROOT in YAML files and enhancing the `generate_workflows.sh` script by adding a default argument to the `create_experiment` test. These changes aim to streamline our workflow processes and improve the overall functionality of the scripts.
 
@@ -140,8 +139,9 @@ _Monday_
 | `global-workflow/bug/generate_wf_hostfiles` | Revert "update generate_workflow" · remove icsdir_root |
 | `global-workflow/hotfix/gempak` | update gempak jobs · update file copy requirement · add else and warning |
 
+
 ### 💾 Work Summary
-Today, I focused on enhancing the global workflow by converting the NET/global conversion scripts from Bash to Python, which I successfully merged in [#4661](https://github.com/NOAA-EMC/global-workflow/pull/4661). Additionally, I reverted a previous update to the `generate_workflow` script to remove the `icsdir_root` variable, ensuring stability in the workflow generation process. I also made updates to the GEMPAK jobs, refining the file copy requirements and adding error handling to improve robustness.
+Today, I focused on enhancing the global workflow by converting the NET/global conversion scripts from Bash to Python, which I successfully merged in [#4661](https://github.com/NOAA-EMC/global-workflow/pull/4661). Additionally, I reverted a previous update to the `generate_workflow` function to remove the `icsdir_root` variable, ensuring stability in the bug fix branch. I also made updates to the gempak jobs in the hotfix branch, refining the file copy requirements and adding error handling to improve robustness.
 
 ---
 
