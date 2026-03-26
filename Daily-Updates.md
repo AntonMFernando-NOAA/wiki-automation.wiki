@@ -160,7 +160,9 @@ Today, I focused on improving our workflow scripts by converting the NET/global 
 _Friday_
 
 ### 🔀 Pull Requests
-_No pull request activity for this date._
+| # | Repository | Title | Status |
+|---|------------|-------|--------|
+| [#4658](https://github.com/NOAA-EMC/global-workflow/pull/4658) | global-workflow | Add GFS Low-Resolution Test Case | ⬜ Draft |
 
 ### 🐛 Issues
 _No issue activity for this date._
@@ -174,7 +176,7 @@ _No issue activity for this date._
 
 
 ### 💾 Work Summary
-Today, I focused on enhancing the global workflow by updating the `generate_workflow` function to improve its efficiency. I also added CI test files and configured separate archive tar files in the low-resolution CI branch, while addressing a shellcheck error to ensure better code quality. Additionally, I fixed an import statement in `global_net_converter.py` and updated the associated script and its documentation to reflect the latest changes.
+Today, I focused on enhancing the GFS Low-Resolution Test Case by working on the open PR [#4658](https://github.com/NOAA-EMC/global-workflow/pull/4658), where I added CI test files and separate arch_tars configuration files while also addressing some shellcheck errors. Additionally, I updated the generate_workflow function in the bug branch and made improvements to the global_net_converter.py script in the fixture branch, ensuring that the import statements were corrected and the documentation was updated accordingly. Overall, my work aimed to improve the testing framework and streamline the workflow for low-resolution configurations.
 
 ---
 
