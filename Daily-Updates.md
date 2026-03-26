@@ -302,7 +302,6 @@ _No issue activity for this date._
 | `global-workflow/feature/stnd_vars_jjob` | replace gfs->global · update dev/jobs/JGLOBAL_ATMOS_ANALYSIS · upadte script path |
 | `EMC_verif-global/maint/rename_hotfix` | update FIXglobal |
 
-
 ### 💾 Work Summary
 Today, I focused on renaming environment variables in the global workflow to enhance clarity and consistency, successfully merging [#4540](https://github.com/NOAA-EMC/global-workflow/pull/4540) to replace NET-specific naming with a global standard. I also made updates in the `dev/jobs/JGLOBAL_ATMOS_ANALYSIS` file and adjusted the script path in the `global-workflow/feature/stnd_vars_jjob` branch to reflect these changes. Additionally, I worked on the `EMC_verif-global/maint/rename_hotfix` branch to update the FIXglobal, ensuring that all references are aligned with the new naming conventions.
 
@@ -462,8 +461,9 @@ _No issue activity for this date._
 |--------|------------------|
 | `global-workflow/feature/stnd_vars_jjob` | Move NCO standard vars from config.base.j2 to jjob_standard_vars.sh · update JJOBS · seperate shell setup and variables |
 
+
 ### 💾 Work Summary
-Today, I focused on enhancing the NCO standard variables by moving them from `config.base.j2` to `jjob_standard_vars.sh`. This change aims to streamline the configuration process for JJOBS and improve the organization of shell setup and variable definitions. By separating these components, I hope to make future updates easier and more efficient.
+Today, I focused on enhancing the NCO standard variables by moving them from `config.base.j2` to `jjob_standard_vars.sh` within the `global-workflow/feature/stnd_vars_jjob` branch. This change aims to streamline the JJOBS configuration and improve the separation of shell setup and variable definitions, making the overall workflow more efficient and maintainable.
 
 ---
 
