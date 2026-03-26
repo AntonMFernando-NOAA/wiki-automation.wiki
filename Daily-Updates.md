@@ -390,7 +390,9 @@ On March 4, 2026, the developer updated EE2 Environment Variables: Replace NET-S
 _Tuesday_
 
 ### 🔀 Pull Requests
-_No pull request activity for this date._
+| # | Repository | Title | Status |
+|---|------------|-------|--------|
+| [#4591](https://github.com/NOAA-EMC/global-workflow/pull/4591) | global-workflow | Update g-w gfsv17 Branch to the Latest UFS_UTILS Submodule Update in gfsv17 Branch | 🟣 Merged |
 
 ### 🐛 Issues
 _No issue activity for this date._
@@ -400,8 +402,9 @@ _No issue activity for this date._
 |--------|------------------|
 | `global-workflow/feature/gfsv17_lowres_test` | Update g-w gfsv17 Branch to the Latest UFS_UTILS Submodule Update in gfs… |
 
+
 ### 💾 Work Summary
-Today, I focused on updating the `g-w gfsv17` branch to incorporate the latest changes from the UFS_UTILS submodule as part of the ongoing work on the global workflow. This update is crucial for ensuring that our model runs are aligned with the most recent improvements and fixes in the UFS_UTILS library. I committed the changes directly to the `global-workflow/feature/gfsv17_lowres_test` branch, preparing it for future integration into our main workflow.
+I merged the pull request [#4591](https://github.com/NOAA-EMC/global-workflow/pull/4591), which updated the g-w gfsv17 branch to incorporate the latest UFS_UTILS submodule changes. Additionally, I worked on the branch `global-workflow/feature/gfsv17_lowres_test`, ensuring that it reflects these updates as well. This work is crucial for maintaining compatibility with the latest utilities and improving the overall functionality of our global workflow system.
 
 ---
 
