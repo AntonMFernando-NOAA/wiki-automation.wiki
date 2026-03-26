@@ -1,3 +1,25 @@
+## Week of March 16–20, 2026
+_Automatically maintained log of weekly GitHub activity._
+
+### 🔀 Pull Requests
+| # | Repository | Title | Status |
+|---|------------|-------|--------|
+| [#4662](https://github.com/NOAA-EMC/global-workflow/pull/4662) | global-workflow | HOTFIX: Remove Preamble Sourcing in `gempak` Scripts | 🟣 Merged |
+| [#4661](https://github.com/NOAA-EMC/global-workflow/pull/4661) | global-workflow | Convert NET/global conversion scripts from Bash to Python | 🟣 Merged |
+
+### 🌿 Branch Work
+| Branch | Work Commits |
+|--------|--------------|
+| `global-workflow/bug/generate_wf_hostfiles` | Refactor argument parsing and enhance YAML list handling in generate_workflows.sh · double quotes · Update dev/workflow/generate_workflows.sh · update generate_workflow.sh |
+| `global-workflow/bug/warning_wave` | HOTFIX: Remove Preamble Sourcing in `gempak` Scripts (#4662) · Convert NET/global conversion scripts from Bash to Python (#4661) |
+| `global-workflow/feature/lowres_CI` | HOTFIX: Remove Preamble Sourcing in `gempak` Scripts (#4662) · Convert NET/global conversion scripts from Bash to Python (#4661) |
+| `global-workflow/hotfix/gempak` | HOTFIX: Remove Preamble Sourcing in `gempak` Scripts (#4662) · better code · add else and warning · update file copy requirement |
+
+
+### 💾 Work Summary
+This week, I focused on addressing critical issues within the global workflow, particularly by implementing a hotfix to remove preamble sourcing in the `gempak` scripts, which I successfully merged in PR #4662. Additionally, I converted the NET/global conversion scripts from Bash to Python, enhancing their maintainability and performance, as reflected in PR #4661. I also took the opportunity to refactor the argument parsing and improve YAML list handling in `generate_workflows.sh`, ensuring better functionality and code clarity. These changes not only resolved existing bugs but also set the stage for future enhancements in our workflow processes.
+
+---
 # Weekly Updates
 
 Automatically maintained log of weekly activity across NOAA-EMC/global-workflow.
