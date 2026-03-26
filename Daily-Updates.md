@@ -177,7 +177,6 @@ _No issue activity for this date._
 | `global-workflow/feature/gfsv17_lowres_test` | update yaml · update script to add ARCH_WARMICFREQ · update all the arch_tars configs for consistencey |
 | `global-workflow/fixture/convert_scripts_py` | update variable_name_converter.py · remove scripts · update script name |
 
-
 ### 💾 Work Summary
 Today, I focused on enhancing the global workflow by improving the consistency of architecture configurations and refining the script organization. I updated the YAML files and scripts in the `global-workflow/feature/gfsv17_lowres_test` branch, specifically adding `ARCH_WARMICFREQ` and ensuring all `arch_tars` configurations were aligned. Additionally, I worked on the `global-workflow/fixture/convert_scripts_py` branch, where I streamlined the `variable_name_converter.py` by removing unnecessary scripts and updating the script name for clarity.
 
@@ -299,6 +298,26 @@ _No issue activity._
 
 ### 💾 Work Summary
 On March 6, 2026, the developer renamed EE2 Environment Variables: Replace NET-Specific (VARgfs) with Global (VARglobal) Naming in **global-workflow** ([#4540](https://github.com/NOAA-EMC/global-workflow/pull/4540)).
+
+---
+
+## March 05, 2026
+_Thursday_
+
+### 🔀 Pull Requests
+_No pull request activity for this date._
+
+### 🐛 Issues
+_No issue activity for this date._
+
+### 🌿 Branch Work
+| Branch | Work Description |
+|--------|------------------|
+| `global-workflow/feature/stnd_vars_jjob` | add separate scripts · remove and shuffle functions · update strict fucntions |
+
+
+### 💾 Work Summary
+Today, I focused on refining the environment variables for our EE2 setup by replacing NET-specific variables with global ones in the context of [#2073](url). Additionally, I worked on the `global-workflow/feature/stnd_vars_jjob` branch, where I added separate scripts, shuffled some functions around, and updated strict functions to improve overall code organization and clarity. This work is aimed at enhancing the maintainability and scalability of our project as we prepare for upcoming features.
 
 ---
 
