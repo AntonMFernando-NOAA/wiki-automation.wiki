@@ -1,6 +1,6 @@
 # Anton Fernando — global-workflow Personal Wiki
 
-Personal activity log for work on [NOAA-EMC/global-workflow](https://github.com/NOAA-EMC/global-workflow) and [NOAA-EMC/GDASapp](https://github.com/NOAA-EMC/GDASapp).
+Personal activity log for work on [NOAA-EMC/global-workflow](https://github.com/NOAA-EMC/global-workflow) and other NOAA-EMC repos.
 
 ## Pages
 
