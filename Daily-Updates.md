@@ -32,8 +32,9 @@ _No issue activity for this date._
 |--------|------------------|
 | `global-workflow/bug/warning_wave` | update wave_sbs · create restart dirs only when copying · add NET specific logic |
 
+
 ### 💾 Work Summary
-Today, I focused on enhancing the workflows by adjusting the schedule from 19:59 UTC to 23:59 UTC across all relevant processes, ensuring better alignment with our deployment strategy. Additionally, I corrected the shell operator precedence in the git commit/push step to prevent potential issues during automated deployments. I also made significant updates to the `wave_sbs` component in the `global-workflow/bug/warning_wave` branch, implementing logic to create restart directories only when copying and adding specific logic for NET configurations.
+Today, I focused on refining our workflows by adjusting the schedule from 19:59 UTC to 23:59 UTC across all relevant processes, ensuring better alignment with our operational needs. I also corrected the shell operator precedence in the git commit/push step to prevent potential issues during automated deployments. Additionally, I made updates to the `wave_sbs` in the `global-workflow/bug/warning_wave` branch, implementing logic to create restart directories only when copying files and adding specific conditions for NET configurations.
 
 ---
 
