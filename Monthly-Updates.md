@@ -2,7 +2,12 @@
 
 ---
 
-- **March 2026**: This month, I focused on several critical updates and improvements across various repositories. In GDASApp, I worked on removing preamble sourcing from scripts and updated environment variables to align with the EE2 global workflow naming convention. Additionally, I converted NET/global conversion scripts from Bash to Python, enhancing maintainability and performance. In the global-workflow repository, I addressed multiple bugs and implemented hotfixes, including updates to gempak jobs and variable conversions to ensure consistency across our systems. I also initiated work on several branches to further refine our CI processes and standardize variable management, setting the stage for future enhancements.
+- **March 2026**:
+  - I merged a hotfix in the gempak repository to remove preamble sourcing in scripts, ensuring cleaner and more maintainable code.  
+  - I converted several NET/global conversion scripts from Bash to Python, improving the efficiency and readability of the codebase in global-workflow.  
+  - I updated the EE2 environment variables in both GDASApp and UFS_UTILS to replace NET-specific variables with global ones, aligning with the new naming conventions.  
+  - I worked on multiple branches in global-workflow to enhance functionality, including updating the generate_workflow script and improving documentation for strict mode behavior.  
+  - I opened an issue in GDASApp to address the need for removing preamble sourcing in GDAS scripts, aiming to streamline the workflow further.
 
 - **February 2026**: This month, I focused on enhancing compatibility across various components of our codebase by updating naming conventions and ensuring alignment with the global workflow. I made significant changes to the UFS_UTILS submodule, transitioning from NET-specific variables to a more global naming scheme, which involved updating multiple scripts in both EMC_verif-global and GSI-monitor. Additionally, I addressed some legacy references that were no longer relevant, streamlining our code and improving maintainability. Overall, my efforts were aimed at ensuring a smoother integration and consistency across our projects as we move towards a more unified workflow.
 
