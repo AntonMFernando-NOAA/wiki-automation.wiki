@@ -297,6 +297,6 @@ _No pull request activity for this date._
 _No issue activity for this date._
 
 ### 💾 Work Summary
-Today, I focused on enhancing the global-workflow by opening a new issue, [#3910](https://github.com/NOAA-EMC/global-workflow/issues/3910), to migrate template variables from Jinja to Python. This change aims to improve the maintainability and flexibility of our templates. I did not have any pull requests or commits on existing branches, but I laid the groundwork for future work on this migration.
+Today, I opened a new issue, [#3910](https://github.com/NOAA-EMC/global-workflow/issues/3910), to address the enhancement of our archiving process by migrating template variables from Jinja to Python. This change aims to improve the maintainability and flexibility of our global workflow system, making it easier to manage and update templates in the future.
 
 ---
