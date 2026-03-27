@@ -19,6 +19,48 @@ _Automatically maintained log of weekly GitHub activity._
 This week, I focused on addressing critical issues in the global-workflow repository. I merged two important pull requests: [#4662](https://github.com/NOAA-EMC/global-workflow/pull/4662), which involved a hotfix to remove preamble sourcing in `gempak` scripts, and [#4661](https://github.com/NOAA-EMC/global-workflow/pull/4661), where I converted the NET/global conversion scripts from Bash to Python for better maintainability. Additionally, I refactored the argument parsing and enhanced YAML list handling in `generate_workflows.sh`, ensuring that the script is more robust and user-friendly. I also made further improvements in various branches by applying the hotfix and refining the code structure, which will help streamline our workflow processes moving forward.
 
 ---
+## Week of March 16–20, 2026
+_Automatically maintained log of weekly GitHub activity._
+
+### 🔀 Pull Requests
+| # | Repository | Title | Status |
+|---|------------|-------|--------|
+| [#4662](https://github.com/NOAA-EMC/global-workflow/pull/4662) | global-workflow | HOTFIX: Remove Preamble Sourcing in `gempak` Scripts | 🟣 Merged |
+| [#4661](https://github.com/NOAA-EMC/global-workflow/pull/4661) | global-workflow | Convert NET/global conversion scripts from Bash to Python | 🟣 Merged |
+
+### 🌿 Branch Work
+| Branch | Work Commits |
+|--------|--------------|
+| `global-workflow/bug/generate_wf_hostfiles` | Refactor argument parsing and enhance YAML list handling in generate_workflows.sh · double quotes · Update dev/workflow/generate_workflows.sh · update generate_workflow.sh |
+| `global-workflow/bug/warning_wave` | HOTFIX: Remove Preamble Sourcing in `gempak` Scripts (#4662) · Convert NET/global conversion scripts from Bash to Python (#4661) |
+| `global-workflow/feature/lowres_CI` | HOTFIX: Remove Preamble Sourcing in `gempak` Scripts (#4662) · Convert NET/global conversion scripts from Bash to Python (#4661) |
+| `global-workflow/hotfix/gempak` | HOTFIX: Remove Preamble Sourcing in `gempak` Scripts (#4662) · better code · add else and warning · update file copy requirement |
+
+### 💾 Work Summary
+This week, I focused on addressing critical issues in the global-workflow repository. I merged two important pull requests: [#4662](https://github.com/NOAA-EMC/global-workflow/pull/4662), which involved a hotfix to remove preamble sourcing in `gempak` scripts, and [#4661](https://github.com/NOAA-EMC/global-workflow/pull/4661), where I converted the NET/global conversion scripts from Bash to Python for better maintainability. Additionally, I refactored the argument parsing and enhanced YAML list handling in `generate_workflows.sh`, ensuring that the script is more robust and user-friendly. I also made further improvements in various branches by applying the hotfix and refining the code structure, which will help streamline our workflow processes moving forward.
+
+---
+## Week of March 16–20, 2026
+_Automatically maintained log of weekly GitHub activity._
+
+### 🔀 Pull Requests
+| # | Repository | Title | Status |
+|---|------------|-------|--------|
+| [#4662](https://github.com/NOAA-EMC/global-workflow/pull/4662) | global-workflow | HOTFIX: Remove Preamble Sourcing in `gempak` Scripts | 🟣 Merged |
+| [#4661](https://github.com/NOAA-EMC/global-workflow/pull/4661) | global-workflow | Convert NET/global conversion scripts from Bash to Python | 🟣 Merged |
+
+### 🌿 Branch Work
+| Branch | Work Commits |
+|--------|--------------|
+| `global-workflow/bug/generate_wf_hostfiles` | Refactor argument parsing and enhance YAML list handling in generate_workflows.sh · double quotes · Update dev/workflow/generate_workflows.sh · update generate_workflow.sh |
+| `global-workflow/bug/warning_wave` | HOTFIX: Remove Preamble Sourcing in `gempak` Scripts (#4662) · Convert NET/global conversion scripts from Bash to Python (#4661) |
+| `global-workflow/feature/lowres_CI` | HOTFIX: Remove Preamble Sourcing in `gempak` Scripts (#4662) · Convert NET/global conversion scripts from Bash to Python (#4661) |
+| `global-workflow/hotfix/gempak` | HOTFIX: Remove Preamble Sourcing in `gempak` Scripts (#4662) · better code · add else and warning · update file copy requirement |
+
+### 💾 Work Summary
+This week, I focused on addressing critical issues in the global-workflow repository. I merged two important pull requests: [#4662](https://github.com/NOAA-EMC/global-workflow/pull/4662), which involved a hotfix to remove preamble sourcing in `gempak` scripts, and [#4661](https://github.com/NOAA-EMC/global-workflow/pull/4661), where I converted the NET/global conversion scripts from Bash to Python for better maintainability. Additionally, I refactored the argument parsing and enhanced YAML list handling in `generate_workflows.sh`, ensuring that the script is more robust and user-friendly. I also made further improvements in various branches by applying the hotfix and refining the code structure, which will help streamline our workflow processes moving forward.
+
+---
 
 ## Week of March 9–13, 2026
 _Automatically maintained log of weekly GitHub activity._
