@@ -12,7 +12,6 @@ _No issue activity for this date._
 |--------|------------------|
 | `global-workflow/bug/warning_wave` | remove input files |
 
-
 ### 💾 Work Summary
 Today, I focused on enhancing the pull request management system by implementing various fixes and features, including the addition of a search for open PRs to capture backfilled and updated ones, and improving the display of newly-opened PRs in the table. I also worked on ensuring that draft PRs are correctly represented and tracked, while making necessary adjustments to the configuration file to allow for scheduling toggles. Additionally, I removed unnecessary input files from the global-workflow/bug/warning_wave branch to streamline the process. Overall, my efforts were aimed at improving the functionality and usability of the PR tracking system.
 
@@ -285,5 +284,19 @@ _No issue activity for this date._
 
 ### 💾 Work Summary
 Today, I focused on renaming environment variables in the global workflow to enhance clarity and consistency, successfully merging [#4540](https://github.com/NOAA-EMC/global-workflow/pull/4540) to replace NET-specific naming with a global standard. I also made updates in the `dev/jobs/JGLOBAL_ATMOS_ANALYSIS` file and adjusted the script path in the `global-workflow/feature/stnd_vars_jjob` branch to reflect these changes. Additionally, I worked on the `EMC_verif-global/maint/rename_hotfix` branch to update the FIXglobal, ensuring that all references are aligned with the new naming conventions.
+
+---
+
+## August 4, 2025
+_Monday_
+
+### 🔀 Pull Requests
+_No pull request activity for this date._
+
+### 🐛 Issues
+_No issue activity for this date._
+
+### 💾 Work Summary
+_No activity recorded for August 04, 2025._
 
 ---
