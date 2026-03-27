@@ -6,19 +6,20 @@ _Automatically maintained log of weekly GitHub activity._
 |---|------------|-------|--------|
 | [#4662](https://github.com/NOAA-EMC/global-workflow/pull/4662) | global-workflow | HOTFIX: Remove Preamble Sourcing in `gempak` Scripts | 🟣 Merged |
 | [#4661](https://github.com/NOAA-EMC/global-workflow/pull/4661) | global-workflow | Convert NET/global conversion scripts from Bash to Python | 🟣 Merged |
+| [#4664](https://github.com/NOAA-EMC/global-workflow/pull/4664) | global-workflow | Eliminate Reliance on CI Platform Settings in `generate_workflows.sh` and Prioritize Hosts Configuration | 🟢 Open |
 
 ### 🌿 Branch Work
-| Branch | Work Commits |
-|--------|--------------|
-| `global-workflow/bug/generate_wf_hostfiles` | Refactor argument parsing and enhance YAML list handling in generate_workflows.sh · double quotes · Update dev/workflow/generate_workflows.sh · update generate_workflow.sh |
-| `global-workflow/bug/warning_wave` | HOTFIX: Remove Preamble Sourcing in `gempak` Scripts (#4662) · Convert NET/global conversion scripts from Bash to Python (#4661) |
-| `global-workflow/feature/lowres_CI` | HOTFIX: Remove Preamble Sourcing in `gempak` Scripts (#4662) · Convert NET/global conversion scripts from Bash to Python (#4661) |
-| `global-workflow/hotfix/gempak` | HOTFIX: Remove Preamble Sourcing in `gempak` Scripts (#4662) · better code · add else and warning · update file copy requirement |
+| Branch | Work Description |
+|--------|------------------|
+| `global-workflow/bug/generate_wf_hostfiles` | Revert "update generate_workflow" · remove icsdir_root · changed ICSDIR_ROOT in yamls |
+| `global-workflow/hotfix/gempak` | update gempak jobs · update file copy requirement · add else and warning |
+
 
 ### 💾 Work Summary
-This week, I focused on addressing critical issues in the global-workflow repository. I merged two important pull requests: [#4662](https://github.com/NOAA-EMC/global-workflow/pull/4662), which involved a hotfix to remove preamble sourcing in `gempak` scripts, and [#4661](https://github.com/NOAA-EMC/global-workflow/pull/4661), where I converted the NET/global conversion scripts from Bash to Python for better maintainability. Additionally, I refactored the argument parsing and enhanced YAML list handling in `generate_workflows.sh`, ensuring that the script is more robust and user-friendly. I also made further improvements in various branches by applying the hotfix and refining the code structure, which will help streamline our workflow processes moving forward.
+This week, I focused on several key improvements in the global-workflow repository. I merged two pull requests: [#4662](https://github.com/NOAA-EMC/global-workflow/pull/4662), which addressed a hotfix to remove preamble sourcing in `gempak` scripts, and [#4661](https://github.com/NOAA-EMC/global-workflow/pull/4661), where I converted NET/global conversion scripts from Bash to Python. Additionally, I began work on a new branch, global-workflow/bug/generate_wf_hostfiles, to revert a previous update to `generate_workflow`, remove `icsdir_root`, and change `ICSDIR_ROOT` in YAML files. I also opened an issue in GDASApp, [#2092](https://github.com/NOAA-EMC/GDASApp/issues/2092), to remove preamble sourcing in GDAS scripts, and reviewed [#4664](https://github.com/NOAA-EMC/global-workflow/pull/4664), providing comments on the proposed changes to prioritize hosts configuration in `generate_workflows.sh`.
 
 ---
+
 ## Week of March 16–20, 2026
 _Automatically maintained log of weekly GitHub activity._
 
@@ -40,6 +41,7 @@ _Automatically maintained log of weekly GitHub activity._
 This week, I focused on addressing critical issues in the global-workflow repository. I merged two important pull requests: [#4662](https://github.com/NOAA-EMC/global-workflow/pull/4662), which involved a hotfix to remove preamble sourcing in `gempak` scripts, and [#4661](https://github.com/NOAA-EMC/global-workflow/pull/4661), where I converted the NET/global conversion scripts from Bash to Python for better maintainability. Additionally, I refactored the argument parsing and enhanced YAML list handling in `generate_workflows.sh`, ensuring that the script is more robust and user-friendly. I also made further improvements in various branches by applying the hotfix and refining the code structure, which will help streamline our workflow processes moving forward.
 
 ---
+
 ## Week of March 16–20, 2026
 _Automatically maintained log of weekly GitHub activity._
 
@@ -81,7 +83,6 @@ _Automatically maintained log of weekly GitHub activity._
 | `global-workflow/feature/lowres_CI` | add CI test files · add separate arch_tars config files · fixed shellcheck error |
 | `global-workflow/feature/stnd_vars_jjob` | update strict functions · update data wipe function · update data function |
 | `global-workflow/fixture/convert_scripts_py` | update python scripts · update converters · update scripts example |
-
 
 ### 💾 Work Summary
 This week, I focused on enhancing the global workflow by merging several important pull requests, including [#4638](https://github.com/NOAA-EMC/global-workflow/pull/4638), which introduced standard variable separation and dedicated scripts for Bash utilities and preamble functions. I also addressed a critical bug related to GFS-to-global variable conversion with [#4634](https://github.com/NOAA-EMC/global-workflow/pull/4634), ensuring that the `verif_global` submodule was updated correctly. Additionally, I made a hotfix in [#223](https://github.com/NOAA-EMC/EMC_verif-global/pull/223) to replace all instances of `gfs` variables with `global` variables, correcting an oversight from a previous update. Beyond the pull requests, I worked on the global-workflow/bug/generate_wf_hostfiles branch to update the workflow generation process and made significant progress on the global-workflow/feature/gfsv17_lowres_test branch by updating YAML configurations and scripts for consistency. I also added CI test files and addressed shellcheck errors in the global-workflow/feature/lowres_CI branch, further improving our code quality and testing framework.
