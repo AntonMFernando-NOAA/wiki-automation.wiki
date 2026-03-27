@@ -10,11 +10,11 @@ _No issue activity for this date._
 ### 🌿 Branch Work
 | Branch | Work Description |
 |--------|------------------|
-| `wiki-automation/my_wiki` | Add 'wiki-automation' to ignored repositories |
 | `global-workflow/bug/warning_wave` | remove input files |
 
+
 ### 💾 Work Summary
-Today, I focused on enhancing the pull request management system and improving the wiki automation. I restored the logic for tracking active PR branches while ensuring draft PR support remains intact, and I updated the PR table to only display PRs with commits. Additionally, I implemented a feature to insert wiki entries in the correct chronological order during backfill and made several updates to scripts, including upgrading actions to Node.js 24. I also addressed some issues with YAML-breaking heredocs and eliminated the use of wrong commits, while refining the tracking of branch commits and updating the ignored repositories list for the wiki automation.
+Today, I focused on enhancing the pull request management system by implementing various fixes and features, including the addition of a search for open PRs to capture backfilled and updated ones, and improving the display of newly-opened PRs in the table. I also worked on ensuring that draft PRs are correctly represented and tracked, while making necessary adjustments to the configuration file to allow for scheduling toggles. Additionally, I removed unnecessary input files from the global-workflow/bug/warning_wave branch to streamline the process. Overall, my efforts were aimed at improving the functionality and usability of the PR tracking system.
 
 ---
 
@@ -133,7 +133,6 @@ _No issue activity for this date._
 | Branch | Work Description |
 |--------|------------------|
 | `global-workflow/bug/generate_wf_hostfiles` | changed ICSDIR_ROOT in yamls · Update dev/workflow/generate_workflows.sh · Add default argument to create_experiment test |
-
 
 ### 💾 Work Summary
 Today, I focused on refining the `generate_workflows.sh` script and addressing a hotfix related to the `gempak` scripts. I merged the changes from [#4662](https://github.com/NOAA-EMC/global-workflow/pull/4662), which removed unnecessary preamble sourcing, and I continued my work on the global-workflow/bug/generate_wf_hostfiles branch by updating the ICSDIR_ROOT in the YAML files and adding a default argument to the create_experiment test. Additionally, I made adjustments to the workflow script to eliminate reliance on CI platform settings, which I am currently working on in the open pull request [#4664](https://github.com/NOAA-EMC/global-workflow/pull/4664).
