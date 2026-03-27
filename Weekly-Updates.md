@@ -45,7 +45,8 @@ _Automatically maintained log of weekly activity._
 During the week of March 09–13, 2026, the developer worked on standard variables separation in **global-workflow** ([#4638](https://github.com/NOAA-EMC/global-workflow/pull/4638)); applied a hotfix in **global-workflow** that updated `verif_global` Submodule to Fix GFS-to-Global Variable Conversion Bug ([#4634](https://github.com/NOAA-EMC/global-workflow/pull/4634)); applied a hotfix in **EMC_verif-global** that replaced All GFS Variables with Global Variables ([#223](https://github.com/NOAA-EMC/EMC_verif-global/pull/223)); opened a pull request in **global-workflow** to convert NET/global conversion scripts from Bash to Python ([#4661](https://github.com/NOAA-EMC/global-workflow/pull/4661)); opened a pull request in **global-workflow** to add GFS Low-Resolution Test Case ([#4658](https://github.com/NOAA-EMC/global-workflow/pull/4658)); and updated FIXglobal in **EMC_verif-global**.
 
 ---
-## Week of March 02–06, 2026
+
+## Week of March 2–6, 2026
 _Automatically maintained log of weekly GitHub activity._
 
 ### 🔀 Pull Requests
@@ -65,7 +66,7 @@ _Automatically maintained log of weekly GitHub activity._
 
 
 ### 💾 Work Summary
-This week, I focused on updating the EE2 environment variables across multiple repositories to align with the global workflow naming convention. I merged several pull requests, including [#4591](https://github.com/NOAA-EMC/global-workflow/pull/4591), which updated the g-w gfsv17 branch to the latest UFS_UTILS submodule, and [#2073](https://github.com/NOAA-EMC/GDASApp/pull/2073) and [#1132](https://github.com/ufs-community/UFS_UTILS/pull/1132), both of which replaced NET-specific variables (VARgfs) with the more appropriate global variable (VARglobal) in various scripts. Additionally, I worked on the global-workflow/feature/stnd_vars_jjob branch, where I moved NCO standard variables from config.base.j2 to jjob_standard_vars.sh and updated the JJOBS accordingly. I also made updates in the EMC_verif-global/maint/rename_hotfix branch to refine the FIXglobal configurations. Overall, my efforts were aimed at ensuring consistency and improving the maintainability of our workflows.
+This week, I focused on updating the EE2 environment variables across multiple repositories to align with the global workflow naming convention. I merged several pull requests, including [#2073](https://github.com/NOAA-EMC/GDASApp/pull/2073) and [#1132](https://github.com/ufs-community/UFS_UTILS/pull/1132), which involved replacing NET-specific variables like VARgfs with the more universal VARglobal in both GDASApp and UFS_UTILS. Additionally, I worked on the branch global-workflow/feature/gfsv17_lowres_test to ensure the global-workflow repository was updated with the latest UFS_UTILS submodule changes. I also made adjustments in the branch global-workflow/feature/stnd_vars_jjob by moving NCO standard variables to a new script and separating the shell setup from the variable definitions. Finally, I updated FIXglobal in the branch EMC_verif-global/maint/rename_hotfix to enhance our verification processes.
 
 ---
 
