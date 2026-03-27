@@ -20,8 +20,8 @@ This week, I focused on addressing critical issues in the global-workflow reposi
 
 ---
 
-## Week of March 09–13, 2026
-_Automatically maintained log of weekly activity._
+## Week of March 9–13, 2026
+_Automatically maintained log of weekly GitHub activity._
 
 ### 🔀 Pull Requests
 | # | Repository | Title | Status |
@@ -29,20 +29,20 @@ _Automatically maintained log of weekly activity._
 | [#4638](https://github.com/NOAA-EMC/global-workflow/pull/4638) | global-workflow | Standard Variables Separation and Dedicated Scripts for Bash_Utils and Preamble Functions | 🟣 Merged |
 | [#4634](https://github.com/NOAA-EMC/global-workflow/pull/4634) | global-workflow | HOTFIX: Update `verif_global` Submodule to Fix GFS-to-Global Variable Conversion Bug | 🟣 Merged |
 | [#223](https://github.com/NOAA-EMC/EMC_verif-global/pull/223) | EMC_verif-global | HOTFIX: Replace All GFS Variables with Global Variables | 🟣 Merged |
-| [#4661](https://github.com/NOAA-EMC/global-workflow/pull/4661) | global-workflow | Convert NET/global conversion scripts from Bash to Python | 🟢 Open |
-| [#4658](https://github.com/NOAA-EMC/global-workflow/pull/4658) | global-workflow | Add GFS Low-Resolution Test Case | 🟢 Open |
+| [#4658](https://github.com/NOAA-EMC/global-workflow/pull/4658) | global-workflow | Add GFS Low-Resolution Test Case | ⬜ Draft |
 
-### 💻 Commits
+### 🌿 Branch Work
+| Branch | Work Description |
+|--------|------------------|
+| `global-workflow/bug/generate_wf_hostfiles` | update generate_workflow |
+| `global-workflow/feature/gfsv17_lowres_test` | update yaml · update script to add ARCH_WARMICFREQ · update all the arch_tars configs for consistencey |
+| `global-workflow/feature/lowres_CI` | add CI test files · add separate arch_tars config files · fixed shellcheck error |
+| `global-workflow/feature/stnd_vars_jjob` | update strict functions · update data wipe function · update data function |
+| `global-workflow/fixture/convert_scripts_py` | update python scripts · update converters · update scripts example |
 
-**EMC_verif-global**
-- [`d7991ea`](https://github.com/AntonMFernando-NOAA/EMC_verif-global/commit/d7991eae9e73845b8feea11c9173eeec3c7e08f2): update FIXglobal (#223)
-
-**global-workflow**
-- [`bbe3091`](https://github.com/AntonMFernando-NOAA/global-workflow/commit/bbe30912a27ee72fda857bcd7abeb01b7507889c): HOTFIX: Update `verif_global` Submodule to Fix GFS-to-Global Variable Conversion Bug (#4634)
-- [`76dea63`](https://github.com/AntonMFernando-NOAA/global-workflow/commit/76dea6326568a9dc984c3bbd68ff0ea78762d823): Standard Variables Separation and Dedicated Scripts for Bash_Utils and Preamble Functions (#4638)
 
 ### 💾 Work Summary
-During the week of March 09–13, 2026, the developer worked on standard variables separation in **global-workflow** ([#4638](https://github.com/NOAA-EMC/global-workflow/pull/4638)); applied a hotfix in **global-workflow** that updated `verif_global` Submodule to Fix GFS-to-Global Variable Conversion Bug ([#4634](https://github.com/NOAA-EMC/global-workflow/pull/4634)); applied a hotfix in **EMC_verif-global** that replaced All GFS Variables with Global Variables ([#223](https://github.com/NOAA-EMC/EMC_verif-global/pull/223)); opened a pull request in **global-workflow** to convert NET/global conversion scripts from Bash to Python ([#4661](https://github.com/NOAA-EMC/global-workflow/pull/4661)); opened a pull request in **global-workflow** to add GFS Low-Resolution Test Case ([#4658](https://github.com/NOAA-EMC/global-workflow/pull/4658)); and updated FIXglobal in **EMC_verif-global**.
+This week, I focused on enhancing the global workflow by merging several important pull requests, including [#4638](https://github.com/NOAA-EMC/global-workflow/pull/4638), which introduced standard variable separation and dedicated scripts for Bash utilities and preamble functions. I also addressed a critical bug related to GFS-to-global variable conversion with [#4634](https://github.com/NOAA-EMC/global-workflow/pull/4634), ensuring that the `verif_global` submodule was updated correctly. Additionally, I made a hotfix in [#223](https://github.com/NOAA-EMC/EMC_verif-global/pull/223) to replace all instances of `gfs` variables with `global` variables, correcting an oversight from a previous update. Beyond the pull requests, I worked on the global-workflow/bug/generate_wf_hostfiles branch to update the workflow generation process and made significant progress on the global-workflow/feature/gfsv17_lowres_test branch by updating YAML configurations and scripts for consistency. I also added CI test files and addressed shellcheck errors in the global-workflow/feature/lowres_CI branch, further improving our code quality and testing framework.
 
 ---
 
@@ -63,7 +63,6 @@ _Automatically maintained log of weekly GitHub activity._
 | `global-workflow/feature/gfsv17_lowres_test` | Update g-w gfsv17 Branch to the Latest UFS_UTILS Submodule Update in gfs… |
 | `global-workflow/feature/stnd_vars_jjob` | Move NCO standard vars from config.base.j2 to jjob_standard_vars.sh · update JJOBS · seperate shell setup and variables |
 | `EMC_verif-global/maint/rename_hotfix` | update FIXglobal |
-
 
 ### 💾 Work Summary
 This week, I focused on updating the EE2 environment variables across multiple repositories to align with the global workflow naming convention. I merged several pull requests, including [#2073](https://github.com/NOAA-EMC/GDASApp/pull/2073) and [#1132](https://github.com/ufs-community/UFS_UTILS/pull/1132), which involved replacing NET-specific variables like VARgfs with the more universal VARglobal in both GDASApp and UFS_UTILS. Additionally, I worked on the branch global-workflow/feature/gfsv17_lowres_test to ensure the global-workflow repository was updated with the latest UFS_UTILS submodule changes. I also made adjustments in the branch global-workflow/feature/stnd_vars_jjob by moving NCO standard variables to a new script and separating the shell setup from the variable definitions. Finally, I updated FIXglobal in the branch EMC_verif-global/maint/rename_hotfix to enhance our verification processes.
