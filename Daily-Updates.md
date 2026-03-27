@@ -142,10 +142,14 @@ Today, I focused on refining the `generate_workflows.sh` script and addressing a
 _Monday_
 
 ### 🔀 Pull Requests
-_No pull request activity for this date._
+| # | Repository | Title | Status |
+|---|------------|-------|--------|
+| [#4661](https://github.com/NOAA-EMC/global-workflow/pull/4661) | global-workflow | Convert NET/global conversion scripts from Bash to Python | 🟣 Merged |
 
 ### 🐛 Issues
-_No issue activity for this date._
+| # | Repository | Title | Status |
+|---|------------|-------|--------|
+| [#2092](https://github.com/NOAA-EMC/GDASApp/issues/2092) | GDASApp | Remove Preamble Sourcing in GDAS Scripts | ✅ Closed |
 
 ### 🌿 Branch Work
 | Branch | Work Description |
@@ -153,8 +157,9 @@ _No issue activity for this date._
 | `global-workflow/bug/generate_wf_hostfiles` | Revert "update generate_workflow" · remove icsdir_root |
 | `global-workflow/hotfix/gempak` | update gempak jobs · update file copy requirement · add else and warning |
 
+
 ### 💾 Work Summary
-Today, I focused on improving our workflow scripts by converting the NET/global conversion scripts from Bash to Python as part of [#4661](url). Additionally, I made a couple of adjustments in the global workflow branches: I reverted a previous update to the generate_workflow script to remove the icsdir_root, and I updated the gempak jobs to enhance file copy requirements while adding conditional checks and warnings for better error handling.
+Today, I merged [#4661](https://github.com/NOAA-EMC/global-workflow/pull/4661), which involved converting the NET/global conversion scripts from Bash to Python, streamlining our workflow and enhancing maintainability. Additionally, I worked on the branch global-workflow/bug/generate_wf_hostfiles to revert the recent update to the generate_workflow function and removed the icsdir_root. I also made updates on the branch global-workflow/hotfix/gempak, where I revised the gempak jobs, adjusted the file copy requirements, and added an else statement along with a warning for better error handling.
 
 ---
 
