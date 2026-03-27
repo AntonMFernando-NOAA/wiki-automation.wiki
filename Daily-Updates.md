@@ -14,7 +14,7 @@ _No issue activity for this date._
 
 
 ### 💾 Work Summary
-Today, I focused on enhancing the functionality and usability of the PR management system. I implemented several fixes to improve the handling of open PRs, including adding a search for backfilled or updated PRs and ensuring that newly opened PRs are displayed correctly in the table. Additionally, I introduced features like draft PRs in the table and a scheduling toggle in the config.yml for daily, weekly, and monthly updates. I also worked on the branch global-workflow/bug/warning_wave, where I removed unnecessary input files to streamline the process.
+Today, I focused on enhancing the functionality and usability of the PR management system. I implemented several fixes to improve the tracking of open PRs, including adding a search for backfilled or updated PRs and ensuring that newly-opened PRs are displayed correctly in the table. Additionally, I introduced features like draft PRs in the table and a scheduling toggle in the config.yml for daily, weekly, and monthly updates. I also worked on the branch global-workflow/bug/warning_wave to remove input files, streamlining the process further.
 
 ---
 
