@@ -157,7 +157,6 @@ _Monday_
 | `global-workflow/bug/generate_wf_hostfiles` | Revert "update generate_workflow" · remove icsdir_root |
 | `global-workflow/hotfix/gempak` | update gempak jobs · update file copy requirement · add else and warning |
 
-
 ### 💾 Work Summary
 Today, I merged [#4661](https://github.com/NOAA-EMC/global-workflow/pull/4661), which involved converting the NET/global conversion scripts from Bash to Python, streamlining our workflow and enhancing maintainability. Additionally, I worked on the branch global-workflow/bug/generate_wf_hostfiles to revert the recent update to the generate_workflow function and removed the icsdir_root. I also made updates on the branch global-workflow/hotfix/gempak, where I revised the gempak jobs, adjusted the file copy requirements, and added an else statement along with a warning for better error handling.
 
@@ -243,8 +242,9 @@ _No issue activity for this date._
 | `global-workflow/feature/stnd_vars_jjob` | Update dev/ush/jjob_shell_setup.sh · update functions · typo |
 | `global-workflow/fixture/convert_scripts_py` | update python scripts · update converters |
 
+
 ### 💾 Work Summary
-Today, I focused on enhancing the functionality of our workflow by updating the shell setup script in the `global-workflow/feature/stnd_vars_jjob` branch, which involved refining several functions and correcting a few typos. Additionally, I worked on the `global-workflow/fixture/convert_scripts_py` branch, where I updated various Python scripts and converters to improve their efficiency and maintainability. These changes are aimed at streamlining our development process and ensuring better integration of our tools.
+Today, I focused on enhancing the functionality and clarity of our shell and Python scripts. In the branch global-workflow/feature/stnd_vars_jjob, I updated the `dev/ush/jjob_shell_setup.sh` file, refined some functions, and corrected a typo to improve overall readability and performance. Meanwhile, in the branch global-workflow/fixture/convert_scripts_py, I made several updates to the Python scripts and converters to ensure they are more efficient and easier to maintain.
 
 ---
 
