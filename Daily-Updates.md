@@ -12,8 +12,9 @@ _No issue activity for this date._
 |--------|------------------|
 | `global-workflow/bug/warning_wave` | remove input files |
 
+
 ### 💾 Work Summary
-Today, I focused on enhancing the pull request management system by implementing various fixes and features, including the addition of a search for open PRs to capture backfilled and updated ones, and improving the display of newly-opened PRs in the table. I also worked on ensuring that draft PRs are correctly represented and tracked, while making necessary adjustments to the configuration file to allow for scheduling toggles. Additionally, I removed unnecessary input files from the global-workflow/bug/warning_wave branch to streamline the process. Overall, my efforts were aimed at improving the functionality and usability of the PR tracking system.
+Today, I focused on enhancing the functionality and usability of the PR management system. I implemented several fixes to improve the handling of open PRs, including adding a search for backfilled or updated PRs and ensuring that newly opened PRs are displayed correctly in the table. Additionally, I introduced features like draft PRs in the table and a scheduling toggle in the config.yml for daily, weekly, and monthly updates. I also worked on the branch global-workflow/bug/warning_wave, where I removed unnecessary input files to streamline the process.
 
 ---
 
@@ -241,7 +242,6 @@ _No issue activity for this date._
 |--------|------------------|
 | `global-workflow/feature/stnd_vars_jjob` | Update dev/ush/jjob_shell_setup.sh · update functions · typo |
 | `global-workflow/fixture/convert_scripts_py` | update python scripts · update converters |
-
 
 ### 💾 Work Summary
 Today, I focused on enhancing the global workflow by making updates in the global-workflow/feature/stnd_vars_jjob branch, where I improved the `jjob_shell_setup.sh` script and corrected some typos in the functions. Additionally, I worked on the global-workflow/fixture/convert_scripts_py branch, updating several Python scripts and their corresponding converters to improve functionality. I also reviewed PR [#4639](https://github.com/NOAA-EMC/global-workflow/pull/4639), providing comments on the transition from FOOgfs to FOOglobal.
