@@ -121,7 +121,10 @@ _No activity recorded for March 18, 2026._
 _Tuesday_
 
 ### 🔀 Pull Requests
-_No pull request activity for this date._
+| # | Repository | Title | Status |
+|---|------------|-------|--------|
+| [#4662](https://github.com/NOAA-EMC/global-workflow/pull/4662) | global-workflow | HOTFIX: Remove Preamble Sourcing in `gempak` Scripts | 🟣 Merged |
+| [#4664](https://github.com/NOAA-EMC/global-workflow/pull/4664) | global-workflow | Eliminate Reliance on CI Platform Settings in `generate_workflows.sh` and Prioritize Hosts Configuration | 🟢 Open |
 
 ### 🐛 Issues
 _No issue activity for this date._
@@ -131,8 +134,9 @@ _No issue activity for this date._
 |--------|------------------|
 | `global-workflow/bug/generate_wf_hostfiles` | changed ICSDIR_ROOT in yamls · Update dev/workflow/generate_workflows.sh · Add default argument to create_experiment test |
 
+
 ### 💾 Work Summary
-Today, I focused on addressing a couple of issues in our workflow and scripts. I implemented a hotfix to remove preamble sourcing in the `gempak` scripts as part of [#4662](url), which should streamline our processes. Additionally, I made several updates to the `generate_workflows.sh` script and adjusted the `ICSDIR_ROOT` variable in the YAML files within the `global-workflow/bug/generate_wf_hostfiles` branch, ensuring that the create_experiment test now has a default argument for better usability.
+Today, I focused on refining the `generate_workflows.sh` script and addressing a hotfix related to the `gempak` scripts. I merged the changes from [#4662](https://github.com/NOAA-EMC/global-workflow/pull/4662), which removed unnecessary preamble sourcing, and I continued my work on the global-workflow/bug/generate_wf_hostfiles branch by updating the ICSDIR_ROOT in the YAML files and adding a default argument to the create_experiment test. Additionally, I made adjustments to the workflow script to eliminate reliance on CI platform settings, which I am currently working on in the open pull request [#4664](https://github.com/NOAA-EMC/global-workflow/pull/4664).
 
 ---
 
@@ -173,7 +177,6 @@ _No issue activity for this date._
 | `global-workflow/bug/generate_wf_hostfiles` | update generate_workflow |
 | `global-workflow/feature/lowres_CI` | add CI test files · add separate arch_tars config files · fixed shellcheck error |
 | `global-workflow/fixture/convert_scripts_py` | Fix import statement in global_net_converter.py · update script · update docstring |
-
 
 ### 💾 Work Summary
 Today, I focused on enhancing the CI testing framework for the global-workflow project, specifically by adding CI test files and separate arch_tars config files in the global-workflow/feature/lowres_CI branch. I also addressed some shellcheck errors to improve code quality. Additionally, I updated the generate_workflow function in the global-workflow/bug/generate_wf_hostfiles branch and made necessary adjustments to the global_net_converter.py script in the global-workflow/fixture/convert_scripts_py branch, ensuring that the import statements were correct and the documentation was up to date. I submitted a pull request for these changes, which can be found at [#4658](https://github.com/NOAA-EMC/global-workflow/pull/4658).
