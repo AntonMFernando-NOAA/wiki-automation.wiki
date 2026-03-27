@@ -16,7 +16,7 @@ _Automatically maintained log of weekly GitHub activity._
 
 
 ### 💾 Work Summary
-This week, I focused on several key updates in the global-workflow repository. I merged two pull requests: [#4662](https://github.com/NOAA-EMC/global-workflow/pull/4662) addressed a hotfix to remove preamble sourcing in `gempak` scripts, while [#4661](https://github.com/NOAA-EMC/global-workflow/pull/4661) converted NET/global conversion scripts from Bash to Python. I also opened a new pull request, [#4664](https://github.com/NOAA-EMC/global-workflow/pull/4664), to eliminate reliance on CI platform settings in `generate_workflows.sh`. In branch global-workflow/bug/generate_wf_hostfiles, I worked on reverting an update to `generate_workflow`, removing `icsdir_root`, and changing `ICSDIR_ROOT` in YAML files. Additionally, I opened issue [#2092](https://
+This week, I merged two important pull requests in the global-workflow repository: [#4662](https://github.com/NOAA-EMC/global-workflow/pull/4662) addressed a hotfix to remove preamble sourcing in `gempak` scripts, while [#4661](https://github.com/NOAA-EMC/global-workflow/pull/4661) converted NET/global conversion scripts from Bash to Python. I also opened a new pull request, [#4664](https://github.com/NOAA-EMC/global-workflow/pull/4664), focusing on eliminating reliance on CI platform settings in `generate_workflows.sh`. In addition, I worked on the branch global-workflow/bug/generate_wf_hostfiles, where I reverted an update to `generate_workflow`, removed `icsdir_root`, and changed `ICSDIR_ROOT` in YAML files. I opened issue [#2092](https://github.com/NOAA-EMC/GDASApp/issues/2092) in GDASApp to remove preamble sourcing in GDAS scripts and reviewed PR [#4664](https://github.com/NOAA-EMC/global-workflow/pull/4664).
 
 ---
 
