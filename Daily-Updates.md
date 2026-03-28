@@ -1,3 +1,24 @@
+## March 27, 2026
+_Friday_
+
+### 🔀 Pull Requests
+_No pull request activity for this date._
+
+### 🐛 Issues
+_No issue activity for this date._
+
+### 🌿 Branch Work
+| Branch | Work Description |
+|--------|------------------|
+| `global-workflow/bug/warning_wave` | Ensure output directory is created only after confirming input data exis… · Update archiving conditions for gcafs and gfs in YAML templates |
+| `global-workflow/feature/less-strict` | Enhance documentation in set_strict.sh to clarify strict mode behavior |
+
+
+### 💾 Work Summary
+Today, I focused on improving the robustness and clarity of the global-workflow repository. In the branch global-workflow/bug/warning_wave, I ensured that the output directory is created only after confirming that the input data exists, which should help prevent unnecessary errors. I also updated the archiving conditions for gcafs and gfs in the YAML templates to make them more reliable. Meanwhile, in the branch global-workflow/feature/less-strict, I enhanced the documentation in set_strict.sh to clarify the behavior of strict mode, making it easier for future developers to understand its implications. Overall, these changes aim to improve both functionality and usability within the project.
+
+---
+
 ## March 26, 2026
 _Thursday_
 
@@ -11,7 +32,6 @@ _No issue activity for this date._
 | Branch | Work Description |
 |--------|------------------|
 | `global-workflow/bug/warning_wave` | remove input files |
-
 
 ### 💾 Work Summary
 Today, I focused on cleaning up the code in the global-workflow repository by working on the branch global-workflow/bug/warning_wave. I removed unnecessary input files that were causing warnings during the build process, which should help streamline the workflow and improve overall performance. This cleanup is part of my ongoing effort to enhance the stability and maintainability of the project.
