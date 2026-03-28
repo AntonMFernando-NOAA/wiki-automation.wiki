@@ -7,15 +7,15 @@ _No pull request activity for this date._
 ### 🐛 Issues
 _No issue activity for this date._
 
-### 🌿 Branch Work
-| Branch | Work Description |
-|--------|------------------|
-| `global-workflow/bug/warning_wave` | Ensure output directory is created only after confirming input data exis… · Update archiving conditions for gcafs and gfs in YAML templates |
-| `global-workflow/feature/less-strict` | Enhance documentation in set_strict.sh to clarify strict mode behavior |
+### 🌿 Work in Progress
+| Repository (branch) | Work Description |
+|---------------------|------------------|
+| global-workflow (bug/warning_wave branch) | Ensure output directory is created only after confirming input data exis… · Update archiving conditions for gcafs and gfs in YAML templates |
+| global-workflow (feature/less-strict branch) | Enhance documentation in set_strict.sh to clarify strict mode behavior |
 
 
 ### 💾 Work Summary
-Worked on branch global-workflow/bug/warning_wave to ensure the output directory is created only after confirming that input data exists, improving data integrity. Updated archiving conditions for gcafs and gfs in YAML templates to enhance workflow efficiency and reliability. In branch global-workflow/feature/less-strict, enhanced documentation in set_strict.sh to clarify strict mode behavior, providing better guidance for users and developers. These changes aim to streamline processes and improve user understanding within the global-workflow repository.
+Worked on ensuring the output directory is created only after confirming input data exists in the branch global-workflow/bug/warning_wave. Updated archiving conditions for gcafs and gfs in YAML templates to improve data management and prevent errors. Enhanced documentation in set_strict.sh within the branch global-workflow/feature/less-strict to clarify strict mode behavior, making it easier for users to understand the implications of enabling strict mode. These updates aim to improve the robustness and usability of the global workflow, addressing potential issues and enhancing user guidance.
 
 ---
 
