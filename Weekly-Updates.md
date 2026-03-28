@@ -15,7 +15,7 @@ _Automatically maintained log of weekly GitHub activity._
 
 
 ### 💾 Work Summary
-Worked on the open pull request [#4664](https://github.com/NOAA-EMC/global-workflow/pull/4664) in global-workflow, focusing on eliminating reliance on CI platform settings in `generate_workflows.sh` and prioritizing hosts configuration. Commits included removing numbering, updating the -I option, and modifying `hosts.py`. In addition, branch work continued in global-workflow/bug/generate_wf_hostfiles, addressing similar updates as in the pull request. Progress was made in global-workflow/bug/warning_wave by updating `wave_sbs`, creating restart directories only when copying, and adding NET specific logic. Documentation enhancement occurred in global-workflow/feature/less-strict to clarify strict mode behavior. Reviewed and commented on pull request [#4664](https://github.com/NOAA-EMC/global-workflow/pull/4664).
+Worked on [#4664](https://github.com/NOAA-EMC/global-workflow/pull/4664) in global-workflow, focusing on eliminating reliance on CI platform settings in `generate_workflows.sh` and prioritizing hosts configuration. Commits included removing numbering, updating the -I option, and modifying `dev/workflow/hosts.py`. Continued branch work in global-workflow/bug/generate_wf_hostfiles, which involved removing numbering and updating the -I option, as well as further updates to `hosts.py`. In global-workflow/bug/warning_wave, updated `wave_sbs`, created restart directories conditionally during copying, and added NET-specific logic. Enhanced documentation in global-workflow/feature/less-strict to clarify strict mode behavior. Reviewed and dismissed PR [#4664](https://github.com/NOAA-EMC/global-workflow/pull/4664).
 
 ---
 
