@@ -1,3 +1,24 @@
+## Week of March 23–27, 2026
+_Automatically maintained log of weekly GitHub activity._
+
+### 🔀 Pull Requests
+| # | Repository | Title | Status |
+|---|------------|-------|--------|
+| [#4664](https://github.com/NOAA-EMC/global-workflow/pull/4664) | global-workflow | Eliminate Reliance on CI Platform Settings in `generate_workflows.sh` and Prioritize Hosts Configuration | 🟢 Open |
+
+### 🌿 Branch Work
+| Branch | Work Description |
+|--------|------------------|
+| `global-workflow/bug/generate_wf_hostfiles` | remove numbering · update -I option · update dev/workflow/hosts.py |
+| `global-workflow/bug/warning_wave` | update wave_sbs · create restart dirs only when copying · add NET specific logic |
+| `global-workflow/feature/less-strict` | Enhance documentation in set_strict.sh to clarify strict mode behavior |
+
+
+### 💾 Work Summary
+This week, I focused on enhancing the global-workflow repository by working on pull request [#4664](https://github.com/NOAA-EMC/global-workflow/pull/4664), which aims to eliminate reliance on CI platform settings in `generate_workflows.sh` and prioritize hosts configuration. I made several commits to refine the script and update the hosts configuration. Additionally, I worked on the branch global-workflow/bug/generate_wf_hostfiles, where I removed numbering and updated the `-I` option, as well as the `dev/workflow/hosts.py` file. I also initiated work on the global-workflow/bug/warning_wave branch to enhance wave_sbs and added NET specific logic. Throughout the week, I reviewed and commented on PR [#4664](https://github.com/NOAA-EMC/global-workflow/pull/4664) to provide feedback on the ongoing changes.
+
+---
+
 ## Week of March 16–20, 2026
 _Automatically maintained log of weekly GitHub activity._
 
@@ -85,7 +106,6 @@ _Automatically maintained log of weekly GitHub activity._
 | `UFS_UTILS/EE2_gfs17` | update sorc/global_cycle.fd/cycle.F90 · typo |
 | `UFS_UTILS/maint/gfs17_EE2_global` | Reapply "point to production/GFS.v17 in ccpp-physics" |
 | `UFS_UTILS/maint/update_hash` | update sorc/global_cycle.fd/cycle.F90 · typo |
-
 
 ### 💾 Work Summary
 This week, I focused on enhancing compatibility across several projects. I merged [#1133](https://github.com/ufs-community/UFS_UTILS/pull/1133) in UFS_UTILS to ensure the gfsv17 branch aligns with the g-w gfsv17 branch. Additionally, I completed [#216](https://github.com/NOAA-EMC/EMC_verif-global/pull/216) and [#202](https://github.com/NOAA-EMC/GSI-Monitor/pull/202), both of which involved renaming EE2 environment variables to adopt a global naming convention, ensuring compatibility with the global workflow in EMC_verif-global and GSI-Monitor respectively. I also made progress on branch work in GDASApp by updating HOMEgfs to HOMEglobal, and in GSI-Monitor, I am refining variable names. In UFS_UTILS, I am addressing typos and reapplying necessary changes to maintain consistency across branches.
