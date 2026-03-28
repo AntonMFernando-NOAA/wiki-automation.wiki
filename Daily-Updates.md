@@ -15,7 +15,7 @@ _No issue activity for this date._
 
 
 ### 💾 Work Summary
-Branch work (no PR): Ensure output directory is created only after confirming input data exists; Update archiving conditions for gcafs and gfs in YAML templates; Enhance documentation in set_strict.sh to clarify strict mode behavior.
+Worked on branch global-workflow/bug/warning_wave to ensure the output directory is created only after confirming that input data exists, improving the reliability of the workflow. Updated archiving conditions for gcafs and gfs in YAML templates to enhance data management and processing efficiency. In branch global-workflow/feature/less-strict, enhanced documentation in set_strict.sh to clarify strict mode behavior, providing better guidance for users and developers. These changes aimed to improve the overall functionality and usability of the global workflow project.
 
 ---
 
