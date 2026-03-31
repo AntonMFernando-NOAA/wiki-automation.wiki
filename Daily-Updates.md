@@ -1,3 +1,26 @@
+## March 30, 2026
+_Monday_
+
+### 🔀 Pull Requests
+_No pull request activity for this date._
+
+### 🐛 Issues
+| # | Repository | Title | Status |
+|---|------------|-------|--------|
+| [#71](https://github.com/NOAA-EMC/wxflow/issues/71) | wxflow | Python Function to Create a Directory Only If Files Exist to Copy | ✅ Closed |
+
+### 🌿 Work in Progress
+| Repository (branch) | Work Description |
+|---------------------|------------------|
+| global-workflow (bug/warning_wave branch) | update wxflow · wxflow add copy function · Remove unnecessary directory creation for wave station outputs and strea… |
+| wxflow (feature/dir_to_files branch) | Add prepare_copy function to validate source and create target directory · Rename prepare_copy function to create_dir_before_copy for clarity · Enhance create_dir_before_copy to create target directory and copy sourc… |
+
+
+### 💾 Work Summary
+Updated wxflow in the global-workflow/bug/warning_wave branch, adding a copy function and removing unnecessary directory creation for wave station outputs, which streamlined file handling in analysis stats. In the wxflow/feature/dir_to_files branch, added a prepare_copy function to validate the source and create the target directory, then renamed it to create_dir_before_copy for clarity. Enhanced create_dir_before_copy to ensure the target directory is created and the source file or directory is copied, improving overall functionality and usability within the wxflow repository.
+
+---
+
 ## March 27, 2026
 _Friday_
 
@@ -12,7 +35,6 @@ _No issue activity for this date._
 |---------------------|------------------|
 | global-workflow (bug/warning_wave branch) | Ensure output directory is created only after confirming input data exis… · Update archiving conditions for gcafs and gfs in YAML templates |
 | global-workflow (feature/less-strict branch) | Enhance documentation in set_strict.sh to clarify strict mode behavior |
-
 
 ### 💾 Work Summary
 Worked on ensuring the output directory is created only after confirming input data exists in the branch global-workflow/bug/warning_wave. Updated archiving conditions for gcafs and gfs in YAML templates to improve data management and prevent errors. Enhanced documentation in set_strict.sh within the branch global-workflow/feature/less-strict to clarify strict mode behavior, making it easier for users to understand the implications of enabling strict mode. These updates aim to improve the robustness and usability of the global workflow, addressing potential issues and enhancing user guidance.
