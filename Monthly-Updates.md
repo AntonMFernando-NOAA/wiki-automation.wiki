@@ -1,14 +1,6 @@
 # Progress Report
 
 ---
-
-- **March 2026**:
-  - I merged a hotfix in the gempak repository to remove preamble sourcing in scripts, ensuring cleaner and more maintainable code.  
-  - I converted several NET/global conversion scripts from Bash to Python, improving the efficiency and readability of the codebase in global-workflow.  
-  - I updated the EE2 environment variables in both GDASApp and UFS_UTILS to replace NET-specific variables with global ones, aligning with the new naming conventions.  
-  - I worked on multiple branches in global-workflow to enhance functionality, including updating the generate_workflow script and improving documentation for strict mode behavior.  
-  - I opened an issue in GDASApp to address the need for removing preamble sourcing in GDAS scripts, aiming to streamline the workflow further.
-
 - **February 2026**:
   - Merged updates in UFS_UTILS to ensure compatibility with the g-w gfsv17 branch by aligning the ufs_utils submodule with GFS.v17.0.0.  
   - Updated multiple scripts in EMC_verif-global to replace NET-specific environment variables with a global naming convention, enhancing compatibility with the global workflow.  
