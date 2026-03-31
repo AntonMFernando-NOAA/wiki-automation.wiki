@@ -1,8 +1,8 @@
 # Progress Report
 
 - **January 2026**:
-  - Merged a hotfix in global-workflow to address the missing cron script creation for the regular crontab title.
-  - Updated the workflow setup in global-workflow by linking `upp.fd` earlier in the script to ensure its availability before referencing any files.
-  - Added an email notification system for scrontab-launched Rocoto workflows in global-workflow to enhance monitoring and alerting capabilities.
-  - Replaced links with `cpfs/cpreq` in workflow scripts within global-workflow to improve consistency and functionality.
-  - Continued work in wxflow by removing the `path_exists` function and updating the `parm/stage/analysis.yaml.j2` template for better clarity and accuracy.
+  - Merged a hotfix to address the missing creation of the cron script for the regular crontab in the workflow setup.  
+  - Updated the link creation for `upp.fd` in the link_workflow.sh script to ensure it exists before referencing any files.  
+  - Implemented an email notification system for Rocoto workflows launched by scrontab, enhancing monitoring capabilities.  
+  - Refactored the tar archiving logic to a Python-based implementation, improving maintainability and performance in the workflow.  
+  - Worked on the global-workflow branch to remove the `path_exists` function and updated the `parm/stage/analysis.yaml.j2` file for clarity.
