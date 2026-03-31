@@ -1,11 +1,11 @@
 # Progress Report
 
 - **February 2026**:
-  - Merged updates in UFS_UTILS to ensure compatibility with the g-w gfsv17 branch, enhancing the functionality of the ufs_utils submodule.
-  - Updated multiple scripts in EMC_verif-global to replace NET-specific environment variables with a global naming convention, improving workflow consistency.
-  - Modified scripts in GSI-monitor to adopt the EE2 global workflow naming convention, ensuring full compatibility with the global workflow.
-  - Conducted ongoing updates in GDASApp to standardize environment variable paths from HOMEgfs to HOMEglobal, streamlining project structure.
-  - Continued work in UFS_UTILS to address various naming conventions and typos, ensuring consistency across multiple branches and enhancing code clarity.
+  - Merged updates in UFS_UTILS to ensure compatibility with the g-w gfsv17 branch by aligning the ufs_utils submodule with the latest changes.  
+  - Updated multiple scripts in EMC_verif-global to replace NET-specific environment variables with global naming conventions, enhancing compatibility with the global workflow.  
+  - Modified scripts in GSI-monitor to adopt the EE2 global workflow naming convention, ensuring full compatibility with the global workflow.  
+  - Continued work in the GDASApp repository to standardize environment variable naming from HOMEgfs to HOMEglobal across various branches.  
+  - Progressed on multiple branches in UFS_UTILS to update references from gfs to global, addressing typos and ensuring consistency across the codebase.
 
 - **January 2026**:
   - Merged a hotfix to address the missing creation of the cron script for the regular crontab in the workflow setup.  
