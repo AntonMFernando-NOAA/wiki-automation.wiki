@@ -1,5 +1,12 @@
 # Progress Report
 
+- **March 2026**:
+  - Merged multiple pull requests in the EMC_verif-global repository, including hotfixes for variable conversions and updates to environment variables for consistency with global workflows.  
+  - Converted NET/global conversion scripts from Bash to Python in the global-workflow repository, enhancing maintainability and performance.  
+  - Updated scripts in GDASApp to replace NET-specific environment variables with global equivalents, ensuring adherence to the new naming conventions.  
+  - Worked on various branches in global-workflow to address bugs and enhance features, including updates to workflow generation and documentation improvements.  
+  - Opened issues in wxflow and GDASApp to address the need for a Python function to create directories conditionally and to remove outdated preamble sourcing in scripts.
+
 - **February 2026**:
   - Merged updates in UFS_UTILS to ensure compatibility with the g-w gfsv17 branch by aligning the ufs_utils submodule with the latest changes.  
   - Updated multiple scripts in EMC_verif-global to replace NET-specific environment variables with global naming conventions, enhancing compatibility with the global workflow.  
