@@ -1,3 +1,23 @@
+## April 1, 2026
+_Wednesday_
+
+### 🔀 Pull Requests
+_No pull request activity for this date._
+
+### 🐛 Issues
+_No issue activity for this date._
+
+### 🌿 Work in Progress
+| Repository (branch) | Work Description |
+|---------------------|------------------|
+| global-workflow (bug/warning_wave branch) | Update GOCART output command and ensure output directory exists · Move varbc_params.tar to optional section in gdas_restarta.yaml.j2 |
+
+
+### 💾 Work Summary
+Updated the GOCART output command in the branch global-workflow/bug/warning_wave and ensured the output directory exists to prevent runtime errors. Moved varbc_params.tar to the optional section in gdas_restarta.yaml.j2 to streamline configuration management and improve clarity in the setup process. These changes aim to enhance the overall functionality and usability of the workflow, addressing existing warnings and optimizing the configuration files for better performance.
+
+---
+
 ## March 31, 2026
 _Tuesday_
 
@@ -12,7 +32,6 @@ _No issue activity for this date._
 |---------------------|------------------|
 | GDASApp (bug/bump branch) | Remove redundant directory creation for bump in ocean analysis output |
 | global-workflow (bug/warning_wave branch) | Remove redundant directory creation for wave output paths and ensure dir… · Remove redundant output directory creation before data processing |
-
 
 ### 💾 Work Summary
 Removed redundant directory creation for bump in ocean analysis output in branch GDASApp/bug/bump. Streamlined the directory creation process for wave output paths in branch global-workflow/bug/warning_wave, ensuring that directories are created only when files are added to the archive. Eliminated unnecessary output directory creation before data processing, enhancing efficiency and reducing clutter in the workflow. This work focused on optimizing file management and improving the overall performance of the ocean analysis and wave output processes.
