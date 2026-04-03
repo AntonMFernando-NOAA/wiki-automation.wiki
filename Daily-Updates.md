@@ -1,3 +1,28 @@
+## April 2, 2026
+_Thursday_
+
+### 🔀 Pull Requests
+| # | Repository | Title | Status |
+|---|------------|-------|--------|
+| [#4664](https://github.com/NOAA-EMC/global-workflow/pull/4664) | global-workflow | Eliminate CI Platform Reliance, Prioritize Hosts Config, Add Less-Strict Error Handling, and Link Only Required CCPP Suite XMLs | 🟢 Open |
+| [#4658](https://github.com/NOAA-EMC/global-workflow/pull/4658) | global-workflow | Add GFS Low-Resolution Test Case | 🟢 Open |
+
+### 🐛 Issues
+_No issue activity for this date._
+
+### 🌿 Work in Progress
+| Repository (branch) | Work Description |
+|---------------------|------------------|
+| global-workflow (bug/generate_wf_hostfiles branch) | Enhance documentation in set_strict.sh to clarify strict mode behavior · Link specific CCPP suite XML files in link_workflow.sh |
+| global-workflow (bug/warning_wave branch) | Update gdas_restarta.yaml.j2 to include varbc_params.tar in required sec… |
+| global-workflow (feature/lowres_CI branch) | Add 'hera' to the list of workflows |
+
+
+### 💾 Work Summary
+Worked on enhancing documentation in set_strict.sh to clarify strict mode behavior and linking specific CCPP suite XML files in link_workflow.sh in the global-workflow repository. Added 'hera' to the list of workflows in the global-workflow/feature/lowres_CI branch. Updated gdas_restarta.yaml.j2 to include varbc_params.tar in the required section and ensured the tarball is always copied to COM in jedi.py within the global-workflow/bug/warning_wave branch. Contributed to two open pull requests, [#4664](https://github.com/NOAA-EMC/global-workflow/pull/4664) and [#4658](https://github.com/NOAA-EMC/global-workflow/pull/4658), focusing on eliminating CI platform reliance and adding a GFS low-resolution test case.
+
+---
+
 ## April 1, 2026
 _Wednesday_
 
@@ -11,7 +36,6 @@ _No issue activity for this date._
 | Repository (branch) | Work Description |
 |---------------------|------------------|
 | global-workflow (bug/warning_wave branch) | Update GOCART output command and ensure output directory exists · Move varbc_params.tar to optional section in gdas_restarta.yaml.j2 |
-
 
 ### 💾 Work Summary
 Updated the GOCART output command in the branch global-workflow/bug/warning_wave and ensured the output directory exists to prevent runtime errors. Moved varbc_params.tar to the optional section in gdas_restarta.yaml.j2 to streamline configuration management and improve clarity in the setup process. These changes aim to enhance the overall functionality and usability of the workflow, addressing existing warnings and optimizing the configuration files for better performance.
