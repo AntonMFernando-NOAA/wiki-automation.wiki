@@ -1,3 +1,23 @@
+## April 3, 2026
+_Friday_
+
+### 🔀 Pull Requests
+_No pull request activity for this date._
+
+### 🐛 Issues
+_No issue activity for this date._
+
+### 🌿 Work in Progress
+| Repository (branch) | Work Description |
+|---------------------|------------------|
+| global-workflow (bug/warning_wave branch) | Add directory creation for COM output and conditional file copying in an… |
+
+
+### 💾 Work Summary
+Added directory creation for COM output and implemented conditional file copying in `analysis_stats.py` within the `global-workflow/bug/warning_wave` branch. This work aimed to enhance the data processing capabilities of the application by ensuring that output directories are created dynamically and that files are copied based on specific conditions, thereby improving the overall workflow efficiency. Further testing and validation will be required to ensure the new functionality integrates seamlessly with existing processes.
+
+---
+
 ## April 2, 2026
 _Thursday_
 
@@ -16,7 +36,6 @@ _No issue activity for this date._
 | global-workflow (bug/generate_wf_hostfiles branch) | Enhance documentation in set_strict.sh to clarify strict mode behavior · Link specific CCPP suite XML files in link_workflow.sh |
 | global-workflow (bug/warning_wave branch) | Update gdas_restarta.yaml.j2 to include varbc_params.tar in required sec… |
 | global-workflow (feature/lowres_CI branch) | Add 'hera' to the list of workflows |
-
 
 ### 💾 Work Summary
 Worked on enhancing documentation in set_strict.sh to clarify strict mode behavior and linking specific CCPP suite XML files in link_workflow.sh in the global-workflow repository. Added 'hera' to the list of workflows in the global-workflow/feature/lowres_CI branch. Updated gdas_restarta.yaml.j2 to include varbc_params.tar in the required section and ensured the tarball is always copied to COM in jedi.py within the global-workflow/bug/warning_wave branch. Contributed to two open pull requests, [#4664](https://github.com/NOAA-EMC/global-workflow/pull/4664) and [#4658](https://github.com/NOAA-EMC/global-workflow/pull/4658), focusing on eliminating CI platform reliance and adding a GFS low-resolution test case.
