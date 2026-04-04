@@ -1,3 +1,27 @@
+## Week of March 30–3, 2026
+_Automatically maintained log of weekly GitHub activity._
+
+### 🔀 Pull Requests
+| # | Repository | Title | Status |
+|---|------------|-------|--------|
+| [#4664](https://github.com/NOAA-EMC/global-workflow/pull/4664) | global-workflow | Eliminate CI Platform Reliance, Prioritize Hosts Config, Add Less-Strict Error Handling, and Link Only Required CCPP Suite XMLs | 🟢 Open |
+| [#4658](https://github.com/NOAA-EMC/global-workflow/pull/4658) | global-workflow | Add GFS Low-Resolution Test Case | 🟢 Open |
+
+### 🌿 Work in Progress
+| Repository (branch) | Work Description |
+|---------------------|------------------|
+| global-workflow (bug/generate_wf_hostfiles branch) | Enhance documentation in set_strict.sh to clarify strict mode behavior · Link specific CCPP suite XML files in link_workflow.sh |
+| global-workflow (bug/warning_wave branch) | update wxflow · wxflow add copy function · Remove unnecessary directory creation for wave station outputs and strea… |
+| global-workflow (feature/lowres_CI branch) | Add 'hera' to the list of workflows |
+| GDASApp (bug/bump branch) | Remove redundant directory creation for bump in ocean analysis output |
+| wxflow (feature/dir_to_files branch) | Add prepare_copy function to validate source and create target directory · Rename prepare_copy function to create_dir_before_copy for clarity · Enhance create_dir_before_copy to create target directory and copy sourc… |
+
+
+### 💾 Work Summary
+Worked on enhancing documentation in set_strict.sh to clarify strict mode behavior and linking specific CCPP suite XML files in the global-workflow repository. Continued development on the branch global-workflow/bug/warning_wave, which involved updating wxflow, adding a copy function, and streamlining file handling in analysis stats. Progressed on the branch global-workflow/feature/lowres_CI by adding 'hera' to the list of workflows. In GDASApp, removed redundant directory creation for bump in ocean analysis output on the branch GDASApp/bug/bump. Developed the prepare_copy function in wxflow/feature/dir_to_files to validate sources and create target directories, while renaming it for clarity. Opened issue [#71](https://github.com/NOAA-EMC/wxflow/issues/71) regarding a Python function to create directories only if files exist to copy.
+
+---
+
 ## Week of March 23–27, 2026
 _Automatically maintained log of weekly GitHub activity._
 
@@ -12,7 +36,6 @@ _Automatically maintained log of weekly GitHub activity._
 | global-workflow (bug/generate_wf_hostfiles branch) | remove numbering · update -I option · update dev/workflow/hosts.py |
 | global-workflow (bug/warning_wave branch) | update wave_sbs · create restart dirs only when copying · add NET specific logic |
 | global-workflow (feature/less-strict branch) | Enhance documentation in set_strict.sh to clarify strict mode behavior |
-
 
 ### 💾 Work Summary
 Worked on the open pull request [#4664](https://github.com/NOAA-EMC/global-workflow/pull/4664) in global-workflow, focusing on eliminating reliance on CI platform settings in `generate_workflows.sh` and prioritizing hosts configuration. Commits included removing numbering, updating the -I option, and modifying `dev/workflow/hosts.py`. In-progress work in the branch global-workflow/bug/generate_wf_hostfiles involved similar updates, while the branch global-workflow/bug/warning_wave addressed enhancements to `wave_sbs`, created restart directories only when copying, and added NET-specific logic. Additionally, work in global-workflow/feature/less-strict aimed to enhance documentation in `set_strict.sh` to clarify strict mode behavior.
