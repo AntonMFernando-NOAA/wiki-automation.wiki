@@ -1,11 +1,8 @@
-## Week of March 30–3, 2026
+## Week of 3/30/2026-4/3/2026
 _Automatically maintained log of weekly GitHub activity._
 
 ### 🔀 Pull Requests
-| # | Repository | Title | Status |
-|---|------------|-------|--------|
-| [#4664](https://github.com/NOAA-EMC/global-workflow/pull/4664) | global-workflow | Eliminate CI Platform Reliance, Prioritize Hosts Config, Add Less-Strict Error Handling, and Link Only Required CCPP Suite XMLs | 🟢 Open |
-| [#4658](https://github.com/NOAA-EMC/global-workflow/pull/4658) | global-workflow | Add GFS Low-Resolution Test Case | 🟢 Open |
+_No pull requests this week._
 
 ### 🌿 Work in Progress
 | Repository (branch) | Work Description |
@@ -18,7 +15,11 @@ _Automatically maintained log of weekly GitHub activity._
 
 
 ### 💾 Work Summary
-Worked on enhancing documentation in set_strict.sh to clarify strict mode behavior and linking specific CCPP suite XML files in the global-workflow repository. Continued development on the branch global-workflow/bug/warning_wave, which involved updating wxflow, adding a copy function, and streamlining file handling in analysis stats. Progressed on the branch global-workflow/feature/lowres_CI by adding 'hera' to the list of workflows. In GDASApp, removed redundant directory creation for bump in ocean analysis output on the branch GDASApp/bug/bump. Developed the prepare_copy function in wxflow/feature/dir_to_files to validate sources and create target directories, while renaming it for clarity. Opened issue [#71](https://github.com/NOAA-EMC/wxflow/issues/71) regarding a Python function to create directories only if files exist to copy.
+- Enhanced documentation in `set_strict.sh` to clarify strict mode behavior and linked specific CCPP suite XML files in `link_workflow.sh` in branch `global-workflow/bug/generate_wf_hostfiles`.
+- Updated `wxflow` to add a copy function, removed unnecessary directory creation for wave station outputs, and streamlined file handling in analysis stats in branch `global-workflow/bug/warning_wave`.
+- Added 'hera' to the list of workflows in branch `global-workflow/feature/lowres_CI`.
+- Removed redundant directory creation for bump in ocean analysis output in branch `GDASApp/bug/bump`.
+- Added `prepare_copy` function to validate source and create target directory, renamed it to `create_dir_before_copy` for clarity, and enhanced it to create the target directory and copy the source file or directory in branch `wxflow/feature/dir_to_files`.
 
 ---
 
