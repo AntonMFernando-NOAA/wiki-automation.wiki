@@ -1,12 +1,5 @@
 # Progress Report
 
-- **April 2026**:
-  - Merged changes in global-workflow to eliminate CI platform reliance, prioritize hosts configuration, add less-strict error handling, and link only required CCPP suite XMLs.  
-  - Enhanced documentation in global-workflow for set_strict.sh to clarify strict mode behavior and linked specific CCPP suite XML files in link_workflow.sh.  
-  - Updated GOCART output command in global-workflow and ensured the output directory exists, while moving varbc_params.tar to the optional section in gdas_restarta.yaml.j2.  
-  - Modified gdas_restarta.yaml.j2 in global-workflow to include varbc_params.tar in the required section, ensuring the tarball is always copied to COM in jedi.py.  
-  - Added 'hera' to the list of workflows in global-workflow and implemented argument validation for direct script invocation in timer.sh, while removing sourcing from jjob_shell_setup.sh and updating timer.sh permissions.
-
 - **March 2026**:
   - Merged multiple pull requests in the EMC_verif-global repository, including hotfixes for variable conversions and updates to environment variables for consistency with global workflows.  
   - Converted NET/global conversion scripts from Bash to Python in the global-workflow repository, enhancing maintainability and performance.  
