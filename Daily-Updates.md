@@ -1,3 +1,28 @@
+## April 6, 2026
+_Monday_
+
+### 🔀 Pull Requests
+| # | Repository | Title | Status |
+|---|------------|-------|--------|
+| [#4664](https://github.com/NOAA-EMC/global-workflow/pull/4664) | global-workflow | Eliminate CI Platform Reliance, Prioritize Hosts Config, Add Less-Strict Error Handling, and Link Only Required CCPP Suite XMLs | 🟣 Merged |
+| [#4754](https://github.com/NOAA-EMC/global-workflow/pull/4754) | global-workflow | Enhance `timer.sh` for Direct Invocation | ⬜ Draft |
+| [#4752](https://github.com/NOAA-EMC/global-workflow/pull/4752) | global-workflow | [develop] Eliminate Wave Postprocessing Warnings and Suppress Creation of Empty Output Directories | ⬜ Draft |
+
+### 🐛 Issues
+_No issue activity for this date._
+
+### 🌿 Work in Progress
+| Repository (branch) | Work Description |
+|---------------------|------------------|
+| global-workflow (bug/warning_wave branch) | Update ush/forecast_predet.sh · Update dev/scripts/exglobal_atmos_sfcanl.sh · Update dev/jobs/JGLOBAL_ATMOS_SFCANL |
+| global-workflow (feature/timer_source branch) | Add argument validation for direct script invocation in timer.sh · Remove timer.sh sourcing from jjob_shell_setup.sh and update timer.sh pe… |
+
+
+### 💾 Work Summary
+Merged [#4664](https://github.com/NOAA-EMC/global-workflow/pull/4664) in global-workflow, which eliminated CI platform reliance, prioritized hosts configuration, added less-strict error handling, and linked only required CCPP suite XMLs. Opened [#4754](https://github.com/NOAA-EMC/global-workflow/pull/4754) to enhance `timer.sh` for direct invocation and [#4752](https://github.com/NOAA-EMC/global-workflow/pull/4752) to eliminate wave postprocessing warnings and suppress the creation of empty output directories. In-progress work on branch global-workflow/bug/warning_wave involved updating ush/forecast_predet.sh, dev/scripts/exglobal_atmos_sfcanl.sh, and dev/jobs/JGLOBAL_ATMOS_SFCANL. Continued work on branch global-workflow/feature/timer_source included adding argument validation for direct script invocation in timer.sh and removing timer.sh sourcing from jjob_shell_setup.sh while updating timer.sh permissions.
+
+---
+
 ## April 3, 2026
 _Friday_
 
@@ -11,7 +36,6 @@ _No issue activity for this date._
 | Repository (branch) | Work Description |
 |---------------------|------------------|
 | global-workflow (bug/warning_wave branch) | Add directory creation for COM output and conditional file copying in an… |
-
 
 ### 💾 Work Summary
 Added directory creation for COM output and implemented conditional file copying in `analysis_stats.py` within the `global-workflow/bug/warning_wave` branch. This work aimed to enhance the data processing capabilities of the application by ensuring that output directories are created dynamically and that files are copied based on specific conditions, thereby improving the overall workflow efficiency. Further testing and validation will be required to ensure the new functionality integrates seamlessly with existing processes.
