@@ -1,3 +1,25 @@
+## April 8, 2026
+_Wednesday_
+
+### 🔀 Pull Requests
+| # | Repository | Title | Status |
+|---|------------|-------|--------|
+| [#4752](https://github.com/NOAA-EMC/global-workflow/pull/4752) | global-workflow | [develop] Eliminate Wave Postprocessing Warnings and Suppress Creation of Empty Output Directories | ⬜ Draft |
+
+### 🐛 Issues
+_No issue activity for this date._
+
+### 🌿 Work in Progress
+| Repository (branch) | Work Description |
+|---------------------|------------------|
+| global-workflow (bug/warning_wave branch) | Refactor AnalysisStats initialization to accept analysis type as paramet… · Remove unnecessary file tracking logic in save_obsdataout method |
+
+
+### 💾 Work Summary
+Worked on addressing warnings in the wave postprocessing step within the global-workflow repository by opening PR [#4752](https://github.com/NOAA-EMC/global-workflow/pull/4752) to eliminate these warnings and suppress the creation of empty output directories. Refactored the AnalysisStats initialization to accept the analysis type as a parameter and removed unnecessary file tracking logic in the save_obsdataout method. Continued work on the branch global-workflow/bug/warning_wave, focusing on the same refactoring and logic removal tasks to enhance code clarity and functionality.
+
+---
+
 ## April 7, 2026
 _Tuesday_
 
@@ -14,7 +36,6 @@ _No issue activity for this date._
 | Repository (branch) | Work Description |
 |---------------------|------------------|
 | global-workflow (feature/timer_source branch) | Refactor _set_yaml_list_from_arg to initialize _yaml_list as an empty ar… · Add timer.sh source to jjob_shell_setup.sh · Fix spacing in array indexing for improved readability |
-
 
 ### 💾 Work Summary
 Merged two pull requests in global-workflow, enhancing `timer.sh` for direct invocation in [#4754](https://github.com/NOAA-EMC/global-workflow/pull/4754) and adding a GFS low-resolution test case in [#4658](https://github.com/NOAA-EMC/global-workflow/pull/4658). In-progress work on branch global-workflow/feature/timer_source involved refactoring _set_yaml_list_from_arg to initialize _yaml_list as an empty array, adding timer.sh source to jjob_shell_setup.sh, and fixing spacing in array indexing for improved readability. This work aims to streamline timer functionality and enhance the overall structure of the codebase in global-workflow.
