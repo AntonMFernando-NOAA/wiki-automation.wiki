@@ -16,7 +16,7 @@ _No issue activity for this date._
 
 
 ### 💾 Work Summary
-Worked on addressing warnings in the wave postprocessing step within the global-workflow repository by opening PR [#4752](https://github.com/NOAA-EMC/global-workflow/pull/4752) to eliminate these warnings and suppress the creation of empty output directories. Refactored the AnalysisStats initialization to accept the analysis type as a parameter and removed unnecessary file tracking logic in the save_obsdataout method. Continued work on the branch global-workflow/bug/warning_wave, focusing on the same refactoring and logic removal tasks to enhance code clarity and functionality.
+Refactored AnalysisStats initialization in the global-workflow repository to accept analysis type as a parameter and removed unnecessary file tracking logic in the save_obsdataout method. Addressed warnings in the wave postprocessing step to ensure completion without issues, as part of ongoing work in the branch global-workflow/bug/warning_wave. Opened a pull request, [#4752](https://github.com/NOAA-EMC/global-workflow/pull/4752), aimed at eliminating wave postprocessing warnings and suppressing the creation of empty output directories, contributing to overall code stability and efficiency.
 
 ---
 
