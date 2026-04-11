@@ -1,3 +1,26 @@
+## April 10, 2026
+_Friday_
+
+### 🔀 Pull Requests
+| # | Repository | Title | Status |
+|---|------------|-------|--------|
+| [#4771](https://github.com/NOAA-EMC/global-workflow/pull/4771) | global-workflow | [dev/gfs.v17] Add Less-Strict Error Handling | 🟢 Open |
+
+### 🐛 Issues
+_No issue activity for this date._
+
+### 🌿 Work in Progress
+| Repository (branch) | Work Description |
+|---------------------|------------------|
+| global-workflow (feature/set_less_strict branch) | Enhance error handling in set_strict function to include pipeline failur… |
+| global-workflow (feature/wgrib_j2ignore_merge branch) | Add support for Jinja2 template files in bash code analysis and set WGRI… |
+
+
+### 💾 Work Summary
+Enhanced error handling in the `set_strict` function to include pipeline failures in the branch global-workflow/feature/set_less_strict. Worked on adding support for Jinja2 template files in bash code analysis and setting the WGRIB environment variable in modulefile within the branch global-workflow/feature/wgrib_j2ignore_merge. Submitted a pull request [#4771](https://github.com/NOAA-EMC/global-workflow/pull/4771) to introduce less-strict error handling in the global-workflow repository, focusing on improving overall robustness and error management.
+
+---
+
 ## April 9, 2026
 _Thursday_
 
