@@ -1,3 +1,29 @@
+## Week of 4/6/2026-4/10/2026
+_Automatically maintained log of weekly GitHub activity._
+
+### 🔀 Pull Requests
+| # | Repository | Title | Status |
+|---|------------|-------|--------|
+| [#4754](https://github.com/NOAA-EMC/global-workflow/pull/4754) | global-workflow | Enhance `timer.sh` for Direct Invocation | 🟣 Merged |
+| [#4664](https://github.com/NOAA-EMC/global-workflow/pull/4664) | global-workflow | Eliminate CI Platform Reliance, Prioritize Hosts Config, Add Less-Strict Error Handling, and Link Only Required CCPP Suite XMLs | 🟣 Merged |
+| [#4658](https://github.com/NOAA-EMC/global-workflow/pull/4658) | global-workflow | [develop] Add GFS Low-Resolution Test Case | 🟣 Merged |
+| [#4771](https://github.com/NOAA-EMC/global-workflow/pull/4771) | global-workflow | [dev/gfs.v17] Add Less-Strict Error Handling | 🟢 Open |
+| [#4752](https://github.com/NOAA-EMC/global-workflow/pull/4752) | global-workflow | [develop] Eliminate Wave Postprocessing Warnings and Suppress Creation of Empty Output Directories | 🟢 Open |
+
+### 🌿 Work in Progress
+| Repository (branch) | Work Description |
+|---------------------|------------------|
+| global-workflow (bug/warning_wave branch) | Update ush/forecast_predet.sh · Update dev/scripts/exglobal_atmos_sfcanl.sh · Update dev/jobs/JGLOBAL_ATMOS_SFCANL |
+| global-workflow (feature/set_less_strict branch) | Enhance error handling in set_strict function to include pipeline failur… |
+| global-workflow (feature/timer_source branch) | Add argument validation for direct script invocation in timer.sh · Remove timer.sh sourcing from jjob_shell_setup.sh and update timer.sh pe… · Refactor _set_yaml_list_from_arg to initialize _yaml_list as an empty ar… |
+| global-workflow (feature/wgrib_j2ignore_merge branch) | Add support for Jinja2 template files in bash code analysis and set WGRI… |
+
+
+### 💾 Work Summary
+Merged several pull requests in the global-workflow repository, including enhancements to `timer.sh` for direct invocation, elimination of CI platform reliance, and the addition of a GFS low-resolution test case. Updated error handling mechanisms and improved compatibility in grib2 file generation. In-progress work in the global-workflow repository focused on updating scripts and job configurations to address warnings in wave postprocessing, enhancing error handling in the `set_strict` function, and refining argument validation in `timer.sh`. Reviewed and commented on PR [#4752](https://github.com/NOAA-EMC/global-workflow/pull/4752), contributing to ongoing improvements in the project.
+
+---
+
 ## Week of 3/30/2026-4/3/2026
 _Automatically maintained log of weekly GitHub activity._
 
@@ -12,7 +38,6 @@ _No pull requests this week._
 | global-workflow (feature/lowres_CI branch) | Add 'hera' to the list of workflows |
 | GDASApp (bug/bump branch) | Remove redundant directory creation for bump in ocean analysis output |
 | wxflow (feature/dir_to_files branch) | Add prepare_copy function to validate source and create target directory · Rename prepare_copy function to create_dir_before_copy for clarity · Enhance create_dir_before_copy to create target directory and copy sourc… |
-
 
 ### 💾 Work Summary
 - Enhanced documentation in `set_strict.sh` to clarify strict mode behavior and linked specific CCPP suite XML files in `link_workflow.sh` in branch `global-workflow/bug/generate_wf_hostfiles`.
