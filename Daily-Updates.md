@@ -1,3 +1,27 @@
+## April 13, 2026
+_Monday_
+
+### 🔀 Pull Requests
+| # | Repository | Title | Status |
+|---|------------|-------|--------|
+| [#4752](https://github.com/NOAA-EMC/global-workflow/pull/4752) | global-workflow | [develop] Eliminate Wave Postprocessing Warnings and Suppress Creation of Empty Output Directories | 🟣 Merged |
+| [#4771](https://github.com/NOAA-EMC/global-workflow/pull/4771) | global-workflow | [dev/gfs.v17] Add Less-Strict Error Handling | 🟢 Open |
+
+### 🐛 Issues
+_No issue activity for this date._
+
+### 🌿 Work in Progress
+| Repository (branch) | Work Description |
+|---------------------|------------------|
+| global-workflow (feature/set_less_strict branch) | Change default STRICT variable to "NO" in set_strict function · Remove strict pipeline error handling from set_strict function |
+| global-workflow (feature/wgrib_j2ignore_merge branch) | gfs->global typo · Update WGRIB2 parameter paths to use global configuration · Remove unused set_trace command from exgfs_awips_20km_1p0deg.sh |
+
+
+### 💾 Work Summary
+Merged [#4752](https://github.com/NOAA-EMC/global-workflow/pull/4752) in global-workflow to eliminate wave postprocessing warnings and suppress the creation of empty output directories. Continued work on branch global-workflow/feature/set_less_strict, changing the default STRICT variable to "NO" in the set_strict function and removing strict pipeline error handling. Progressed on branch global-workflow/feature/wgrib_j2ignore_merge by correcting a gfs->global typo, updating WGRIB2 parameter paths to utilize global configuration, and removing an unused set_trace command from exgfs_awips_20km_1p0deg.sh. Opened [#4771](https://github.com/NOAA-EMC/global-workflow/pull/4771) to add less-strict error handling, currently awaiting further review.
+
+---
+
 ## April 10, 2026
 _Friday_
 
@@ -14,7 +38,6 @@ _No issue activity for this date._
 |---------------------|------------------|
 | global-workflow (feature/set_less_strict branch) | Enhance error handling in set_strict function to include pipeline failur… |
 | global-workflow (feature/wgrib_j2ignore_merge branch) | Add support for Jinja2 template files in bash code analysis and set WGRI… |
-
 
 ### 💾 Work Summary
 Enhanced error handling in the `set_strict` function to include pipeline failures in the branch global-workflow/feature/set_less_strict. Worked on adding support for Jinja2 template files in bash code analysis and setting the WGRIB environment variable in modulefile within the branch global-workflow/feature/wgrib_j2ignore_merge. Submitted a pull request [#4771](https://github.com/NOAA-EMC/global-workflow/pull/4771) to introduce less-strict error handling in the global-workflow repository, focusing on improving overall robustness and error management.
