@@ -1,3 +1,19 @@
+## April 14, 2026
+_Tuesday_
+
+### 🔀 Pull Requests
+| # | Repository | Title | Status |
+|---|------------|-------|--------|
+| [#4782](https://github.com/NOAA-EMC/global-workflow/pull/4782) | global-workflow | [develop] Enforces complex2 packing for AWIPS GRIB2 and improves unbound variable handling | ⬜ Draft |
+
+### 🐛 Issues
+_No issue activity for this date._
+
+### 💾 Work Summary
+_No activity recorded for April 14, 2026._
+
+---
+
 ## April 13, 2026
 _Monday_
 
@@ -15,7 +31,6 @@ _No issue activity for this date._
 |---------------------|------------------|
 | global-workflow (feature/set_less_strict branch) | Change default STRICT variable to "NO" in set_strict function · Remove strict pipeline error handling from set_strict function |
 | global-workflow (feature/wgrib_j2ignore_merge branch) | gfs->global typo · Update WGRIB2 parameter paths to use global configuration · Remove unused set_trace command from exgfs_awips_20km_1p0deg.sh |
-
 
 ### 💾 Work Summary
 Merged [#4752](https://github.com/NOAA-EMC/global-workflow/pull/4752) in global-workflow to eliminate wave postprocessing warnings and suppress the creation of empty output directories. Continued work on branch global-workflow/feature/set_less_strict, changing the default STRICT variable to "NO" in the set_strict function and removing strict pipeline error handling. Progressed on branch global-workflow/feature/wgrib_j2ignore_merge by correcting a gfs->global typo, updating WGRIB2 parameter paths to utilize global configuration, and removing an unused set_trace command from exgfs_awips_20km_1p0deg.sh. Opened [#4771](https://github.com/NOAA-EMC/global-workflow/pull/4771) to add less-strict error handling, currently awaiting further review.
