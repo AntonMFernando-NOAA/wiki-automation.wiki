@@ -1,3 +1,23 @@
+## April 15, 2026
+_Wednesday_
+
+### 🔀 Pull Requests
+_No pull request activity for this date._
+
+### 🐛 Issues
+_No issue activity for this date._
+
+### 🌿 Work in Progress
+| Repository (branch) | Work Description |
+|---------------------|------------------|
+| global-workflow (feature/COM_compare branch) | Add diff_ROTDIR.py for comparing experiment ROTDIR cycle directories |
+
+
+### 💾 Work Summary
+Added diff_ROTDIR.py in global-workflow/feature/COM_compare to facilitate the comparison of experiment ROTDIR cycle directories. This script aims to streamline the analysis process by allowing users to easily identify differences between various ROTDIR outputs, enhancing the overall workflow efficiency. Focused on implementing robust comparison logic and ensuring compatibility with existing directory structures. Continued refining the script to handle edge cases and improve performance, laying the groundwork for future integration into the broader project.
+
+---
+
 ## April 14, 2026
 _Tuesday_
 
