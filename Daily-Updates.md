@@ -1,3 +1,25 @@
+## April 17, 2026
+_Friday_
+
+### 🔀 Pull Requests
+| # | Repository | Title | Status |
+|---|------------|-------|--------|
+| [#4771](https://github.com/NOAA-EMC/global-workflow/pull/4771) | global-workflow | [dev/gfs.v17] Add Less-Strict Error Handling | 🟣 Merged |
+
+### 🐛 Issues
+_No issue activity for this date._
+
+### 🌿 Work in Progress
+| Repository (branch) | Work Description |
+|---------------------|------------------|
+| global-workflow (feature/gfsv17-feature-empty_com branch) | [dev/gfs.v17] Add Less-Strict Error Handling (#4771) |
+
+
+### 💾 Work Summary
+Merged [#4771](https://github.com/NOAA-EMC/global-workflow/pull/4771) in global-workflow, which introduced less-strict error handling for the dev/gfs.v17 branch. Continued work on the branch global-workflow/feature/gfsv17-feature-empty_com, focusing on enhancing error management capabilities. This effort aimed to improve the robustness of the system by allowing for more flexible error responses, ultimately contributing to a smoother user experience and better handling of edge cases within the application.
+
+---
+
 ## April 16, 2026
 _Thursday_
 
@@ -13,7 +35,6 @@ _No issue activity for this date._
 | global-workflow (bug/develop-coupled_restart branch) | Fix MOM6 output file naming convention in UFS_det function |
 | global-workflow (feature/develop-compath branch) | Implement COM path resolution script for WCOSS2 and development environm… |
 | global-workflow (feature/gfsv17-feature-empty_com branch) | Refactor output directory creation in various scripts |
-
 
 ### 💾 Work Summary
 Fixed MOM6 output file naming convention in the UFS_det function on branch global-workflow/bug/develop-coupled_restart to ensure consistency and clarity in output files. Implemented a COM path resolution script for WCOSS2 and development environments on branch global-workflow/feature/develop-compath, aimed at streamlining the path resolution process. Refactored output directory creation in various scripts on branch global-workflow/feature/gfsv17-feature-empty_com to enhance maintainability and reduce redundancy in directory management. These efforts collectively contribute to improving the overall functionality and usability of the global-workflow repository.
