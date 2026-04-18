@@ -1,3 +1,28 @@
+## Week of 4/13/2026-4/17/2026
+_Automatically maintained log of weekly GitHub activity._
+
+### 🔀 Pull Requests
+| # | Repository | Title | Status |
+|---|------------|-------|--------|
+| [#4771](https://github.com/NOAA-EMC/global-workflow/pull/4771) | global-workflow | [dev/gfs.v17] Add Less-Strict Error Handling | 🟣 Merged |
+| [#4752](https://github.com/NOAA-EMC/global-workflow/pull/4752) | global-workflow | [develop] Eliminate Wave Postprocessing Warnings and Suppress Creation of Empty Output Directories | 🟣 Merged |
+| [#4782](https://github.com/NOAA-EMC/global-workflow/pull/4782) | global-workflow | [develop] Enforces complex2 packing for AWIPS GRIB2 and improves unbound variable handling | 🟢 Open |
+
+### 🌿 Work in Progress
+| Repository (branch) | Work Description |
+|---------------------|------------------|
+| global-workflow (bug/develop-coupled_restart branch) | Fix MOM6 output file naming convention in UFS_det function |
+| global-workflow (feature/COM_compare branch) | Add diff_ROTDIR.py for comparing experiment ROTDIR cycle directories |
+| global-workflow (feature/develop-compath branch) | Implement COM path resolution script for WCOSS2 and development environm… |
+| global-workflow (feature/gfsv17-feature-empty_com branch) | Refactor output directory creation in various scripts · [dev/gfs.v17] Add Less-Strict Error Handling (#4771) |
+| global-workflow (feature/wgrib_j2ignore_merge branch) | gfs->global typo · Update WGRIB2 parameter paths to use global configuration · Remove unused set_trace command from exgfs_awips_20km_1p0deg.sh |
+
+
+### 💾 Work Summary
+Merged pull requests [#4771](https://github.com/NOAA-EMC/global-workflow/pull/4771) and [#4752](https://github.com/NOAA-EMC/global-workflow/pull/4752) in global-workflow, enhancing error handling and eliminating wave postprocessing warnings. Opened pull request [#4782](https://github.com/NOAA-EMC/global-workflow/pull/4782) to enforce complex2 packing for AWIPS GRIB2 and improve unbound variable handling. In-progress work included fixing the MOM6 output file naming convention in the global-workflow/bug/develop-coupled_restart branch, adding diff_ROTDIR.py for comparing experiment ROTDIR cycle directories in the global-workflow/feature/COM_compare branch, and implementing a COM path resolution script for WCOSS2 in the global-workflow/feature/develop-compath branch. Additionally, refactored output directory creation in various scripts within the global-workflow/feature/gfsv17-feature-empty_com branch.
+
+---
+
 ## Week of 4/6/2026-4/10/2026
 _Automatically maintained log of weekly GitHub activity._
 
@@ -17,7 +42,6 @@ _Automatically maintained log of weekly GitHub activity._
 | global-workflow (feature/set_less_strict branch) | Enhance error handling in set_strict function to include pipeline failur… |
 | global-workflow (feature/timer_source branch) | Add argument validation for direct script invocation in timer.sh · Remove timer.sh sourcing from jjob_shell_setup.sh and update timer.sh pe… · Refactor _set_yaml_list_from_arg to initialize _yaml_list as an empty ar… |
 | global-workflow (feature/wgrib_j2ignore_merge branch) | Add support for Jinja2 template files in bash code analysis and set WGRI… |
-
 
 ### 💾 Work Summary
 Merged several pull requests in the global-workflow repository, including enhancements to `timer.sh` for direct invocation, elimination of CI platform reliance, and the addition of a GFS low-resolution test case. Updated error handling mechanisms and improved compatibility in grib2 file generation. In-progress work in the global-workflow repository focused on updating scripts and job configurations to address warnings in wave postprocessing, enhancing error handling in the `set_strict` function, and refining argument validation in `timer.sh`. Reviewed and commented on PR [#4752](https://github.com/NOAA-EMC/global-workflow/pull/4752), contributing to ongoing improvements in the project.
