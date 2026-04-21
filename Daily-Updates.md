@@ -1,3 +1,25 @@
+## April 20, 2026
+_Monday_
+
+### 🔀 Pull Requests
+| # | Repository | Title | Status |
+|---|------------|-------|--------|
+| [#4782](https://github.com/NOAA-EMC/global-workflow/pull/4782) | global-workflow | [develop] Enforces complex2 packing for AWIPS GRIB2 and improves unbound variable handling | 🟣 Merged |
+
+### 🐛 Issues
+_No issue activity for this date._
+
+### 🌿 Work in Progress
+| Repository (branch) | Work Description |
+|---------------------|------------------|
+| global-workflow (feature/gfsv17-feature-empty_com branch) | Remove creation of COMOUT_ICE_RESTART |
+
+
+### 💾 Work Summary
+Merged [#4782](https://github.com/NOAA-EMC/global-workflow/pull/4782) in global-workflow, which enforced complex2 packing for AWIPS GRIB2 and improved unbound variable handling. Implemented changes to ensure Shellcheck ignores dev/jobs/*.j2 files to prevent failures on Jinja2 templates, addressing issue #4680. Added command-line options for directory overrides in the CommunityClassroom repository. Continued work on the branch global-workflow/feature/gfsv17-feature-empty_com, focusing on removing the creation of COMOUT_ICE_RESTART to streamline processes.
+
+---
+
 ## April 17, 2026
 _Friday_
 
@@ -13,7 +35,6 @@ _No issue activity for this date._
 | Repository (branch) | Work Description |
 |---------------------|------------------|
 | global-workflow (feature/gfsv17-feature-empty_com branch) | [dev/gfs.v17] Add Less-Strict Error Handling (#4771) |
-
 
 ### 💾 Work Summary
 Merged [#4771](https://github.com/NOAA-EMC/global-workflow/pull/4771) in global-workflow, which introduced less-strict error handling for the dev/gfs.v17 branch. Continued work on the branch global-workflow/feature/gfsv17-feature-empty_com, focusing on enhancing error management capabilities. This effort aimed to improve the robustness of the system by allowing for more flexible error responses, ultimately contributing to a smoother user experience and better handling of edge cases within the application.
