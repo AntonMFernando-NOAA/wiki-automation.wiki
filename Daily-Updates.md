@@ -1,3 +1,26 @@
+## April 21, 2026
+_Tuesday_
+
+### 🔀 Pull Requests
+| # | Repository | Title | Status |
+|---|------------|-------|--------|
+| [#4831](https://github.com/NOAA-EMC/global-workflow/pull/4831) | global-workflow | [gfs.v17] Eliminate Wave Postprocessing Warnings and Suppress Creation of Empty Output Directories | 🟢 Open |
+
+### 🐛 Issues
+_No issue activity for this date._
+
+### 🌿 Work in Progress
+| Repository (branch) | Work Description |
+|---------------------|------------------|
+| global-workflow (bug/develop-coupled_restart branch) | Refactor UFS_det function to improve restart file checks · comment change · Enhance UFS_det function to clarify filename processing for restart file… |
+| global-workflow (test_restart branch) | Fix MOM6 output file naming convention in UFS_det function |
+
+
+### 💾 Work Summary
+Refactored the UFS_det function in the global-workflow/bug/develop-coupled_restart branch to improve restart file checks and enhance clarity in filename processing for restart files. Made a comment change to further clarify the function's purpose. Fixed the MOM6 output file naming convention within the UFS_det function in the global-workflow/test_restart branch, ensuring consistency and correctness in output file management.
+
+---
+
 ## April 20, 2026
 _Monday_
 
@@ -13,7 +36,6 @@ _No issue activity for this date._
 | Repository (branch) | Work Description |
 |---------------------|------------------|
 | global-workflow (feature/gfsv17-feature-empty_com branch) | Remove creation of COMOUT_ICE_RESTART |
-
 
 ### 💾 Work Summary
 Merged [#4782](https://github.com/NOAA-EMC/global-workflow/pull/4782) in global-workflow, which enforced complex2 packing for AWIPS GRIB2 and improved unbound variable handling. Implemented changes to ensure Shellcheck ignores dev/jobs/*.j2 files to prevent failures on Jinja2 templates, addressing issue #4680. Added command-line options for directory overrides in the CommunityClassroom repository. Continued work on the branch global-workflow/feature/gfsv17-feature-empty_com, focusing on removing the creation of COMOUT_ICE_RESTART to streamline processes.
