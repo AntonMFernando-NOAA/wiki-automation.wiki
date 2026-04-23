@@ -1,3 +1,25 @@
+## April 22, 2026
+_Wednesday_
+
+### 🔀 Pull Requests
+| # | Repository | Title | Status |
+|---|------------|-------|--------|
+| [#4831](https://github.com/NOAA-EMC/global-workflow/pull/4831) | global-workflow | [gfs.v17] Eliminate Wave Postprocessing Warnings and Suppress Creation of Empty Output Directories | 🟢 Open |
+
+### 🐛 Issues
+_No issue activity for this date._
+
+### 🌿 Work in Progress
+| Repository (branch) | Work Description |
+|---------------------|------------------|
+| global-workflow (feature/gfsv17-feature-empty_com branch) | Refactor directory creation conditions for clarity in exglobal_enkf_sfc_… · Update dev/scripts/exglobal_enkf_sfc_gcycle.sh · Update ush/forecast_postdet.sh |
+
+
+### 💾 Work Summary
+Worked on addressing warnings in the wave postprocessing step in the global-workflow repository through the open pull request [#4831](https://github.com/NOAA-EMC/global-workflow/pull/4831). Refactored directory creation conditions for clarity in the scripts exglobal_enkf_sfc_gcycle.sh and forecast_postdet.sh, ensuring that directory creation for COMOUT_ATMOS_RESTART is conditional in exglobal_atmos_sfcanl_gcycle.sh. Updated dev/scripts/exglobal_enkf_sfc_gcycle.sh and ush/forecast_postdet.sh to enhance functionality and maintainability. Continued in-progress work on the branch global-workflow/feature/gfsv17-feature-empty_com, focusing on similar refactoring efforts and updates to improve the overall workflow and eliminate unnecessary warnings during execution.
+
+---
+
 ## April 21, 2026
 _Tuesday_
 
@@ -14,7 +36,6 @@ _No issue activity for this date._
 |---------------------|------------------|
 | global-workflow (bug/develop-coupled_restart branch) | Refactor UFS_det function to improve restart file checks · comment change · Enhance UFS_det function to clarify filename processing for restart file… |
 | global-workflow (test_restart branch) | Fix MOM6 output file naming convention in UFS_det function |
-
 
 ### 💾 Work Summary
 Refactored the UFS_det function in the global-workflow/bug/develop-coupled_restart branch to improve restart file checks and enhance clarity in filename processing for restart files. Made a comment change to further clarify the function's purpose. Fixed the MOM6 output file naming convention within the UFS_det function in the global-workflow/test_restart branch, ensuring consistency and correctness in output file management.
