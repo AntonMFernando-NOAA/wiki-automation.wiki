@@ -1,3 +1,23 @@
+## April 23, 2026
+_Thursday_
+
+### 🔀 Pull Requests
+_No pull request activity for this date._
+
+### 🐛 Issues
+_No issue activity for this date._
+
+### 🌿 Work in Progress
+| Repository (branch) | Work Description |
+|---------------------|------------------|
+| global-workflow (feature/develop-forecast_manager branch) | blueprint · Refactor config.resources script for improved clarity and maintainabilit… · Change file permissions to executable for fcst_mgr.sh, JGLOBAL_FORECAST_… |
+
+
+### 💾 Work Summary
+Refactored the config.resources script in the global-workflow/feature/develop-forecast_manager branch for improved clarity and maintainability. Changed file permissions to executable for fcst_mgr.sh, JGLOBAL_FORECAST_MGR, and gfs_tasks.py, ensuring proper execution of these scripts in the workflow. This work aimed to enhance the overall structure and functionality of the forecasting manager components, facilitating easier updates and better performance in future development cycles.
+
+---
+
 ## April 22, 2026
 _Wednesday_
 
@@ -13,7 +33,6 @@ _No issue activity for this date._
 | Repository (branch) | Work Description |
 |---------------------|------------------|
 | global-workflow (feature/gfsv17-feature-empty_com branch) | Refactor directory creation conditions for clarity in exglobal_enkf_sfc_… · Update dev/scripts/exglobal_enkf_sfc_gcycle.sh · Update ush/forecast_postdet.sh |
-
 
 ### 💾 Work Summary
 Worked on addressing warnings in the wave postprocessing step in the global-workflow repository through the open pull request [#4831](https://github.com/NOAA-EMC/global-workflow/pull/4831). Refactored directory creation conditions for clarity in the scripts exglobal_enkf_sfc_gcycle.sh and forecast_postdet.sh, ensuring that directory creation for COMOUT_ATMOS_RESTART is conditional in exglobal_atmos_sfcanl_gcycle.sh. Updated dev/scripts/exglobal_enkf_sfc_gcycle.sh and ush/forecast_postdet.sh to enhance functionality and maintainability. Continued in-progress work on the branch global-workflow/feature/gfsv17-feature-empty_com, focusing on similar refactoring efforts and updates to improve the overall workflow and eliminate unnecessary warnings during execution.
