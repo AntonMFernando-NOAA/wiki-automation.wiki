@@ -1,3 +1,26 @@
+## Week of 4/20/2026-4/24/2026
+_Automatically maintained log of weekly GitHub activity._
+
+### 🔀 Pull Requests
+| # | Repository | Title | Status |
+|---|------------|-------|--------|
+| [#4782](https://github.com/NOAA-EMC/global-workflow/pull/4782) | global-workflow | [develop] Enforces complex2 packing for AWIPS GRIB2 and improves unbound variable handling | 🟣 Merged |
+| [#4831](https://github.com/NOAA-EMC/global-workflow/pull/4831) | global-workflow | [gfs.v17] Eliminate Wave Postprocessing Warnings and Suppress Creation of Empty Output Directories | 🟢 Open |
+
+### 🌿 Work in Progress
+| Repository (branch) | Work Description |
+|---------------------|------------------|
+| global-workflow (bug/develop-coupled_restart branch) | Refactor UFS_det function to improve restart file checks · comment change · Enhance UFS_det function to clarify filename processing for restart file… |
+| global-workflow (feature/develop-forecast_manager branch) | blueprint · Refactor config.resources script for improved clarity and maintainabilit… · Change file permissions to executable for fcst_mgr.sh, JGLOBAL_FORECAST_… |
+| global-workflow (feature/gfsv17-feature-empty_com branch) | Remove creation of COMOUT_ICE_RESTART · Refactor directory creation conditions for clarity in exglobal_enkf_sfc_… · Update dev/scripts/exglobal_enkf_sfc_gcycle.sh |
+| global-workflow (test_restart branch) | Fix MOM6 output file naming convention in UFS_det function |
+
+
+### 💾 Work Summary
+Merged [#4782](https://github.com/NOAA-EMC/global-workflow/pull/4782), which enforced complex2 packing for AWIPS GRIB2 and improved unbound variable handling. Addressed warnings in wave postprocessing in the open PR [#4831](https://github.com/NOAA-EMC/global-workflow/pull/4831). Refactored directory creation conditions for clarity in `exglobal_enkf_sfc_gcycle.sh` and `forecast_postdet.sh`, while also ensuring conditional directory creation for `COMOUT_ATMOS_RESTART`. In-progress work in the global-workflow repository included refactoring the UFS_det function to enhance restart file checks and filename processing, as well as improving the clarity and maintainability of the `config.resources` script. Continued work on removing the creation of `COMOUT_ICE_RESTART` and fixing the MOM6 output file naming convention in the UFS_det function.
+
+---
+
 ## Week of 4/13/2026-4/17/2026
 _Automatically maintained log of weekly GitHub activity._
 
@@ -16,7 +39,6 @@ _Automatically maintained log of weekly GitHub activity._
 | global-workflow (feature/develop-compath branch) | Implement COM path resolution script for WCOSS2 and development environm… |
 | global-workflow (feature/gfsv17-feature-empty_com branch) | Refactor output directory creation in various scripts · [dev/gfs.v17] Add Less-Strict Error Handling (#4771) |
 | global-workflow (feature/wgrib_j2ignore_merge branch) | gfs->global typo · Update WGRIB2 parameter paths to use global configuration · Remove unused set_trace command from exgfs_awips_20km_1p0deg.sh |
-
 
 ### 💾 Work Summary
 Merged pull requests [#4771](https://github.com/NOAA-EMC/global-workflow/pull/4771) and [#4752](https://github.com/NOAA-EMC/global-workflow/pull/4752) in global-workflow, enhancing error handling and eliminating wave postprocessing warnings. Opened pull request [#4782](https://github.com/NOAA-EMC/global-workflow/pull/4782) to enforce complex2 packing for AWIPS GRIB2 and improve unbound variable handling. In-progress work included fixing the MOM6 output file naming convention in the global-workflow/bug/develop-coupled_restart branch, adding diff_ROTDIR.py for comparing experiment ROTDIR cycle directories in the global-workflow/feature/COM_compare branch, and implementing a COM path resolution script for WCOSS2 in the global-workflow/feature/develop-compath branch. Additionally, refactored output directory creation in various scripts within the global-workflow/feature/gfsv17-feature-empty_com branch.
