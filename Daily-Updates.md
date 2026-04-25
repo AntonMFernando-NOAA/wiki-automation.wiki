@@ -1,3 +1,26 @@
+## April 24, 2026
+_Friday_
+
+### 🔀 Pull Requests
+| # | Repository | Title | Status |
+|---|------------|-------|--------|
+| [#4831](https://github.com/NOAA-EMC/global-workflow/pull/4831) | global-workflow | [gfs.v17] Eliminate Wave Postprocessing Warnings and Suppress Creation of Empty Output Directories | 🟢 Open |
+
+### 🐛 Issues
+_No issue activity for this date._
+
+### 🌿 Work in Progress
+| Repository (branch) | Work Description |
+|---------------------|------------------|
+| global-workflow (feature/develop-forecast_manager branch) | Enhance forecast manager functionality with MPMD support and component h… · Implement wait_for_table.sh script for polling product table availabilit… · Refactor forecast manager scripts for improved clarity and functionality |
+| global-workflow (feature/gfsv17-feature-empty_com branch) | Update ush/wave_grib2_sbs.sh |
+
+
+### 💾 Work Summary
+Worked on addressing wave postprocessing warnings in the global-workflow repository with the open pull request [#4831](https://github.com/NOAA-EMC/global-workflow/pull/4831). Updated the script ush/wave_grib2_sbs.sh to enhance functionality and eliminate unnecessary warnings during processing. Continued development in the branch global-workflow/feature/develop-forecast_manager, focusing on enhancing forecast manager functionality with MPMD support and implementing the wait_for_table.sh script for polling product table availability. Refactored forecast manager scripts for improved clarity and functionality. Additionally, made updates in the branch global-workflow/feature/gfsv17-feature-empty_com to further refine the ush/wave_grib2_sbs.sh script.
+
+---
+
 ## April 23, 2026
 _Thursday_
 
@@ -11,7 +34,6 @@ _No issue activity for this date._
 | Repository (branch) | Work Description |
 |---------------------|------------------|
 | global-workflow (feature/develop-forecast_manager branch) | blueprint · Refactor config.resources script for improved clarity and maintainabilit… · Change file permissions to executable for fcst_mgr.sh, JGLOBAL_FORECAST_… |
-
 
 ### 💾 Work Summary
 Refactored the config.resources script in the global-workflow/feature/develop-forecast_manager branch for improved clarity and maintainability. Changed file permissions to executable for fcst_mgr.sh, JGLOBAL_FORECAST_MGR, and gfs_tasks.py, ensuring proper execution of these scripts in the workflow. This work aimed to enhance the overall structure and functionality of the forecasting manager components, facilitating easier updates and better performance in future development cycles.
