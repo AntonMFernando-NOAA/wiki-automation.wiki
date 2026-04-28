@@ -1,3 +1,24 @@
+## April 27, 2026
+_Monday_
+
+### 🔀 Pull Requests
+_No pull request activity for this date._
+
+### 🐛 Issues
+_No issue activity for this date._
+
+### 🌿 Work in Progress
+| Repository (branch) | Work Description |
+|---------------------|------------------|
+| global-workflow (feature/develop-forecast_manager branch) | Add exglobal_forecast_manager.sh script for MPMD component management · Refactor FV3 output handling in forecast_postdet.sh for improved clarity… · Refactor WW3 and MOM6 output handling in forecast_postdet.sh for improve… |
+| global-workflow (feature/gfsv17-forecast_manager branch) | blueprint · Refactor config.resources script for improved clarity and maintainabilit… · Change file permissions to executable for fcst_mgr.sh, JGLOBAL_FORECAST_… |
+
+
+### 💾 Work Summary
+Added the exglobal_forecast_manager.sh script for MPMD component management in the global-workflow/feature/develop-forecast_manager branch. Refactored FV3 output handling in forecast_postdet.sh to enhance clarity and efficiency, along with WW3 and MOM6 output handling for improved consistency. In the global-workflow/feature/gfsv17-forecast_manager branch, created a blueprint and refactored the config.resources script to boost clarity and maintainability. Changed file permissions to executable for fcst_mgr.sh, JGLOBAL_FORECAST_MGR, and gfs_tasks.py, ensuring proper execution within the workflow.
+
+---
+
 ## April 24, 2026
 _Friday_
 
@@ -14,7 +35,6 @@ _No issue activity for this date._
 |---------------------|------------------|
 | global-workflow (feature/develop-forecast_manager branch) | Enhance forecast manager functionality with MPMD support and component h… · Implement wait_for_table.sh script for polling product table availabilit… · Refactor forecast manager scripts for improved clarity and functionality |
 | global-workflow (feature/gfsv17-feature-empty_com branch) | Update ush/wave_grib2_sbs.sh |
-
 
 ### 💾 Work Summary
 Worked on addressing wave postprocessing warnings in the global-workflow repository with the open pull request [#4831](https://github.com/NOAA-EMC/global-workflow/pull/4831). Updated the script ush/wave_grib2_sbs.sh to enhance functionality and eliminate unnecessary warnings during processing. Continued development in the branch global-workflow/feature/develop-forecast_manager, focusing on enhancing forecast manager functionality with MPMD support and implementing the wait_for_table.sh script for polling product table availability. Refactored forecast manager scripts for improved clarity and functionality. Additionally, made updates in the branch global-workflow/feature/gfsv17-feature-empty_com to further refine the ush/wave_grib2_sbs.sh script.
