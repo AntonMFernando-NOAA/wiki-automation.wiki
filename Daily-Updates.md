@@ -1,3 +1,24 @@
+## April 28, 2026
+_Tuesday_
+
+### 🔀 Pull Requests
+_No pull request activity for this date._
+
+### 🐛 Issues
+_No issue activity for this date._
+
+### 🌿 Work in Progress
+| Repository (branch) | Work Description |
+|---------------------|------------------|
+| global-workflow (feature/develop-forecast_manager branch) | Fix fcst_mgr for multi-segment forecasts · Revert "Fix fcst_mgr for multi-segment forecasts" · One fcst_mgr per forecast segment |
+| global-workflow (feature/gfsv17-forecast_manager branch) | Fix fcst_mgr for multi-segment forecasts · Revert "Fix fcst_mgr for multi-segment forecasts" · One fcst_mgr per forecast segment |
+
+
+### 💾 Work Summary
+Fixed issues in the fcst_mgr for multi-segment forecasts in the branches global-workflow/feature/develop-forecast_manager and global-workflow/feature/gfsv17-forecast_manager. Addressed the need for one fcst_mgr per forecast segment to enhance functionality and performance. Reverted previous changes that caused complications in the multi-segment forecast handling. Continued refining the code to ensure stability and reliability across different forecast scenarios. Further testing and validation planned to confirm the effectiveness of the implemented changes before proceeding to pull requests.
+
+---
+
 ## April 27, 2026
 _Monday_
 
@@ -12,7 +33,6 @@ _No issue activity for this date._
 |---------------------|------------------|
 | global-workflow (feature/develop-forecast_manager branch) | Add exglobal_forecast_manager.sh script for MPMD component management · Refactor FV3 output handling in forecast_postdet.sh for improved clarity… · Refactor WW3 and MOM6 output handling in forecast_postdet.sh for improve… |
 | global-workflow (feature/gfsv17-forecast_manager branch) | blueprint · Refactor config.resources script for improved clarity and maintainabilit… · Change file permissions to executable for fcst_mgr.sh, JGLOBAL_FORECAST_… |
-
 
 ### 💾 Work Summary
 Added the exglobal_forecast_manager.sh script for MPMD component management in the global-workflow/feature/develop-forecast_manager branch. Refactored FV3 output handling in forecast_postdet.sh to enhance clarity and efficiency, along with WW3 and MOM6 output handling for improved consistency. In the global-workflow/feature/gfsv17-forecast_manager branch, created a blueprint and refactored the config.resources script to boost clarity and maintainability. Changed file permissions to executable for fcst_mgr.sh, JGLOBAL_FORECAST_MGR, and gfs_tasks.py, ensuring proper execution within the workflow.
