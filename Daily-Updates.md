@@ -1,3 +1,26 @@
+## April 29, 2026
+_Wednesday_
+
+### 🔀 Pull Requests
+| # | Repository | Title | Status |
+|---|------------|-------|--------|
+| [#4860](https://github.com/NOAA-EMC/global-workflow/pull/4860) | global-workflow | Forecast Manager: Real-Time Product Copy to COM with Adaptive, Component-Aware Segment Management | ⬜ Draft |
+
+### 🐛 Issues
+_No issue activity for this date._
+
+### 🌿 Work in Progress
+| Repository (branch) | Work Description |
+|---------------------|------------------|
+| global-workflow (feature/develop-forecast_manager branch) | fcst_mgr: write product tables to DATAjob not DATA; fix Rocoto dependenc… · fcst_mgr: fix nested cyclestr in data dependency; use bare @Y@m@d@H · fcst_mgr: use self.run directly for cycledef (always gfs, never enkf) |
+| global-workflow (feature/gfsv17-forecast_manager branch) | fcst_mgr: write product tables to DATAjob not DATA; fix Rocoto dependenc… · fcst_mgr: fix nested cyclestr in data dependency; use bare @Y@m@d@H · fcst_mgr: use self.run directly for cycledef (always gfs, never enkf) |
+
+
+### 💾 Work Summary
+Worked on the open pull request [#4860](https://github.com/NOAA-EMC/global-workflow/pull/4860) in global-workflow, focusing on enhancing the forecast manager for real-time product copying to COM with improved segment management. Refactored various scripts to optimize dependency handling and logging, addressing issues such as XML validation errors and TypeErrors. In-progress work continued on branches global-workflow/feature/develop-forecast_manager and global-workflow/feature/gfsv17-forecast_manager, implementing similar fixes and enhancements related to product tables and cycle definitions. Overall, efforts aimed at streamlining the forecast management process and ensuring reliable product delivery in the global workflow system.
+
+---
+
 ## April 28, 2026
 _Tuesday_
 
@@ -12,7 +35,6 @@ _No issue activity for this date._
 |---------------------|------------------|
 | global-workflow (feature/develop-forecast_manager branch) | Fix fcst_mgr for multi-segment forecasts · Revert "Fix fcst_mgr for multi-segment forecasts" · One fcst_mgr per forecast segment |
 | global-workflow (feature/gfsv17-forecast_manager branch) | Fix fcst_mgr for multi-segment forecasts · Revert "Fix fcst_mgr for multi-segment forecasts" · One fcst_mgr per forecast segment |
-
 
 ### 💾 Work Summary
 Fixed issues in the fcst_mgr for multi-segment forecasts in the branches global-workflow/feature/develop-forecast_manager and global-workflow/feature/gfsv17-forecast_manager. Addressed the need for one fcst_mgr per forecast segment to enhance functionality and performance. Reverted previous changes that caused complications in the multi-segment forecast handling. Continued refining the code to ensure stability and reliability across different forecast scenarios. Further testing and validation planned to confirm the effectiveness of the implemented changes before proceeding to pull requests.
