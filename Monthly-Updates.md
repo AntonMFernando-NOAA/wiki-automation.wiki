@@ -1,5 +1,12 @@
 # Progress Report
 
+- **April 2026**:
+  - Merged multiple pull requests in the gfs.v17 branch to eliminate wave postprocessing warnings and improve error handling in scripts.
+  - Enhanced documentation in global-workflow by clarifying strict mode behavior in set_strict.sh and linking specific CCPP suite XML files in link_workflow.sh.
+  - Developed a COM path resolution script for WCOSS2 and development environments in the global-workflow feature branch.
+  - Refactored output directory creation and improved clarity in the config.resources script within the global-workflow feature for the forecast manager.
+  - Implemented argument validation and refactored timer.sh in the global-workflow feature branch to enhance direct script invocation capabilities.
+
 - **March 2026**:
   - Merged multiple pull requests in the EMC_verif-global repository, including hotfixes for variable conversions and updates to environment variables for consistency with global workflows.  
   - Converted NET/global conversion scripts from Bash to Python in the global-workflow repository, enhancing maintainability and performance.  
