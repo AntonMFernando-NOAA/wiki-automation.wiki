@@ -1,3 +1,26 @@
+## April 30, 2026
+_Thursday_
+
+### 🔀 Pull Requests
+| # | Repository | Title | Status |
+|---|------------|-------|--------|
+| [#4831](https://github.com/NOAA-EMC/global-workflow/pull/4831) | global-workflow | [gfs.v17] Eliminate Wave Postprocessing Warnings and Suppress Creation of Empty Output Directories | 🟣 Merged |
+| [#4860](https://github.com/NOAA-EMC/global-workflow/pull/4860) | global-workflow | (develop) Forecast Manager: Real-Time Product Copy to COM with Adaptive, Component-Aware Segment Management | ⬜ Draft |
+
+### 🐛 Issues
+_No issue activity for this date._
+
+### 🌿 Work in Progress
+| Repository (branch) | Work Description |
+|---------------------|------------------|
+| global-workflow (feature/develop-forecast_manager branch) | Refactor forecast job data paths in JGLOBAL_FORECAST and JGLOBAL_FORECAS… · Update forecast manager script to correct DATAjob path and variable nami… · Implement wait_for_file function and remove wait_for_table script for im… |
+
+
+### 💾 Work Summary
+Merged [#4831](https://github.com/NOAA-EMC/global-workflow/pull/4831) in global-workflow, which eliminated wave postprocessing warnings and suppressed the creation of empty output directories. Continued work on [#4860](https://github.com/NOAA-EMC/global-workflow/pull/4860) to enhance the forecast manager for real-time product copying to COM, focusing on adaptive, component-aware segment management. In the branch global-workflow/feature/develop-forecast_manager, refactored forecast job data paths in JGLOBAL_FORECAST and JGLOBAL_FORECAST_MANAGER scripts, updated the forecast manager script to correct DATAjob path and variable naming, and implemented a wait_for_file function while removing the wait_for_table script to improve the polling mechanism.
+
+---
+
 ## April 29, 2026
 _Wednesday_
 
@@ -14,7 +37,6 @@ _No issue activity for this date._
 |---------------------|------------------|
 | global-workflow (feature/develop-forecast_manager branch) | fcst_mgr: write product tables to DATAjob not DATA; fix Rocoto dependenc… · fcst_mgr: fix nested cyclestr in data dependency; use bare @Y@m@d@H · fcst_mgr: use self.run directly for cycledef (always gfs, never enkf) |
 | global-workflow (feature/gfsv17-forecast_manager branch) | fcst_mgr: write product tables to DATAjob not DATA; fix Rocoto dependenc… · fcst_mgr: fix nested cyclestr in data dependency; use bare @Y@m@d@H · fcst_mgr: use self.run directly for cycledef (always gfs, never enkf) |
-
 
 ### 💾 Work Summary
 Worked on the open pull request [#4860](https://github.com/NOAA-EMC/global-workflow/pull/4860) in global-workflow, focusing on enhancing the forecast manager for real-time product copying to COM with improved segment management. Refactored various scripts to optimize dependency handling and logging, addressing issues such as XML validation errors and TypeErrors. In-progress work continued on branches global-workflow/feature/develop-forecast_manager and global-workflow/feature/gfsv17-forecast_manager, implementing similar fixes and enhancements related to product tables and cycle definitions. Overall, efforts aimed at streamlining the forecast management process and ensuring reliable product delivery in the global workflow system.
