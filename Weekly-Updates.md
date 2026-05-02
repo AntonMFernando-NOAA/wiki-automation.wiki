@@ -1,3 +1,24 @@
+## Week of 4/27/2026-5/1/2026
+_Automatically maintained log of weekly GitHub activity._
+
+### 🔀 Pull Requests
+| # | Repository | Title | Status |
+|---|------------|-------|--------|
+| [#4831](https://github.com/NOAA-EMC/global-workflow/pull/4831) | global-workflow | [gfs.v17] Eliminate Wave Postprocessing Warnings and Suppress Creation of Empty Output Directories | 🟣 Merged |
+| [#4860](https://github.com/NOAA-EMC/global-workflow/pull/4860) | global-workflow | (develop) Forecast Manager: Real-Time Product Copy to COM with Adaptive, Component-Aware Segment Management | ⬜ Draft |
+
+### 🌿 Work in Progress
+| Repository (branch) | Work Description |
+|---------------------|------------------|
+| global-workflow (feature/develop-forecast_manager branch) | Add exglobal_forecast_manager.sh script for MPMD component management · Refactor FV3 output handling in forecast_postdet.sh for improved clarity… · Refactor WW3 and MOM6 output handling in forecast_postdet.sh for improve… |
+| global-workflow (feature/gfsv17-forecast_manager branch) | blueprint · Refactor config.resources script for improved clarity and maintainabilit… · Change file permissions to executable for fcst_mgr.sh, JGLOBAL_FORECAST_… |
+
+
+### 💾 Work Summary
+Merged [#4831](https://github.com/NOAA-EMC/global-workflow/pull/4831), which eliminated wave postprocessing warnings and suppressed the creation of empty output directories. Continued work in the global-workflow repository on the branch global-workflow/feature/develop-forecast_manager, adding the exglobal_forecast_manager.sh script for MPMD component management and refactoring FV3, WW3, and MOM6 output handling in forecast_postdet.sh for improved clarity and efficiency. In the branch global-workflow/feature/gfsv17-forecast_manager, refactored the config.resources script for better maintainability and changed file permissions for fcst_mgr.sh, JGLOBAL_FORECAST_MGR, and gfs_tasks.py. Reviewed [#4860](https://github.com/NOAA-EMC/global-workflow/pull/4860) with comments provided.
+
+---
+
 ## Week of 4/20/2026-4/24/2026
 _Automatically maintained log of weekly GitHub activity._
 
@@ -14,7 +35,6 @@ _Automatically maintained log of weekly GitHub activity._
 | global-workflow (feature/develop-forecast_manager branch) | blueprint · Refactor config.resources script for improved clarity and maintainabilit… · Change file permissions to executable for fcst_mgr.sh, JGLOBAL_FORECAST_… |
 | global-workflow (feature/gfsv17-feature-empty_com branch) | Remove creation of COMOUT_ICE_RESTART · Refactor directory creation conditions for clarity in exglobal_enkf_sfc_… · Update dev/scripts/exglobal_enkf_sfc_gcycle.sh |
 | global-workflow (test_restart branch) | Fix MOM6 output file naming convention in UFS_det function |
-
 
 ### 💾 Work Summary
 Merged [#4782](https://github.com/NOAA-EMC/global-workflow/pull/4782), which enforced complex2 packing for AWIPS GRIB2 and improved unbound variable handling. Addressed warnings in wave postprocessing in the open PR [#4831](https://github.com/NOAA-EMC/global-workflow/pull/4831). Refactored directory creation conditions for clarity in `exglobal_enkf_sfc_gcycle.sh` and `forecast_postdet.sh`, while also ensuring conditional directory creation for `COMOUT_ATMOS_RESTART`. In-progress work in the global-workflow repository included refactoring the UFS_det function to enhance restart file checks and filename processing, as well as improving the clarity and maintainability of the `config.resources` script. Continued work on removing the creation of `COMOUT_ICE_RESTART` and fixing the MOM6 output file naming convention in the UFS_det function.
