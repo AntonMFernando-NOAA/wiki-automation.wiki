@@ -1,3 +1,26 @@
+## May 1, 2026
+_Friday_
+
+### 🔀 Pull Requests
+| # | Repository | Title | Status |
+|---|------------|-------|--------|
+| [#4860](https://github.com/NOAA-EMC/global-workflow/pull/4860) | global-workflow | (develop) Forecast Manager: Real-Time Product Copy to COM with Adaptive, Component-Aware Segment Management | ⬜ Draft |
+
+### 🐛 Issues
+_No issue activity for this date._
+
+### 🌿 Work in Progress
+| Repository (branch) | Work Description |
+|---------------------|------------------|
+| global-workflow (feature/develop-forecast_manager branch) | Add forecast manager integration for GCAFS in task definitions and scrip… · Add fcst_manager step to config.resources with resource specifications · Add fcst_manager task conditionally for gcafs run in GCAFSCycledAppConfi… |
+| global-workflow (feature/gfsv17-forecast_manager branch) | fcst_mgr: port fcst_done graceful-exit sentinel and postdet consolidatio… · fcst_mgr: merge upstream/dev/gfs.v17 into feature/gfsv17-forecast_manage… · fcst_mgr: replace HOMEglobal/USHglobal/SCRglobal with HOMEgfs/USHgfs/SCR… |
+
+
+### 💾 Work Summary
+Worked on the implementation of a robust forecast manager in the global-workflow repository, focusing on real-time product copying to COM with adaptive, component-aware segment management. Contributed to the open pull request [#4860](https://github.com/NOAA-EMC/global-workflow/pull/4860) by integrating forecast manager functionality for GCAFS in task definitions and scripts, enhancing resource specifications, and updating task conditions for GCAFSCycledAppConfig. Continued development in the branch global-workflow/feature/develop-forecast_manager, refining the integration and configuration of the forecast manager. Additionally, progressed in the branch global-workflow/feature/gfsv17-forecast_manager by porting graceful-exit sentinel features and consolidating post-processing tasks for CI compatibility.
+
+---
+
 ## April 30, 2026
 _Thursday_
 
@@ -14,7 +37,6 @@ _No issue activity for this date._
 | Repository (branch) | Work Description |
 |---------------------|------------------|
 | global-workflow (feature/develop-forecast_manager branch) | Refactor forecast job data paths in JGLOBAL_FORECAST and JGLOBAL_FORECAS… · Update forecast manager script to correct DATAjob path and variable nami… · Implement wait_for_file function and remove wait_for_table script for im… |
-
 
 ### 💾 Work Summary
 Merged [#4831](https://github.com/NOAA-EMC/global-workflow/pull/4831) in global-workflow, which eliminated wave postprocessing warnings and suppressed the creation of empty output directories. Continued work on [#4860](https://github.com/NOAA-EMC/global-workflow/pull/4860) to enhance the forecast manager for real-time product copying to COM, focusing on adaptive, component-aware segment management. In the branch global-workflow/feature/develop-forecast_manager, refactored forecast job data paths in JGLOBAL_FORECAST and JGLOBAL_FORECAST_MANAGER scripts, updated the forecast manager script to correct DATAjob path and variable naming, and implemented a wait_for_file function while removing the wait_for_table script to improve the polling mechanism.
