@@ -1,3 +1,23 @@
+## May 4, 2026
+_Monday_
+
+### 🔀 Pull Requests
+_No pull request activity for this date._
+
+### 🐛 Issues
+_No issue activity for this date._
+
+### 🌿 Work in Progress
+| Repository (branch) | Work Description |
+|---------------------|------------------|
+| global-workflow (feature/gfsv17-forecast_manager branch) | Rename forecast_mgr.sh to forecast_manager.sh and update related referen… · Rename forecast_mgr to forecast_manager across scripts and configuration… · Forecast manager: rename mgr->manager, simplify init timeout |
+
+
+### 💾 Work Summary
+Updated the hourly work log system in the [copilot-instructions] repository, implementing automated logging via cron and enhancing documentation with a comprehensive README. Added per-branch work logs and an activation script to streamline workflow management. Fixed issues related to repository pollution by utilizing .git/info/exclude instead of .gitignore. In the global-workflow/feature/gfsv17-forecast_manager branch, renamed forecast_mgr.sh to forecast_manager.sh and updated all related references in exglobal_forecast_manager.sh, ensuring consistency across scripts and configurations. Simplified the initialization timeout for the forecast manager by renaming mgr to manager, contributing to improved clarity and maintainability of the codebase.
+
+---
+
 ## May 1, 2026
 _Friday_
 
@@ -14,7 +34,6 @@ _No issue activity for this date._
 |---------------------|------------------|
 | global-workflow (feature/develop-forecast_manager branch) | Add forecast manager integration for GCAFS in task definitions and scrip… · Add fcst_manager step to config.resources with resource specifications · Add fcst_manager task conditionally for gcafs run in GCAFSCycledAppConfi… |
 | global-workflow (feature/gfsv17-forecast_manager branch) | fcst_mgr: port fcst_done graceful-exit sentinel and postdet consolidatio… · fcst_mgr: merge upstream/dev/gfs.v17 into feature/gfsv17-forecast_manage… · fcst_mgr: replace HOMEglobal/USHglobal/SCRglobal with HOMEgfs/USHgfs/SCR… |
-
 
 ### 💾 Work Summary
 Worked on the implementation of a robust forecast manager in the global-workflow repository, focusing on real-time product copying to COM with adaptive, component-aware segment management. Contributed to the open pull request [#4860](https://github.com/NOAA-EMC/global-workflow/pull/4860) by integrating forecast manager functionality for GCAFS in task definitions and scripts, enhancing resource specifications, and updating task conditions for GCAFSCycledAppConfig. Continued development in the branch global-workflow/feature/develop-forecast_manager, refining the integration and configuration of the forecast manager. Additionally, progressed in the branch global-workflow/feature/gfsv17-forecast_manager by porting graceful-exit sentinel features and consolidating post-processing tasks for CI compatibility.
