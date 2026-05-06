@@ -1,3 +1,26 @@
+## May 5, 2026
+_Tuesday_
+
+### 🔀 Pull Requests
+_No pull request activity for this date._
+
+### 🐛 Issues
+_No issue activity for this date._
+
+### 🌿 Work in Progress
+| Repository (branch) | Work Description |
+|---------------------|------------------|
+| GDASApp (feature/gfsv17-HOMEglobal branch) | Update ioda submodule to 724af19e |
+| global-workflow (feature/homeglobal_17 branch) | update ufs_utils HOMEglobal · Update build_compute.sh to use HOMEglobal instead of HOMEgfs · add ufs_utils changes |
+| EMC_verif-global (feature/gfsv17-HOMEglobal branch) | Update FIXverif_global path to use FIXglobal directory |
+| UFS_UTILS (feature/gfsv17-HOMEglobal branch) | Refactor scripts to use HOMEglobal variable for consistency across globa… · Fix export statements for FIXgfs variable across multiple scripts |
+
+
+### 💾 Work Summary
+Updated the ioda submodule to commit 724af19e in GDASApp/feature/gfsv17-HOMEglobal. In global-workflow/feature/homeglobal_17, modified ufs_utils for HOMEglobal compatibility, adjusted build_compute.sh to utilize HOMEglobal instead of HOMEgfs, and incorporated changes from ufs_utils. In EMC_verif-global/feature/gfsv17-HOMEglobal, changed the FIXverif_global path to reference the FIXglobal directory. Refactored scripts in UFS_UTILS/feature/gfsv17-HOMEglobal to consistently use the HOMEglobal variable across global cycle and ice blend tests, while also fixing export statements for the FIXgfs variable in multiple scripts.
+
+---
+
 ## May 4, 2026
 _Monday_
 
@@ -11,7 +34,6 @@ _No issue activity for this date._
 | Repository (branch) | Work Description |
 |---------------------|------------------|
 | global-workflow (feature/gfsv17-forecast_manager branch) | Rename forecast_mgr.sh to forecast_manager.sh and update related referen… · Rename forecast_mgr to forecast_manager across scripts and configuration… · Forecast manager: rename mgr->manager, simplify init timeout |
-
 
 ### 💾 Work Summary
 Updated the hourly work log system in the [copilot-instructions] repository, implementing automated logging via cron and enhancing documentation with a comprehensive README. Added per-branch work logs and an activation script to streamline workflow management. Fixed issues related to repository pollution by utilizing .git/info/exclude instead of .gitignore. In the global-workflow/feature/gfsv17-forecast_manager branch, renamed forecast_mgr.sh to forecast_manager.sh and updated all related references in exglobal_forecast_manager.sh, ensuring consistency across scripts and configurations. Simplified the initialization timeout for the forecast manager by renaming mgr to manager, contributing to improved clarity and maintainability of the codebase.
