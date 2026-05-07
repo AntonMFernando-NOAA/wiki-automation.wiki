@@ -1,3 +1,25 @@
+## May 6, 2026
+_Wednesday_
+
+### 🔀 Pull Requests
+_No pull request activity for this date._
+
+### 🐛 Issues
+_No issue activity for this date._
+
+### 🌿 Work in Progress
+| Repository (branch) | Work Description |
+|---------------------|------------------|
+| global-workflow (feature/gfsv17-fatal_error branch) | Refactor error handling in tropcy_relocate.sh to use direct exit calls a… · Enhance error handling in job scripts by adding descriptive messages to … · Enhance error handling by adding descriptive messages to err_exit calls … |
+| global-workflow (feature/homeglobal_17 branch) | update verif-global · Update gdas.cd to include jcb-gdas deb8fb2 (ensemble mean output fix) |
+| GDASApp (feature/gfsv17-HOMEglobal branch) | Update jcb-gdas to deb8fb2 (Marine QC updates for GFSv17 #233) to includ… |
+
+
+### 💾 Work Summary
+Refactored error handling in `global-workflow/feature/gfsv17-fatal_error` within `tropcy_relocate.sh` to utilize direct exit calls and echo descriptive error messages. Enhanced error handling across multiple job scripts by adding informative messages to `err_exit` calls. Updated `verif-global` in `global-workflow/feature/homeglobal_17` to address recent changes, including modifications to `gdas.cd` for the inclusion of `jcb-gdas deb8fb2`, which resolves an ensemble mean output issue. In `GDASApp/feature/gfsv17-HOMEglobal`, updated `jcb-gdas` to `deb8fb2` to incorporate Marine QC updates for GFSv17 as referenced in issue [#233](url).
+
+---
+
 ## May 5, 2026
 _Tuesday_
 
@@ -14,7 +36,6 @@ _No issue activity for this date._
 | global-workflow (feature/homeglobal_17 branch) | update ufs_utils HOMEglobal · Update build_compute.sh to use HOMEglobal instead of HOMEgfs · add ufs_utils changes |
 | EMC_verif-global (feature/gfsv17-HOMEglobal branch) | Update FIXverif_global path to use FIXglobal directory |
 | UFS_UTILS (feature/gfsv17-HOMEglobal branch) | Refactor scripts to use HOMEglobal variable for consistency across globa… · Fix export statements for FIXgfs variable across multiple scripts |
-
 
 ### 💾 Work Summary
 Updated the ioda submodule to commit 724af19e in GDASApp/feature/gfsv17-HOMEglobal. In global-workflow/feature/homeglobal_17, modified ufs_utils for HOMEglobal compatibility, adjusted build_compute.sh to utilize HOMEglobal instead of HOMEgfs, and incorporated changes from ufs_utils. In EMC_verif-global/feature/gfsv17-HOMEglobal, changed the FIXverif_global path to reference the FIXglobal directory. Refactored scripts in UFS_UTILS/feature/gfsv17-HOMEglobal to consistently use the HOMEglobal variable across global cycle and ice blend tests, while also fixing export statements for the FIXgfs variable in multiple scripts.
