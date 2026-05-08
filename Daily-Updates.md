@@ -1,3 +1,26 @@
+## May 7, 2026
+_Thursday_
+
+### 🔀 Pull Requests
+| # | Repository | Title | Status |
+|---|------------|-------|--------|
+| [#4895](https://github.com/NOAA-EMC/global-workflow/pull/4895) | global-workflow | [dev/gfs.v17] Add informative error messages to all err_exit calls | ⬜ Draft |
+
+### 🐛 Issues
+_No issue activity for this date._
+
+### 🌿 Work in Progress
+| Repository (branch) | Work Description |
+|---------------------|------------------|
+| global-workflow (feature/gfsv17-fatal_error branch) | Enhance error handling by adding a failure message for directory change … |
+| global-workflow (feature/gfsv17-forecast_manager branch) | Enhance ocean product release logic to check file size before proceeding · Fix datajob path in fcst_manager to include '_forecast' suffix for clari… |
+
+
+### 💾 Work Summary
+Enhanced error handling in global-workflow by adding informative error messages to all err_exit calls, as flagged in GCAFS. This change aims to improve debugging and user experience. Continued work on the branch global-workflow/feature/gfsv17-fatal_error focused on adding a failure message for directory changes in JGDAS_AERO_ANALYSIS_GENERATE_BMATRIX. Additionally, progress was made on the branch global-workflow/feature/gfsv17-forecast_manager, which involved enhancing ocean product release logic to check file sizes before proceeding and fixing the datajob path in fcst_manager to include a '_forecast' suffix for clarity. Opened pull request [#4895](https://github.com/NOAA-EMC/global-workflow/pull/4895) to address these changes.
+
+---
+
 ## May 6, 2026
 _Wednesday_
 
@@ -13,7 +36,6 @@ _No issue activity for this date._
 | global-workflow (feature/gfsv17-fatal_error branch) | Refactor error handling in tropcy_relocate.sh to use direct exit calls a… · Enhance error handling in job scripts by adding descriptive messages to … · Enhance error handling by adding descriptive messages to err_exit calls … |
 | global-workflow (feature/homeglobal_17 branch) | update verif-global · Update gdas.cd to include jcb-gdas deb8fb2 (ensemble mean output fix) |
 | GDASApp (feature/gfsv17-HOMEglobal branch) | Update jcb-gdas to deb8fb2 (Marine QC updates for GFSv17 #233) to includ… |
-
 
 ### 💾 Work Summary
 Refactored error handling in `global-workflow/feature/gfsv17-fatal_error` within `tropcy_relocate.sh` to utilize direct exit calls and echo descriptive error messages. Enhanced error handling across multiple job scripts by adding informative messages to `err_exit` calls. Updated `verif-global` in `global-workflow/feature/homeglobal_17` to address recent changes, including modifications to `gdas.cd` for the inclusion of `jcb-gdas deb8fb2`, which resolves an ensemble mean output issue. In `GDASApp/feature/gfsv17-HOMEglobal`, updated `jcb-gdas` to `deb8fb2` to incorporate Marine QC updates for GFSv17 as referenced in issue [#233](url).
