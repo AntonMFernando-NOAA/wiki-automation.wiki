@@ -1,3 +1,29 @@
+## Week of 5/4/2026-5/8/2026
+_Automatically maintained log of weekly GitHub activity._
+
+### 🔀 Pull Requests
+| # | Repository | Title | Status |
+|---|------------|-------|--------|
+| [#4895](https://github.com/NOAA-EMC/global-workflow/pull/4895) | global-workflow | [dev/gfs.v17] Add informative error messages to all err_exit calls | 🟢 Open |
+| [#4860](https://github.com/NOAA-EMC/global-workflow/pull/4860) | global-workflow | (develop) Forecast Manager: Real-Time Product Copy to COM with Adaptive, Component-Aware Segment Management | ⬜ Draft |
+
+### 🌿 Work in Progress
+| Repository (branch) | Work Description |
+|---------------------|------------------|
+| global-workflow (feature/develop-forecast_manager branch) | Apply suggestion from @DavidHuber-NOAA · Refactor fcst_manager.sh and JGLOBAL_FORECAST_MANAGER for improved modul… · Refactor resource allocation in fcst_manager and update application conf… |
+| global-workflow (feature/gfsv17-fatal_error branch) | Refactor error handling in tropcy_relocate.sh to use direct exit calls a… · Enhance error handling in job scripts by adding descriptive messages to … · Enhance error handling by adding descriptive messages to err_exit calls … |
+| global-workflow (feature/gfsv17-forecast_manager branch) | Rename forecast_mgr.sh to forecast_manager.sh and update related referen… · Rename forecast_mgr to forecast_manager across scripts and configuration… · Forecast manager: rename mgr->manager, simplify init timeout |
+| global-workflow (feature/homeglobal_17 branch) | update ufs_utils HOMEglobal · Update build_compute.sh to use HOMEglobal instead of HOMEgfs · add ufs_utils changes |
+| EMC_verif-global (feature/gfsv17-HOMEglobal branch) | Update FIXverif_global path to use FIXglobal directory |
+| GDASApp (feature/gfsv17-HOMEglobal branch) | Update ioda submodule to 724af19e · Update jcb-gdas to deb8fb2 (Marine QC updates for GFSv17 #233) to includ… |
+| UFS_UTILS (feature/gfsv17-HOMEglobal branch) | Refactor scripts to use HOMEglobal variable for consistency across globa… · Fix export statements for FIXgfs variable across multiple scripts |
+
+
+### 💾 Work Summary
+Enhanced error handling in multiple job scripts within the global-workflow repository by adding descriptive messages to all err_exit calls, addressing issues flagged for GCAFS. Worked on improving the forecast manager in global-workflow, focusing on real-time product copying to COM with adaptive segment management. In-progress tasks included refactoring fcst_manager.sh and JGLOBAL_FORECAST_MANAGER for better module loading and clarity in the global-workflow/feature/develop-forecast_manager branch, as well as updating paths and variables for consistency across scripts in the EMC_verif-global and UFS_UTILS repositories. Reviewed PR [#4860](https://github.com/NOAA-EMC/global-workflow/pull/4860) and provided comments to assist in the development process.
+
+---
+
 ## Week of 4/27/2026-5/1/2026
 _Automatically maintained log of weekly GitHub activity._
 
@@ -12,7 +38,6 @@ _Automatically maintained log of weekly GitHub activity._
 |---------------------|------------------|
 | global-workflow (feature/develop-forecast_manager branch) | Add exglobal_forecast_manager.sh script for MPMD component management · Refactor FV3 output handling in forecast_postdet.sh for improved clarity… · Refactor WW3 and MOM6 output handling in forecast_postdet.sh for improve… |
 | global-workflow (feature/gfsv17-forecast_manager branch) | blueprint · Refactor config.resources script for improved clarity and maintainabilit… · Change file permissions to executable for fcst_mgr.sh, JGLOBAL_FORECAST_… |
-
 
 ### 💾 Work Summary
 Merged [#4831](https://github.com/NOAA-EMC/global-workflow/pull/4831), which eliminated wave postprocessing warnings and suppressed the creation of empty output directories. Continued work in the global-workflow repository on the branch global-workflow/feature/develop-forecast_manager, adding the exglobal_forecast_manager.sh script for MPMD component management and refactoring FV3, WW3, and MOM6 output handling in forecast_postdet.sh for improved clarity and efficiency. In the branch global-workflow/feature/gfsv17-forecast_manager, refactored the config.resources script for better maintainability and changed file permissions for fcst_mgr.sh, JGLOBAL_FORECAST_MGR, and gfs_tasks.py. Reviewed [#4860](https://github.com/NOAA-EMC/global-workflow/pull/4860) with comments provided.
