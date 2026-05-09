@@ -1,3 +1,28 @@
+## May 8, 2026
+_Friday_
+
+### 🔀 Pull Requests
+| # | Repository | Title | Status |
+|---|------------|-------|--------|
+| [#4895](https://github.com/NOAA-EMC/global-workflow/pull/4895) | global-workflow | [dev/gfs.v17] Add informative error messages to all err_exit calls | 🟢 Open |
+| [#4860](https://github.com/NOAA-EMC/global-workflow/pull/4860) | global-workflow | (develop) Forecast Manager: Real-Time Product Copy to COM with Adaptive, Component-Aware Segment Management | ⬜ Draft |
+
+### 🐛 Issues
+_No issue activity for this date._
+
+### 🌿 Work in Progress
+| Repository (branch) | Work Description |
+|---------------------|------------------|
+| global-workflow (feature/develop-forecast_manager branch) | Apply suggestion from @DavidHuber-NOAA · Refactor fcst_manager.sh and JGLOBAL_FORECAST_MANAGER for improved modul… · Refactor resource allocation in fcst_manager and update application conf… |
+| global-workflow (feature/gfsv17-fatal_error branch) | Enhance error messages for product generation failures across multiple s… |
+| global-workflow (feature/gfsv17-forecast_manager branch) | Update MOM6 post-determination file naming to include '_00' suffix for c… · Fix MOM6 post-determination log time calculation to use forecast hour va… · Fix MOM6 f120 sentinel: revert incorrect fhr fix and add FHMAX fallback |
+
+
+### 💾 Work Summary
+Enhanced error messages for product generation failures across multiple scripts in the global-workflow repository. Worked on refactoring fcst_manager.sh and JGLOBAL_FORECAST_MANAGER for improved module loading and clarity in branch global-workflow/feature/develop-forecast_manager. Updated ush/forecast_manager.sh multiple times to incorporate improvements and fix formatting issues. Addressed suggestions from @DavidHuber-NOAA to refine the codebase. In branch global-workflow/feature/gfsv17-forecast_manager, updated MOM6 post-determination file naming for consistency and corrected log time calculations. Continued development on real-time product management features in pull request [#4860](https://github.com/NOAA-EMC/global-workflow/pull/4860) and added informative error messages to err_exit calls in pull request [#4895](https://github.com/NOAA-EMC/global-workflow/pull/4895).
+
+---
+
 ## May 7, 2026
 _Thursday_
 
@@ -14,7 +39,6 @@ _No issue activity for this date._
 |---------------------|------------------|
 | global-workflow (feature/gfsv17-fatal_error branch) | Enhance error handling by adding a failure message for directory change … |
 | global-workflow (feature/gfsv17-forecast_manager branch) | Enhance ocean product release logic to check file size before proceeding · Fix datajob path in fcst_manager to include '_forecast' suffix for clari… |
-
 
 ### 💾 Work Summary
 Enhanced error handling in global-workflow by adding informative error messages to all err_exit calls, as flagged in GCAFS. This change aims to improve debugging and user experience. Continued work on the branch global-workflow/feature/gfsv17-fatal_error focused on adding a failure message for directory changes in JGDAS_AERO_ANALYSIS_GENERATE_BMATRIX. Additionally, progress was made on the branch global-workflow/feature/gfsv17-forecast_manager, which involved enhancing ocean product release logic to check file sizes before proceeding and fixing the datajob path in fcst_manager to include a '_forecast' suffix for clarity. Opened pull request [#4895](https://github.com/NOAA-EMC/global-workflow/pull/4895) to address these changes.
