@@ -1,13 +1,12 @@
 # Progress Report
 
 - **April 2026**:
-  - Merged PRs in gfs.v17 to eliminate wave postprocessing warnings and suppress creation of empty output directories, ensuring a cleaner output process.
-  - Improved error handling in develop by enforcing complex2 packing for AWIPS GRIB2 and enhancing unbound variable handling, as referenced in issue #4680.
-  - Enhanced `timer.sh` for direct invocation in develop, adding argument validation and refactoring related functions for better clarity.
-  - Worked on fixing MOM6 output file naming conventions in UFS_det function in global-workflow/bug/develop-coupled_restart, improving restart file checks.
-  - Updated documentation in set_strict.sh to clarify strict mode behavior in global-workflow/bug/generate_wf_hostfiles, enhancing user understanding.
-  - Developed a COM path resolution script for WCOSS2 and development environments in global-workflow/feature/develop-compath, streamlining workflow processes.
-  - Added diff_ROTDIR.py for comparing experiment ROTDIR cycle directories in global-workflow/feature/COM_compare, facilitating better data analysis.
+  - Merged [global-workflow PR #4831](https://github.com/NOAA-EMC/global-workflow/pull/4831) to eliminate wave postprocessing warnings and suppress creation of empty output directories.
+  - Merged [global-workflow PR #4782](https://github.com/NOAA-EMC/global-workflow/pull/4782) to enforce complex2 packing for AWIPS GRIB2 and improve unbound variable handling.
+  - Merged [global-workflow PR #4771](https://github.com/NOAA-EMC/global-workflow/pull/4771) to add less-strict error handling in the gfs.v17 branch of global-workflow.
+  - Merged [global-workflow PR #4754](https://github.com/NOAA-EMC/global-workflow/pull/4754) to enhance `timer.sh` for direct invocation.
+  - Continued work on the develop branch of global-workflow to fix MOM6 output file naming conventions and refactor UFS_det function in the `global-workflow/bug/develop-coupled_restart` branch.
+  - Enhanced documentation in set_strict.sh and linked specific CCPP suite XML files in link_workflow.sh while working on the develop branch of global-workflow in the `global-workflow/bug/generate_wf_hostfiles` branch.
 
 - **March 2026**:
   - Merged multiple pull requests in the EMC_verif-global repository, including hotfixes for variable conversions and updates to environment variables for consistency with global workflows.  
