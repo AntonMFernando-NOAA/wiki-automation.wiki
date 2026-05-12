@@ -1,3 +1,29 @@
+## May 11, 2026
+_Monday_
+
+### 🔀 Pull Requests
+| # | Repository | Title | Status |
+|---|------------|-------|--------|
+| [#4907](https://github.com/NOAA-EMC/global-workflow/pull/4907) | global-workflow | [dev/gfs.v17] Forecast Manager: Real-Time Product Copy to COM with Adaptive, Component-Aware Segment Management | ⬜ Draft |
+| [#4895](https://github.com/NOAA-EMC/global-workflow/pull/4895) | global-workflow | [dev/gfs.v17] Add informative error messages to all err_exit calls | 🟢 Open |
+| [#4860](https://github.com/NOAA-EMC/global-workflow/pull/4860) | global-workflow | [develop] Forecast Manager: Real-Time Product Copy to COM with Adaptive, Component-Aware Segment Management | ⬜ Draft |
+
+### 🐛 Issues
+_No issue activity for this date._
+
+### 🌿 Work in Progress
+| Repository (branch) | Work Description |
+|---------------------|------------------|
+| global-workflow (feature/develop-forecast_manager branch) | Set default segment index to 0 in exglobal_forecast.sh and update echo s… |
+| global-workflow (feature/gfsv17-fatal_error branch) | Refine error messages for aerosol, atmospheric, marine, and snow analysi… · Remove obsolete scripts for wave current and ice preprocessing; add new … |
+| global-workflow (feature/gfsv17-forecast_manager branch) | Update gfs_tasks.py: modify product history file templates and dependenc… · Update gfs_tasks.py: change dependency condition for ocean component fro… · Update exglobal_cleanup.sh and gfs_tasks.py: enhance cleanup process for… |
+
+
+### 💾 Work Summary
+Worked on enhancing the forecast manager in the global-workflow repository, focusing on real-time product copying to COM with adaptive segment management, as detailed in PR [#4907](https://github.com/NOAA-EMC/global-workflow/pull/4907). Refined error messages across various scripts to improve clarity and consistency, addressing issues flagged for GCAFS in PR [#4895](https://github.com/NOAA-EMC/global-workflow/pull/4895). Updated gfs_tasks.py to modify product history file templates and adjust dependency conditions for ocean and ice components. In-progress work included setting the default segment index to 0 in exglobal_forecast.sh and enhancing the cleanup process for ocean and ice logs in the branch global-workflow/feature/gfsv17-forecast_manager.
+
+---
+
 ## May 8, 2026
 _Friday_
 
@@ -16,7 +42,6 @@ _No issue activity for this date._
 | global-workflow (feature/develop-forecast_manager branch) | Apply suggestion from @DavidHuber-NOAA · Refactor fcst_manager.sh and JGLOBAL_FORECAST_MANAGER for improved modul… · Refactor resource allocation in fcst_manager and update application conf… |
 | global-workflow (feature/gfsv17-fatal_error branch) | Enhance error messages for product generation failures across multiple s… |
 | global-workflow (feature/gfsv17-forecast_manager branch) | Update MOM6 post-determination file naming to include '_00' suffix for c… · Fix MOM6 post-determination log time calculation to use forecast hour va… · Fix MOM6 f120 sentinel: revert incorrect fhr fix and add FHMAX fallback |
-
 
 ### 💾 Work Summary
 Enhanced error messages for product generation failures across multiple scripts in the global-workflow repository. Worked on refactoring fcst_manager.sh and JGLOBAL_FORECAST_MANAGER for improved module loading and clarity in branch global-workflow/feature/develop-forecast_manager. Updated ush/forecast_manager.sh multiple times to incorporate improvements and fix formatting issues. Addressed suggestions from @DavidHuber-NOAA to refine the codebase. In branch global-workflow/feature/gfsv17-forecast_manager, updated MOM6 post-determination file naming for consistency and corrected log time calculations. Continued development on real-time product management features in pull request [#4860](https://github.com/NOAA-EMC/global-workflow/pull/4860) and added informative error messages to err_exit calls in pull request [#4895](https://github.com/NOAA-EMC/global-workflow/pull/4895).
