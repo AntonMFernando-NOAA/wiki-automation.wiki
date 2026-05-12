@@ -1,11 +1,13 @@
 # Progress Report
 
 - **April 2026**:
-  - Merged multiple pull requests in the gfs.v17 branch to eliminate wave postprocessing warnings and improve error handling in scripts.
-  - Enhanced documentation in global-workflow by clarifying strict mode behavior in set_strict.sh and linking specific CCPP suite XML files in link_workflow.sh.
-  - Developed a COM path resolution script for WCOSS2 and development environments in the global-workflow feature branch.
-  - Refactored output directory creation and improved clarity in the config.resources script within the global-workflow feature for the forecast manager.
-  - Implemented argument validation and refactored timer.sh in the global-workflow feature branch to enhance direct script invocation capabilities.
+  - Merged PRs in gfs.v17 to eliminate wave postprocessing warnings and suppress creation of empty output directories, ensuring a cleaner output process.
+  - Improved error handling in develop by enforcing complex2 packing for AWIPS GRIB2 and enhancing unbound variable handling, as referenced in issue #4680.
+  - Enhanced `timer.sh` for direct invocation in develop, adding argument validation and refactoring related functions for better clarity.
+  - Worked on fixing MOM6 output file naming conventions in UFS_det function in global-workflow/bug/develop-coupled_restart, improving restart file checks.
+  - Updated documentation in set_strict.sh to clarify strict mode behavior in global-workflow/bug/generate_wf_hostfiles, enhancing user understanding.
+  - Developed a COM path resolution script for WCOSS2 and development environments in global-workflow/feature/develop-compath, streamlining workflow processes.
+  - Added diff_ROTDIR.py for comparing experiment ROTDIR cycle directories in global-workflow/feature/COM_compare, facilitating better data analysis.
 
 - **March 2026**:
   - Merged multiple pull requests in the EMC_verif-global repository, including hotfixes for variable conversions and updates to environment variables for consistency with global workflows.  
