@@ -1,3 +1,25 @@
+## May 12, 2026
+_Tuesday_
+
+### 🔀 Pull Requests
+| # | Repository | Title | Status |
+|---|------------|-------|--------|
+| [#4860](https://github.com/NOAA-EMC/global-workflow/pull/4860) | global-workflow | [develop] Forecast Manager: Real-Time Product Copy to COM with Adaptive, Component-Aware Segment Management | ⬜ Draft |
+
+### 🐛 Issues
+_No issue activity for this date._
+
+### 🌿 Work in Progress
+| Repository (branch) | Work Description |
+|---------------------|------------------|
+| global-workflow (feature/develop-forecast_manager branch) | Remove duplicate source_file assignment |
+
+
+### 💾 Work Summary
+Worked on the open pull request [#4860](https://github.com/NOAA-EMC/global-workflow/pull/4860) in global-workflow, which introduces a robust forecast manager job designed for real-time copying of model products to COM. Focused on enhancing the functionality of the forecast manager with adaptive, component-aware segment management. Removed duplicate source_file assignment in the branch global-workflow/feature/develop-forecast_manager to streamline the code and improve efficiency.
+
+---
+
 ## May 11, 2026
 _Monday_
 
@@ -17,7 +39,6 @@ _No issue activity for this date._
 | global-workflow (feature/develop-forecast_manager branch) | Set default segment index to 0 in exglobal_forecast.sh and update echo s… |
 | global-workflow (feature/gfsv17-fatal_error branch) | Refine error messages for aerosol, atmospheric, marine, and snow analysi… · Remove obsolete scripts for wave current and ice preprocessing; add new … |
 | global-workflow (feature/gfsv17-forecast_manager branch) | Update gfs_tasks.py: modify product history file templates and dependenc… · Update gfs_tasks.py: change dependency condition for ocean component fro… · Update exglobal_cleanup.sh and gfs_tasks.py: enhance cleanup process for… |
-
 
 ### 💾 Work Summary
 Worked on enhancing the forecast manager in the global-workflow repository, focusing on real-time product copying to COM with adaptive segment management, as detailed in PR [#4907](https://github.com/NOAA-EMC/global-workflow/pull/4907). Refined error messages across various scripts to improve clarity and consistency, addressing issues flagged for GCAFS in PR [#4895](https://github.com/NOAA-EMC/global-workflow/pull/4895). Updated gfs_tasks.py to modify product history file templates and adjust dependency conditions for ocean and ice components. In-progress work included setting the default segment index to 0 in exglobal_forecast.sh and enhancing the cleanup process for ocean and ice logs in the branch global-workflow/feature/gfsv17-forecast_manager.
