@@ -1,3 +1,27 @@
+## Week of 5/11/2026-5/15/2026
+_Automatically maintained log of weekly GitHub activity._
+
+### 🔀 Pull Requests
+| # | Repository | Title | Status |
+|---|------------|-------|--------|
+| [#4895](https://github.com/NOAA-EMC/global-workflow/pull/4895) | global-workflow | [dev/gfs.v17] Add informative error messages to all err_exit calls | 🟢 Open |
+| [#4860](https://github.com/NOAA-EMC/global-workflow/pull/4860) | global-workflow | [develop] Forecast Manager: Real-Time Product Copy to COM with Adaptive, Component-Aware Segment Management | ⬜ Draft |
+| [#4907](https://github.com/NOAA-EMC/global-workflow/pull/4907) | global-workflow | [dev/gfs.v17] Forecast Manager: Real-Time Product Copy to COM with Adaptive, Component-Aware Segment Management | ⬜ Draft |
+
+### 🌿 Work in Progress
+| Repository (branch) | Work Description |
+|---------------------|------------------|
+| global-workflow (feature/develop-forecast_manager branch) | Set default segment index to 0 in exglobal_forecast.sh and update echo s… · Remove duplicate source_file assignment |
+| global-workflow (feature/gfsv17-fatal_error branch) | Refine error messages for aerosol, atmospheric, marine, and snow analysi… · Remove obsolete scripts for wave current and ice preprocessing; add new … |
+| global-workflow (feature/gfsv17-forecast_manager branch) | Update gfs_tasks.py: modify product history file templates and dependenc… · Update gfs_tasks.py: change dependency condition for ocean component fro… · Update exglobal_cleanup.sh and gfs_tasks.py: enhance cleanup process for… |
+| global-workflow (feature-gfsv17-UPP_update branch) | Update output directory handling for atmospheric analysis in UPP workflo… |
+
+
+### 💾 Work Summary
+Worked on enhancing error handling in global-workflow by adding informative messages to all err_exit calls, addressing issues flagged for GCAFS. Continued development of the forecast manager, focusing on real-time product copying to COM with adaptive segment management. In-progress work in the global-workflow repository included setting default segment indices and refining error messages for various analysis scripts. Updated gfs_tasks.py to modify product history file templates and dependency conditions for ocean and ice components, while enhancing cleanup processes for logs. Reviewed PRs [#4907](https://github.com/NOAA-EMC/global-workflow/pull/4907) and [#2](https://github.com/AntonMFernando-NOAA/global-workflow/pull/2), providing feedback to improve overall functionality and clarity.
+
+---
+
 ## Week of 5/4/2026-5/8/2026
 _Automatically maintained log of weekly GitHub activity._
 
@@ -17,7 +41,6 @@ _Automatically maintained log of weekly GitHub activity._
 | EMC_verif-global (feature/gfsv17-HOMEglobal branch) | Update FIXverif_global path to use FIXglobal directory |
 | GDASApp (feature/gfsv17-HOMEglobal branch) | Update ioda submodule to 724af19e · Update jcb-gdas to deb8fb2 (Marine QC updates for GFSv17 #233) to includ… |
 | UFS_UTILS (feature/gfsv17-HOMEglobal branch) | Refactor scripts to use HOMEglobal variable for consistency across globa… · Fix export statements for FIXgfs variable across multiple scripts |
-
 
 ### 💾 Work Summary
 Enhanced error handling in multiple job scripts within the global-workflow repository by adding descriptive messages to all err_exit calls, addressing issues flagged for GCAFS. Worked on improving the forecast manager in global-workflow, focusing on real-time product copying to COM with adaptive segment management. In-progress tasks included refactoring fcst_manager.sh and JGLOBAL_FORECAST_MANAGER for better module loading and clarity in the global-workflow/feature/develop-forecast_manager branch, as well as updating paths and variables for consistency across scripts in the EMC_verif-global and UFS_UTILS repositories. Reviewed PR [#4860](https://github.com/NOAA-EMC/global-workflow/pull/4860) and provided comments to assist in the development process.
