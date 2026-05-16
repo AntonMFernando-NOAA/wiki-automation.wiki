@@ -1,3 +1,23 @@
+## May 15, 2026
+_Friday_
+
+### 🔀 Pull Requests
+_No pull request activity for this date._
+
+### 🐛 Issues
+_No issue activity for this date._
+
+### 🌿 Work in Progress
+| Repository (branch) | Work Description |
+|---------------------|------------------|
+| global-workflow (feature/gfsv17-forecast_manager branch) | Enhance forecast manager configuration and stability checks; update reso… · Update ush/forecast_manager.sh · Enhance forecast manager to handle model-done fallback for last segment … |
+
+
+### 💾 Work Summary
+Committed to the [copilot-instructions] branch with a nightly sync. Enhanced forecast manager configuration and stability checks in the global-workflow/feature/gfsv17-forecast_manager branch. Updated resource definitions and logging specifically for oceanice products. Made modifications to ush/forecast_manager.sh, ensuring improved functionality and performance.
+
+---
+
 ## May 14, 2026
 _Thursday_
 
@@ -14,7 +34,6 @@ _No issue activity for this date._
 |---------------------|------------------|
 | global-workflow (feature/gfsv17-forecast_manager branch) | Refactor JGLOBAL_FORECAST_MANAGER and forecast_postdet.sh scripts to imp… · Remove redundant warm start handling code and fix source file naming in … · Enhance MOM6 post-processing by adding logging for source and destinatio… |
 | global-workflow (feature-gfsv17-UPP_update branch) | Update output directory handling for atmospheric analysis in UPP workflo… |
-
 
 ### 💾 Work Summary
 Refactored JGLOBAL_FORECAST_MANAGER and forecast_postdet.sh scripts in the global-workflow repository to improve clarity and eliminate redundant code. Removed unnecessary warm start handling code and fixed source file naming in MOM6 post-processing, enhancing overall functionality. Added logging for source and destination files in MOM6 post-processing to facilitate better tracking of operations. Continued work on branch global-workflow/feature/gfsv17-forecast_manager, focusing on these improvements. Additionally, updated output directory handling for atmospheric analysis in the UPP workflow on branch global-workflow/feature-gfsv17-UPP_update. Submitted a pull request [#4907](https://github.com/NOAA-EMC/global-workflow/pull/4907) introducing a robust forecast manager job for real-time product copying to COM.
