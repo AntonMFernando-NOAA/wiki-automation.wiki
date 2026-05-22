@@ -1,3 +1,26 @@
+## May 21, 2026
+_Thursday_
+
+### 🔀 Pull Requests
+| # | Repository | Title | Status |
+|---|------------|-------|--------|
+| [#4907](https://github.com/NOAA-EMC/global-workflow/pull/4907) | global-workflow | [dev/gfs.v17] Forecast Manager: Real-Time Product Copy to COM with Adaptive, Component-Aware Segment Management | ⬜ Draft |
+
+### 🐛 Issues
+_No issue activity for this date._
+
+### 🌿 Work in Progress
+| Repository (branch) | Work Description |
+|---------------------|------------------|
+| global-workflow (feature/gfsv1-gdas-forecast-mgr branch) | Remove unnecessary cleanup of MOM6/CICE sentinel log files and add comme… |
+| global-workflow (feature/gfsv17-forecast_manager branch) | Remove unnecessary cleanup of MOM6/CICE sentinel log files and add comme… · Enhance forecast manager to handle data-file triggers and improve sentin… · Add ATM barrier script and update forecast post-processing for per-produ… |
+
+
+### 💾 Work Summary
+Enhanced the forecast manager in the global-workflow repository to manage real-time product copying and improve logging for CICE outputs. Worked on the branch global-workflow/feature/gfsv1-gdas-forecast-mgr to streamline the handling of MOM6/CICE sentinel log files and added comments for netCDF file handling in the OceanIceProducts task. Continued development in the branch global-workflow/feature/gfsv17-forecast_manager, focusing on data-file triggers and refining post-processing for product ranks. Removed unnecessary cleanup processes and improved script readability across various configuration scripts. Committed updates to the open pull request [#4907](https://github.com/NOAA-EMC/global-workflow/pull/4907) to reflect these enhancements and ensure robust functionality in the forecast manager.
+
+---
+
 ## May 20, 2026
 _Wednesday_
 
@@ -14,7 +37,6 @@ _No issue activity for this date._
 |---------------------|------------------|
 | global-workflow (feature/gfsv1-gdas-forecast-mgr branch) | Enhance forecast manager to handle missing sentinel logs for ocean and i… · Refactor forecast manager script for improved clarity and maintainabilit… · Improve synthetic sentinel logging by using base names for clarity |
 | global-workflow (feature/gfsv17-forecast_manager branch) | Enhance forecast manager to handle missing sentinel logs for ocean and i… · Refactor forecast manager script for improved clarity and maintainabilit… · Improve synthetic sentinel logging by using base names for clarity |
-
 
 ### 💾 Work Summary
 Enhanced the forecast manager in global-workflow to handle missing sentinel logs for ocean and ice models, including size checks for copied outputs. Refactored the forecast manager script for improved clarity and maintainability. Improved synthetic sentinel logging by using base names for clarity. Updated the ecf/scripts/gfs/forecast/jgfs_fcst_manager.ecf file to reflect these enhancements. Continued work on branches global-workflow/feature/gfsv1-gdas-forecast-mgr and global-workflow/feature/gfsv17-forecast_manager, focusing on similar improvements to the forecast manager's functionality and logging capabilities. Progress was made towards ensuring accurate comparisons based on normalized file names for missing sentinel logs. Opened pull request [#4907](https://github.com/NOAA-EMC/global-workflow/pull/4907) to facilitate further review and integration of these changes.
