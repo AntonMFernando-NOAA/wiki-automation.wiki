@@ -1,3 +1,25 @@
+## May 22, 2026
+_Friday_
+
+### 🔀 Pull Requests
+| # | Repository | Title | Status |
+|---|------------|-------|--------|
+| [#4907](https://github.com/NOAA-EMC/global-workflow/pull/4907) | global-workflow | [dev/gfs.v17] Forecast Manager: Real-Time Product Copy to COM with Adaptive, Component-Aware Segment Management | ⬜ Draft |
+
+### 🐛 Issues
+_No issue activity for this date._
+
+### 🌿 Work in Progress
+| Repository (branch) | Work Description |
+|---------------------|------------------|
+| global-workflow (feature/gfsv17-forecast_manager branch) | Enhance ATM barrier script to remove intermediate sentinels after final … · Refactor ATM configuration and scripts to support multiple instance grou… · Update ush/forecast_postdet.sh |
+
+
+### 💾 Work Summary
+Enhanced the ATM barrier script in global-workflow to remove intermediate sentinels after the final log is written and updated CICE post-processing to use the first forecast-hour ice output as a trigger. Refactored ATM configuration and scripts to support multiple instance groups, improving barrier handling and product table management for better parallel processing. Updated ush/forecast_postdet.sh to align with recent changes. Continued work on branch global-workflow/feature/gfsv17-forecast_manager, focusing on the same enhancements and configurations. Opened pull request [#4907](https://github.com/NOAA-EMC/global-workflow/pull/4907) to introduce a robust forecast manager job for real-time copying of model products to COM, ensuring adaptive and component-aware segment management.
+
+---
+
 ## May 21, 2026
 _Thursday_
 
@@ -14,7 +36,6 @@ _No issue activity for this date._
 |---------------------|------------------|
 | global-workflow (feature/gfsv1-gdas-forecast-mgr branch) | Remove unnecessary cleanup of MOM6/CICE sentinel log files and add comme… |
 | global-workflow (feature/gfsv17-forecast_manager branch) | Remove unnecessary cleanup of MOM6/CICE sentinel log files and add comme… · Enhance forecast manager to handle data-file triggers and improve sentin… · Add ATM barrier script and update forecast post-processing for per-produ… |
-
 
 ### 💾 Work Summary
 Enhanced the forecast manager in the global-workflow repository to manage real-time product copying and improve logging for CICE outputs. Worked on the branch global-workflow/feature/gfsv1-gdas-forecast-mgr to streamline the handling of MOM6/CICE sentinel log files and added comments for netCDF file handling in the OceanIceProducts task. Continued development in the branch global-workflow/feature/gfsv17-forecast_manager, focusing on data-file triggers and refining post-processing for product ranks. Removed unnecessary cleanup processes and improved script readability across various configuration scripts. Committed updates to the open pull request [#4907](https://github.com/NOAA-EMC/global-workflow/pull/4907) to reflect these enhancements and ensure robust functionality in the forecast manager.
