@@ -1,3 +1,17 @@
+## May 25, 2026
+_Monday_
+
+### 🔀 Pull Requests
+_No pull request activity for this date._
+
+### 🐛 Issues
+_No issue activity for this date._
+
+### 💾 Work Summary
+_No activity recorded for May 25, 2026._
+
+---
+
 ## May 22, 2026
 _Friday_
 
@@ -13,7 +27,6 @@ _No issue activity for this date._
 | Repository (branch) | Work Description |
 |---------------------|------------------|
 | global-workflow (feature/gfsv17-forecast_manager branch) | Enhance ATM barrier script to remove intermediate sentinels after final … · Refactor ATM configuration and scripts to support multiple instance grou… · Update ush/forecast_postdet.sh |
-
 
 ### 💾 Work Summary
 Enhanced the ATM barrier script in global-workflow to remove intermediate sentinels after the final log is written and updated CICE post-processing to use the first forecast-hour ice output as a trigger. Refactored ATM configuration and scripts to support multiple instance groups, improving barrier handling and product table management for better parallel processing. Updated ush/forecast_postdet.sh to align with recent changes. Continued work on branch global-workflow/feature/gfsv17-forecast_manager, focusing on the same enhancements and configurations. Opened pull request [#4907](https://github.com/NOAA-EMC/global-workflow/pull/4907) to introduce a robust forecast manager job for real-time copying of model products to COM, ensuring adaptive and component-aware segment management.
