@@ -1,3 +1,23 @@
+## May 26, 2026
+_Tuesday_
+
+### 🔀 Pull Requests
+_No pull request activity for this date._
+
+### 🐛 Issues
+_No issue activity for this date._
+
+### 🌿 Work in Progress
+| Repository (branch) | Work Description |
+|---------------------|------------------|
+| global-workflow (feature/gfsv1-gdas-forecast-mgr branch) | fix(CICE_postdet): create empty ice product table for non-manager runs · fix: gdas ocean/ice COM log sentinels for Rocoto datadep · fix: gdas ocean/ice products use wrong YAML and wrong ICE filename |
+
+
+### 💾 Work Summary
+Updated hourly work logs in the [copilot-instructions] repository, committing changes at 22:00, 21:00, 20:00, 19:00, and 16:00 UTC. In the global-workflow/feature/gfsv1-gdas-forecast-mgr branch, fixed issues related to the CICE_postdet by creating an empty ice product table for non-manager runs. Addressed problems with gdas ocean/ice COM log sentinels for Rocoto datadep and corrected the use of wrong YAML and ICE filenames for gdas ocean/ice products. These changes aimed to enhance the functionality and reliability of the forecasting manager within the global workflow.
+
+---
+
 ## May 25, 2026
 _Monday_
 
