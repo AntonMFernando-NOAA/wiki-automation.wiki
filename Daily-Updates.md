@@ -1,3 +1,27 @@
+## May 27, 2026
+_Wednesday_
+
+### 🔀 Pull Requests
+| # | Repository | Title | Status |
+|---|------------|-------|--------|
+| [#4907](https://github.com/NOAA-EMC/global-workflow/pull/4907) | global-workflow | [dev/gfs.v17] Forecast Manager: Real-Time Product Copy to COM with Adaptive, Component-Aware Segment Management | ⬜ Draft |
+
+### 🐛 Issues
+_No issue activity for this date._
+
+### 🌿 Work in Progress
+| Repository (branch) | Work Description |
+|---------------------|------------------|
+| global-workflow (feature/gfsv1-gdas-forecast-mgr branch) | fix(forecast_predet): adjust FV3 output frequency calculation to include… · Revert "fix(forecast_manager): replace cpfs with cp and add retry logic … · fix(forecast_postdet): update handling of fcst_table_ready_seg to suppor… |
+| global-workflow (feature/gfsv17-forecast_manager branch) | fix(forecast_predet): adjust FV3 output frequency calculation to include… · Revert "fix(forecast_manager): replace cpfs with cp and add retry logic … · fix(forecast_postdet): update handling of fcst_table_ready_seg to suppor… |
+| global-workflow (feature/gfsv17-gdas-manager branch) | fix(forecast_predet): adjust FV3 output frequency calculation to include… · Revert "fix(forecast_manager): replace cpfs with cp and add retry logic … |
+
+
+### 💾 Work Summary
+Worked on the open pull request [#4907](https://github.com/NOAA-EMC/global-workflow/pull/4907) in global-workflow, which introduced a forecast manager job for real-time product copying to COM. Adjusted FV3 output frequency calculations to include FHOUT in branches global-workflow/feature/gfsv1-gdas-forecast-mgr and global-workflow/feature/gfsv17-forecast_manager. Reverted a previous fix related to file copy operations in the same branches. Updated handling of `fcst_table_ready_seg` to support independent forecast manager restarts in global-workflow/feature/gfsv1-gdas-forecast-mgr and global-workflow/feature/gfsv17-forecast_manager. Continued similar adjustments in global-workflow/feature/gfsv17-gdas-manager, ensuring consistency across the forecast manager implementations.
+
+---
+
 ## May 26, 2026
 _Tuesday_
 
@@ -11,7 +35,6 @@ _No issue activity for this date._
 | Repository (branch) | Work Description |
 |---------------------|------------------|
 | global-workflow (feature/gfsv1-gdas-forecast-mgr branch) | fix(CICE_postdet): create empty ice product table for non-manager runs · fix: gdas ocean/ice COM log sentinels for Rocoto datadep · fix: gdas ocean/ice products use wrong YAML and wrong ICE filename |
-
 
 ### 💾 Work Summary
 Updated hourly work logs in the [copilot-instructions] repository, committing changes at 22:00, 21:00, 20:00, 19:00, and 16:00 UTC. In the global-workflow/feature/gfsv1-gdas-forecast-mgr branch, fixed issues related to the CICE_postdet by creating an empty ice product table for non-manager runs. Addressed problems with gdas ocean/ice COM log sentinels for Rocoto datadep and corrected the use of wrong YAML and ICE filenames for gdas ocean/ice products. These changes aimed to enhance the functionality and reliability of the forecasting manager within the global workflow.
