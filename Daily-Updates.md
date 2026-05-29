@@ -1,3 +1,26 @@
+## May 28, 2026
+_Thursday_
+
+### 🔀 Pull Requests
+| # | Repository | Title | Status |
+|---|------------|-------|--------|
+| [#4907](https://github.com/NOAA-EMC/global-workflow/pull/4907) | global-workflow | [dev/gfs.v17] Forecast Manager: Real-Time Product Copy to COM with Adaptive, Component-Aware Segment Management | 🟢 Open |
+
+### 🐛 Issues
+_No issue activity for this date._
+
+### 🌿 Work in Progress
+| Repository (branch) | Work Description |
+|---------------------|------------------|
+| global-workflow (feature/gfsv1-gdas-forecast-mgr branch) | Addres Dave's suggestions · Update polling interval and variable names for clarity in forecast scrip… · Update fcst_manager command to use HOMEglobal path |
+| global-workflow (feature/gfsv17-forecast_manager branch) | Addres Dave's suggestions · Update polling interval and variable names for clarity in forecast scrip… · Update fcst_manager command to use HOMEglobal path |
+
+
+### 💾 Work Summary
+Worked on the implementation of a robust forecast manager job in the global-workflow repository, aimed at facilitating real-time copying of model products to COM. Addressed suggestions from Dave and updated the polling interval and variable names for clarity in forecast scripts within the branch global-workflow/feature/gfsv1-gdas-forecast-mgr. Made similar updates in the branch global-workflow/feature/gfsv17-forecast_manager, ensuring the fcst_manager command utilized the HOMEglobal path. Commits included multiple hourly work log updates and adjustments to improve the overall functionality and clarity of the forecast management process. Opened pull request [#4907](https://github.com/NOAA-EMC/global-workflow/pull/4907) to review these enhancements.
+
+---
+
 ## May 27, 2026
 _Wednesday_
 
@@ -15,7 +38,6 @@ _No issue activity for this date._
 | global-workflow (feature/gfsv1-gdas-forecast-mgr branch) | fix(forecast_predet): adjust FV3 output frequency calculation to include… · Revert "fix(forecast_manager): replace cpfs with cp and add retry logic … · fix(forecast_postdet): update handling of fcst_table_ready_seg to suppor… |
 | global-workflow (feature/gfsv17-forecast_manager branch) | fix(forecast_predet): adjust FV3 output frequency calculation to include… · Revert "fix(forecast_manager): replace cpfs with cp and add retry logic … · fix(forecast_postdet): update handling of fcst_table_ready_seg to suppor… |
 | global-workflow (feature/gfsv17-gdas-manager branch) | fix(forecast_predet): adjust FV3 output frequency calculation to include… · Revert "fix(forecast_manager): replace cpfs with cp and add retry logic … |
-
 
 ### 💾 Work Summary
 Worked on the open pull request [#4907](https://github.com/NOAA-EMC/global-workflow/pull/4907) in global-workflow, which introduced a forecast manager job for real-time product copying to COM. Adjusted FV3 output frequency calculations to include FHOUT in branches global-workflow/feature/gfsv1-gdas-forecast-mgr and global-workflow/feature/gfsv17-forecast_manager. Reverted a previous fix related to file copy operations in the same branches. Updated handling of `fcst_table_ready_seg` to support independent forecast manager restarts in global-workflow/feature/gfsv1-gdas-forecast-mgr and global-workflow/feature/gfsv17-forecast_manager. Continued similar adjustments in global-workflow/feature/gfsv17-gdas-manager, ensuring consistency across the forecast manager implementations.
