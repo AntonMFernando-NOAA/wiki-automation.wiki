@@ -1,3 +1,24 @@
+## Week of 5/25/2026-5/29/2026
+_Automatically maintained log of weekly GitHub activity._
+
+### 🔀 Pull Requests
+| # | Repository | Title | Status |
+|---|------------|-------|--------|
+| [#4907](https://github.com/NOAA-EMC/global-workflow/pull/4907) | global-workflow | [dev/gfs.v17] Forecast Manager: Real-Time Product Copy to COM with Adaptive, Component-Aware Segment Management | 🟢 Open |
+
+### 🌿 Work in Progress
+| Repository (branch) | Work Description |
+|---------------------|------------------|
+| global-workflow (feature/gfsv1-gdas-forecast-mgr branch) | fix(CICE_postdet): create empty ice product table for non-manager runs · fix: gdas ocean/ice COM log sentinels for Rocoto datadep · fix: gdas ocean/ice products use wrong YAML and wrong ICE filename |
+| global-workflow (feature/gfsv17-forecast_manager branch) | fix(forecast_predet): adjust FV3 output frequency calculation to include… · Revert "fix(forecast_manager): replace cpfs with cp and add retry logic … · fix(forecast_postdet): update handling of fcst_table_ready_seg to suppor… |
+| global-workflow (feature/gfsv17-gdas-manager branch) | fix(forecast_predet): adjust FV3 output frequency calculation to include… · Revert "fix(forecast_manager): replace cpfs with cp and add retry logic … |
+
+
+### 💾 Work Summary
+Worked on the open pull request [#4907](https://github.com/NOAA-EMC/global-workflow/pull/4907) in global-workflow, which introduced a forecast manager for real-time product copying to COM with adaptive segment management. Fixed several issues related to forecast output frequency calculations and independent forecast manager restarts. Updated the fcst_manager script and command to utilize the HOMEglobal path for improved clarity. In-progress work included adjustments in branches global-workflow/feature/gfsv1-gdas-forecast-mgr and global-workflow/feature/gfsv17-forecast_manager, focusing on creating empty product tables and refining log sentinels for ocean and ice products. Continued to implement feedback and enhancements based on team suggestions throughout the week.
+
+---
+
 ## Week of 5/18/2026-5/22/2026
 _Automatically maintained log of weekly GitHub activity._
 
@@ -13,7 +34,6 @@ _Automatically maintained log of weekly GitHub activity._
 | global-workflow (feature/gfsv1-gdas-forecast-mgr branch) | Refactor CICE post-processing to streamline file registration and loggin… · Enhance CICE output handling by adding initial condition snapshot manage… · Update CICE post-processing to manage initial condition snapshots for ma… |
 | global-workflow (feature/gfsv17-fatal_error branch) | Update ush/tropcy_relocate.sh · Update dev/jobs/JGLOBAL_ENKF_ARCHIVE_VRFY |
 | global-workflow (feature/gfsv17-forecast_manager branch) | Refactor CICE post-processing to streamline file registration and loggin… · Enhance CICE output handling by adding initial condition snapshot manage… · Update CICE post-processing to manage initial condition snapshots for ma… |
-
 
 ### 💾 Work Summary
 Merged [#4895](https://github.com/NOAA-EMC/global-workflow/pull/4895), which added informative error messages to all err_exit calls in global-workflow, addressing an identified issue for GCAFS. Continued work on [#4907](https://github.com/NOAA-EMC/global-workflow/pull/4907) to enhance the forecast manager for real-time product copying and adaptive segment management. In-progress tasks included refactoring CICE post-processing to streamline file registration and logging, enhancing CICE output handling with initial condition snapshot management, and updating configuration scripts for improved resource management in the global-workflow repository. Additional focus was placed on improving sentinel logging for ocean and ice models and refining size reference logic for missing logs.
