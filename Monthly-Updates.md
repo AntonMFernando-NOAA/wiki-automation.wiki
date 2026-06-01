@@ -1,5 +1,12 @@
 # Progress Report
 
+- **May 2026**:
+  - Merged [global-workflow PR #4895](https://github.com/NOAA-EMC/global-workflow/pull/4895) to add informative error messages to all err_exit calls, addressing an issue flagged for GCAFS and removing err_exit calls from ush/ sc.
+  - Worked on integrating the forecast manager for GCAFS in task definitions and scripts in the develop branch of global-workflow, including adding a fcst_manager step to config.resources.
+  - Continued development in the gfs.v17 branch of global-workflow to enhance error handling in job scripts by adding descriptive messages to err_exit calls and refactoring error handling in tropcy_relocate.sh.
+  - Updated output directory handling for atmospheric analysis in UPP workflow in the gfs.v17 branch of global-workflow to improve overall workflow efficiency.
+  - Refactored scripts in UFS_UTILS to use the HOMEglobal variable for consistency across global cycle and ice blend tests, ensuring compatibility across multiple scripts.
+
 - **April 2026**:
   - Merged [global-workflow PR #4831](https://github.com/NOAA-EMC/global-workflow/pull/4831) to eliminate wave postprocessing warnings and suppress creation of empty output directories.
   - Merged [global-workflow PR #4782](https://github.com/NOAA-EMC/global-workflow/pull/4782) to enforce complex2 packing for AWIPS GRIB2 and improve unbound variable handling.
