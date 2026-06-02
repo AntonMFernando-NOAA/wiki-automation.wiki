@@ -1,3 +1,26 @@
+## June 1, 2026
+_Monday_
+
+### 🔀 Pull Requests
+| # | Repository | Title | Status |
+|---|------------|-------|--------|
+| [#4907](https://github.com/NOAA-EMC/global-workflow/pull/4907) | global-workflow | [dev/gfs.v17] Forecast Manager: Real-Time Product Copy to COM with Adaptive, Component-Aware Segment Management | 🟢 Open |
+
+### 🐛 Issues
+_No issue activity for this date._
+
+### 🌿 Work in Progress
+| Repository (branch) | Work Description |
+|---------------------|------------------|
+| global-workflow (feature/gfsv1-gdas-forecast-mgr branch) | Update script paths to use global variables for consistency · Update MOM6_postdet function to include additional run types and clarify… · Fix path to wait_for_file.sh in exglobal_forecast_manager.sh |
+| global-workflow (feature/gfsv17-forecast_manager branch) | Refactor variable names in split_table_by_sentinel function for clarity · Update script paths to use USHglobal for consistency |
+
+
+### 💾 Work Summary
+Worked on the open pull request [#4907](https://github.com/NOAA-EMC/global-workflow/pull/4907) in global-workflow, which introduced a forecast manager job for real-time product copying to COM with adaptive segment management. Updated script paths to use USHglobal for consistency and refactored variable names in the split_table_by_sentinel function for clarity. In-progress work on the branch global-workflow/feature/gfsv1-gdas-forecast-mgr included updating script paths to utilize global variables, enhancing the MOM6_postdet function to accommodate additional run types, and fixing the path to wait_for_file.sh in exglobal_forecast_manager.sh. Continued similar refactoring and path updates on the branch global-workflow/feature/gfsv17-forecast_manager.
+
+---
+
 ## May 29, 2026
 _Friday_
 
