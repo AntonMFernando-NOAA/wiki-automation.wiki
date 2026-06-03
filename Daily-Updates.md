@@ -1,3 +1,23 @@
+## June 2, 2026
+_Tuesday_
+
+### 🔀 Pull Requests
+_No pull request activity for this date._
+
+### 🐛 Issues
+_No issue activity for this date._
+
+### 🌿 Work in Progress
+| Repository (branch) | Work Description |
+|---------------------|------------------|
+| global-workflow (feature/gfsv1-gdas-forecast-mgr branch) | Restrict OCN and ICE product table checks to 'gfs' run in exglobal_forec… · Restrict ocean and ice product managers to run only for the full GFS cyc… · Restrict ocean and ice history file declarations to 'gfs' run in JGLOBAL… |
+
+
+### 💾 Work Summary
+Updated hourly work logs for the [copilot-instructions] repository at 02:00 UTC and 01:00 UTC. In the branch global-workflow/feature/gfsv1-gdas-forecast-mgr, restricted OCN and ICE product table checks to 'gfs' runs within exglobal_forecast_manager.sh. Limited ocean and ice product managers to execute only for the full GFS cycle in config.resources. Adjusted ocean and ice history file declarations to 'gfs' runs in JGLOBAL_FORECAST_MANAGER and updated dependencies in GFSTasks to ensure proper file management.
+
+---
+
 ## June 1, 2026
 _Monday_
 
@@ -14,7 +34,6 @@ _No issue activity for this date._
 |---------------------|------------------|
 | global-workflow (feature/gfsv1-gdas-forecast-mgr branch) | Update script paths to use global variables for consistency · Update MOM6_postdet function to include additional run types and clarify… · Fix path to wait_for_file.sh in exglobal_forecast_manager.sh |
 | global-workflow (feature/gfsv17-forecast_manager branch) | Refactor variable names in split_table_by_sentinel function for clarity · Update script paths to use USHglobal for consistency |
-
 
 ### 💾 Work Summary
 Worked on the open pull request [#4907](https://github.com/NOAA-EMC/global-workflow/pull/4907) in global-workflow, which introduced a forecast manager job for real-time product copying to COM with adaptive segment management. Updated script paths to use USHglobal for consistency and refactored variable names in the split_table_by_sentinel function for clarity. In-progress work on the branch global-workflow/feature/gfsv1-gdas-forecast-mgr included updating script paths to utilize global variables, enhancing the MOM6_postdet function to accommodate additional run types, and fixing the path to wait_for_file.sh in exglobal_forecast_manager.sh. Continued similar refactoring and path updates on the branch global-workflow/feature/gfsv17-forecast_manager.
