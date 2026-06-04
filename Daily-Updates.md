@@ -1,3 +1,23 @@
+## June 3, 2026
+_Wednesday_
+
+### 🔀 Pull Requests
+_No pull request activity for this date._
+
+### 🐛 Issues
+_No issue activity for this date._
+
+### 🌿 Work in Progress
+| Repository (branch) | Work Description |
+|---------------------|------------------|
+| global-workflow (feature/gfsv17-ecflow branch) | blueprint |
+
+
+### 💾 Work Summary
+Updated hourly work logs in the [copilot-instructions] repository, reflecting progress made throughout the day. Implemented a switch for persistent context to ~/.kiro/steering and introduced per-branch workspace steering to enhance workflow efficiency. Continued development on the blueprint in the global-workflow/feature/gfsv17-ecflow branch, focusing on integrating new features and improving overall functionality.
+
+---
+
 ## June 2, 2026
 _Tuesday_
 
@@ -11,7 +31,6 @@ _No issue activity for this date._
 | Repository (branch) | Work Description |
 |---------------------|------------------|
 | global-workflow (feature/gfsv1-gdas-forecast-mgr branch) | Restrict OCN and ICE product table checks to 'gfs' run in exglobal_forec… · Restrict ocean and ice product managers to run only for the full GFS cyc… · Restrict ocean and ice history file declarations to 'gfs' run in JGLOBAL… |
-
 
 ### 💾 Work Summary
 Updated hourly work logs for the [copilot-instructions] repository at 02:00 UTC and 01:00 UTC. In the branch global-workflow/feature/gfsv1-gdas-forecast-mgr, restricted OCN and ICE product table checks to 'gfs' runs within exglobal_forecast_manager.sh. Limited ocean and ice product managers to execute only for the full GFS cycle in config.resources. Adjusted ocean and ice history file declarations to 'gfs' runs in JGLOBAL_FORECAST_MANAGER and updated dependencies in GFSTasks to ensure proper file management.
