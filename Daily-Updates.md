@@ -1,3 +1,23 @@
+## June 4, 2026
+_Thursday_
+
+### 🔀 Pull Requests
+_No pull request activity for this date._
+
+### 🐛 Issues
+_No issue activity for this date._
+
+### 🌿 Work in Progress
+| Repository (branch) | Work Description |
+|---------------------|------------------|
+| global-workflow (feature/gfsv17-ecflow branch) | feat(c96): refactor build_def.py for improved trigger and ensemble handl… · feat(c96): downscale PBS resources for development testing · feat(c96): simplify cycle_end script for 2-cycle suite workflow |
+
+
+### 💾 Work Summary
+Added several enhancements to Chapter 1.2 in the General-Knowledge repository, focusing on Rocoto and ecFlow workflows. Included callouts for Rocoto equivalent steps, addressed SecureCRT round-robin handling, and documented potential pitfalls related to PBS walltime in .ecf files. Enhanced the documentation for ECF_JOB_CMD and login-node submissions, providing clarity for users. In-progress work in global-workflow/feature/gfsv17-ecflow involved refactoring build_def.py to improve trigger and ensemble handling, downscaling PBS resources for development testing, and simplifying the cycle_end script for a two-cycle suite workflow.
+
+---
+
 ## June 3, 2026
 _Wednesday_
 
@@ -11,7 +31,6 @@ _No issue activity for this date._
 | Repository (branch) | Work Description |
 |---------------------|------------------|
 | global-workflow (feature/gfsv17-ecflow branch) | blueprint |
-
 
 ### 💾 Work Summary
 Updated hourly work logs in the [copilot-instructions] repository, reflecting progress made throughout the day. Implemented a switch for persistent context to ~/.kiro/steering and introduced per-branch workspace steering to enhance workflow efficiency. Continued development on the blueprint in the global-workflow/feature/gfsv17-ecflow branch, focusing on integrating new features and improving overall functionality.
