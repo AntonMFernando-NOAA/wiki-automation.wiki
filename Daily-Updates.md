@@ -1,3 +1,26 @@
+## June 5, 2026
+_Friday_
+
+### 🔀 Pull Requests
+| # | Repository | Title | Status |
+|---|------------|-------|--------|
+| [#4907](https://github.com/NOAA-EMC/global-workflow/pull/4907) | global-workflow | [dev/gfs.v17] Forecast Manager: Real-Time Product Copy to COM with Adaptive, Component-Aware Segment Management | 🟢 Open |
+
+### 🐛 Issues
+_No issue activity for this date._
+
+### 🌿 Work in Progress
+| Repository (branch) | Work Description |
+|---------------------|------------------|
+| global-workflow (feature/gfsv17-forecast_manager branch) | chore(ecf): Add event ID to release_gfs_fcst_manager events |
+| global-workflow (feature/gfsv17-modules branch) | Enhance module loading for GDAS and GFS scripts · Update module loading for GDAS and GFS analysis and forecast scripts |
+
+
+### 💾 Work Summary
+Worked on the open pull request [#4907](https://github.com/NOAA-EMC/global-workflow/pull/4907) in global-workflow, introducing a forecast manager job for real-time product copying to COM. Continued development in the branch global-workflow/feature/gfsv17-forecast_manager, adding event IDs to release_gfs_fcst_manager events. Enhanced module loading for GDAS and GFS scripts in the branch global-workflow/feature/gfsv17-modules, ensuring improved functionality for analysis and forecast scripts. Committed multiple updates to the General-Knowledge documentation, including restructuring chapters, clarifying ecFlow comparisons, and fixing markdown links. These efforts aimed to improve usability and understanding of the workflow processes and documentation for users and developers alike.
+
+---
+
 ## June 4, 2026
 _Thursday_
 
@@ -11,7 +34,6 @@ _No issue activity for this date._
 | Repository (branch) | Work Description |
 |---------------------|------------------|
 | global-workflow (feature/gfsv17-ecflow branch) | feat(c96): refactor build_def.py for improved trigger and ensemble handl… · feat(c96): downscale PBS resources for development testing · feat(c96): simplify cycle_end script for 2-cycle suite workflow |
-
 
 ### 💾 Work Summary
 Added several enhancements to Chapter 1.2 in the General-Knowledge repository, focusing on Rocoto and ecFlow workflows. Included callouts for Rocoto equivalent steps, addressed SecureCRT round-robin handling, and documented potential pitfalls related to PBS walltime in .ecf files. Enhanced the documentation for ECF_JOB_CMD and login-node submissions, providing clarity for users. In-progress work in global-workflow/feature/gfsv17-ecflow involved refactoring build_def.py to improve trigger and ensemble handling, downscaling PBS resources for development testing, and simplifying the cycle_end script for a two-cycle suite workflow.
