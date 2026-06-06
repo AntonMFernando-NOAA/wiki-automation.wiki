@@ -1,3 +1,25 @@
+## Week of 6/1/2026-6/5/2026
+_Automatically maintained log of weekly GitHub activity._
+
+### 🔀 Pull Requests
+| # | Repository | Title | Status |
+|---|------------|-------|--------|
+| [#4907](https://github.com/NOAA-EMC/global-workflow/pull/4907) | global-workflow | [dev/gfs.v17] Forecast Manager: Real-Time Product Copy to COM with Adaptive, Component-Aware Segment Management | 🟢 Open |
+
+### 🌿 Work in Progress
+| Repository (branch) | Work Description |
+|---------------------|------------------|
+| global-workflow (feature/gfsv1-gdas-forecast-mgr branch) | Update script paths to use global variables for consistency · Refactor variable names in split_table_by_sentinel function for clarity · Update script paths to use USHglobal for consistency |
+| global-workflow (feature/gfsv17-ecflow branch) | blueprint · feat(c96): refactor build_def.py for improved trigger and ensemble handl… · feat(c96): downscale PBS resources for development testing |
+| global-workflow (feature/gfsv17-forecast_manager branch) | Refactor variable names in split_table_by_sentinel function for clarity · Update script paths to use USHglobal for consistency · chore(ecf): Add event ID to release_gfs_fcst_manager events |
+| global-workflow (feature/gfsv17-modules branch) | Enhance module loading for GDAS and GFS scripts · Update module loading for GDAS and GFS analysis and forecast scripts |
+
+
+### 💾 Work Summary
+Worked on the open pull request [#4907](https://github.com/NOAA-EMC/global-workflow/pull/4907) in global-workflow, which introduced a forecast manager for real-time product copying to COM. Continued in-progress work on the branch global-workflow/feature/gfsv1-gdas-forecast-mgr by updating script paths to use global variables and refactoring variable names for clarity. In the branch global-workflow/feature/gfsv17-ecflow, focused on refactoring build_def.py for improved trigger and ensemble handling. Enhanced module loading for GDAS and GFS scripts in the branch global-workflow/feature/gfsv17-modules. Overall efforts aimed at improving consistency, clarity, and functionality across various components of the global workflow.
+
+---
+
 ## Week of 5/25/2026-5/29/2026
 _Automatically maintained log of weekly GitHub activity._
 
@@ -12,7 +34,6 @@ _Automatically maintained log of weekly GitHub activity._
 | global-workflow (feature/gfsv1-gdas-forecast-mgr branch) | fix(CICE_postdet): create empty ice product table for non-manager runs · fix: gdas ocean/ice COM log sentinels for Rocoto datadep · fix: gdas ocean/ice products use wrong YAML and wrong ICE filename |
 | global-workflow (feature/gfsv17-forecast_manager branch) | fix(forecast_predet): adjust FV3 output frequency calculation to include… · Revert "fix(forecast_manager): replace cpfs with cp and add retry logic … · fix(forecast_postdet): update handling of fcst_table_ready_seg to suppor… |
 | global-workflow (feature/gfsv17-gdas-manager branch) | fix(forecast_predet): adjust FV3 output frequency calculation to include… · Revert "fix(forecast_manager): replace cpfs with cp and add retry logic … |
-
 
 ### 💾 Work Summary
 Worked on the open pull request [#4907](https://github.com/NOAA-EMC/global-workflow/pull/4907) in global-workflow, which introduced a forecast manager for real-time product copying to COM with adaptive segment management. Fixed several issues related to forecast output frequency calculations and independent forecast manager restarts. Updated the fcst_manager script and command to utilize the HOMEglobal path for improved clarity. In-progress work included adjustments in branches global-workflow/feature/gfsv1-gdas-forecast-mgr and global-workflow/feature/gfsv17-forecast_manager, focusing on creating empty product tables and refining log sentinels for ocean and ice products. Continued to implement feedback and enhancements based on team suggestions throughout the week.
