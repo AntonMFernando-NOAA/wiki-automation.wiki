@@ -1,3 +1,17 @@
+## June 10, 2026
+_Wednesday_
+
+### 🔀 Pull Requests
+_No pull request activity for this date._
+
+### 🐛 Issues
+_No issue activity for this date._
+
+### 💾 Work Summary
+_No activity recorded for June 10, 2026._
+
+---
+
 ## June 9, 2026
 _Tuesday_
 
@@ -16,7 +30,6 @@ _No issue activity for this date._
 |---------------------|------------------|
 | global-workflow (feature/gfsv17-configs branch) | [dev/gfs.v17] Forecast Manager: Real-Time Product Copy to COM with Adapt… · feat(config): Add forecast manager configuration and resources |
 | global-workflow (feature/gfsv17-ecflow branch) | feat(c96): add C96_cycle.def ecFlow suite definition |
-
 
 ### 💾 Work Summary
 Merged [#4980](https://github.com/NOAA-EMC/global-workflow/pull/4980) in global-workflow to add Forecast Manager configurations to `parm/config/gfs`, updating the legacy configuration tree to align with recent changes. Completed the merging of [#4907](https://github.com/NOAA-EMC/global-workflow/pull/4907), which introduced a robust forecast manager job for real-time product copying to COM. Continued work in the branch global-workflow/feature/gfsv17-configs, focusing on the forecast manager configuration and resources. Progressed on the branch global-workflow/feature/gfsv17-ecflow, adding the C96_cycle.def ecFlow suite definition to enhance workflow capabilities.
