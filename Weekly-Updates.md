@@ -1,3 +1,26 @@
+## Week of 6/8/2026-6/12/2026
+_Automatically maintained log of weekly GitHub activity._
+
+### 🔀 Pull Requests
+| # | Repository | Title | Status |
+|---|------------|-------|--------|
+| [#4980](https://github.com/NOAA-EMC/global-workflow/pull/4980) | global-workflow | Add Forecast Manager Configs to `parm/config/gfs` | 🟣 Merged |
+| [#4907](https://github.com/NOAA-EMC/global-workflow/pull/4907) | global-workflow | [dev/gfs.v17] Forecast Manager: Real-Time Product Copy to COM with Adaptive, Component-Aware Segment Management | 🟣 Merged |
+| [#4984](https://github.com/NOAA-EMC/global-workflow/pull/4984) | global-workflow | (dev/gfs.v17) Extend Forecast Manager to GDAS and enkfGDAS Forecasts | ⬜ Draft |
+
+### 🌿 Work in Progress
+| Repository (branch) | Work Description |
+|---------------------|------------------|
+| global-workflow (feature/gfsv17-configs branch) | [dev/gfs.v17] Forecast Manager: Real-Time Product Copy to COM with Adapt… · feat(config): Add forecast manager configuration and resources |
+| global-workflow (feature/gfsv17-ecflow branch) | feat(c96): add C96_cycle.def ecFlow suite definition |
+| global-workflow (feature/gfsv17-gfs_triggers branch) | [dev/gfs.v17] Forecast Manager: Real-Time Product Copy to COM with Adapt… · Add Forecast Manager Configs to `parm/config/gfs` (#4980) · fix(gfs): restrict ocean/ice history output to GFS runs and update wave … |
+
+
+### 💾 Work Summary
+Merged [#4980](https://github.com/NOAA-EMC/global-workflow/pull/4980) to add forecast manager configurations to `parm/config/gfs`, ensuring legacy paths were updated following [#4907](https://github.com/NOAA-EMC/global-workflow/pull/4907), which introduced a robust forecast manager for real-time product copying to COM. Continued work in the global-workflow repository on the branch feature/gfsv17-configs, focusing on enhancing the forecast manager configuration and resources. Progressed on the branch feature/gfsv17-ecflow by adding the C96_cycle.def ecFlow suite definition. Advanced tasks in the branch feature/gfsv17-gfs_triggers, which included restricting ocean/ice history output to GFS runs and updating wave task triggers. Reviewed PRs [#4984](https://github.com/NOAA-EMC/global-workflow/pull/4984) and [#4934](https://github.com/NOAA-EMC/global-workflow/pull/4934), providing comments for improvements.
+
+---
+
 ## Week of 6/1/2026-6/5/2026
 _Automatically maintained log of weekly GitHub activity._
 
@@ -13,7 +36,6 @@ _Automatically maintained log of weekly GitHub activity._
 | global-workflow (feature/gfsv17-ecflow branch) | blueprint · feat(c96): refactor build_def.py for improved trigger and ensemble handl… · feat(c96): downscale PBS resources for development testing |
 | global-workflow (feature/gfsv17-forecast_manager branch) | Refactor variable names in split_table_by_sentinel function for clarity · Update script paths to use USHglobal for consistency · chore(ecf): Add event ID to release_gfs_fcst_manager events |
 | global-workflow (feature/gfsv17-modules branch) | Enhance module loading for GDAS and GFS scripts · Update module loading for GDAS and GFS analysis and forecast scripts |
-
 
 ### 💾 Work Summary
 Worked on the open pull request [#4907](https://github.com/NOAA-EMC/global-workflow/pull/4907) in global-workflow, which introduced a forecast manager for real-time product copying to COM. Continued in-progress work on the branch global-workflow/feature/gfsv1-gdas-forecast-mgr by updating script paths to use global variables and refactoring variable names for clarity. In the branch global-workflow/feature/gfsv17-ecflow, focused on refactoring build_def.py for improved trigger and ensemble handling. Enhanced module loading for GDAS and GFS scripts in the branch global-workflow/feature/gfsv17-modules. Overall efforts aimed at improving consistency, clarity, and functionality across various components of the global workflow.
