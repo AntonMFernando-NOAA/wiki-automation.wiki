@@ -1,3 +1,23 @@
+## June 12, 2026
+_Friday_
+
+### 🔀 Pull Requests
+_No pull request activity for this date._
+
+### 🐛 Issues
+_No issue activity for this date._
+
+### 🌿 Work in Progress
+| Repository (branch) | Work Description |
+|---------------------|------------------|
+| global-workflow (feature/gfsv17-gfs_triggers branch) | fix(gfs): restrict ocean/ice history output to GFS runs and update wave … |
+
+
+### 💾 Work Summary
+Fixed output restrictions in ocean/ice history for GFS runs in the branch global-workflow/feature/gfsv17-gfs_triggers. Updated wave task triggers to ensure proper functionality and integration with the GFS workflow. Focused on enhancing the accuracy and efficiency of the model outputs, addressing specific requirements for GFS runs. This work aimed to streamline data processing and improve overall system performance, laying the groundwork for future enhancements and ensuring compliance with project specifications.
+
+---
+
 ## June 11, 2026
 _Thursday_
 
