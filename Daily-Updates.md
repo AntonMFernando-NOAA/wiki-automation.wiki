@@ -1,3 +1,27 @@
+## June 15, 2026
+_Monday_
+
+### 🔀 Pull Requests
+| # | Repository | Title | Status |
+|---|------------|-------|--------|
+| [#5019](https://github.com/NOAA-EMC/global-workflow/pull/5019) | global-workflow | (dev/gfs.v17) Standardize ecf script module loads | ⬜ Draft |
+| [#5016](https://github.com/NOAA-EMC/global-workflow/pull/5016) | global-workflow | (dev/gfs.v17) Rename GDAS/ENKFGDAS ocean output prefix from `ocn_da` to `ocn` | 🟢 Open |
+
+### 🐛 Issues
+_No issue activity for this date._
+
+### 🌿 Work in Progress
+| Repository (branch) | Work Description |
+|---------------------|------------------|
+| global-workflow (feature/gfsv17-modules branch) | chore(ecf): Standardize module loading across GDAS and GFS scripts · chore(ecf): Standardize module loading across enkfGDAS, GDAS, and GFS sc… · chore(ecf): Add ncdiag module loading to analysis scripts |
+| global-workflow (feature/gfsv17-ocn_logs branch) | Update ocean model output directory references · Refactor forecast_postdet.sh to remove unused code · Enhance forecast_postdet.sh for product table management |
+
+
+### 💾 Work Summary
+Standardized module loads across all ecf scripts in global-workflow, addressing consistency for GDAS and GFS workflows. Opened pull requests [#5019](https://github.com/NOAA-EMC/global-workflow/pull/5019) and [#5016](https://github.com/NOAA-EMC/global-workflow/pull/5016) to implement these changes, including renaming the GDAS/ENKFGDAS ocean output prefix for improved clarity. In-progress work on branch global-workflow/feature/gfsv17-modules focused on further standardization of module loading, while branch global-workflow/feature/gfsv17-ocn_logs involved updating ocean model output directory references, refactoring forecast_postdet.sh to eliminate unused code, and enhancing it for better product table management.
+
+---
+
 ## June 12, 2026
 _Friday_
 
@@ -11,7 +35,6 @@ _No issue activity for this date._
 | Repository (branch) | Work Description |
 |---------------------|------------------|
 | global-workflow (feature/gfsv17-gfs_triggers branch) | fix(gfs): restrict ocean/ice history output to GFS runs and update wave … |
-
 
 ### 💾 Work Summary
 Fixed output restrictions in ocean/ice history for GFS runs in the branch global-workflow/feature/gfsv17-gfs_triggers. Updated wave task triggers to ensure proper functionality and integration with the GFS workflow. Focused on enhancing the accuracy and efficiency of the model outputs, addressing specific requirements for GFS runs. This work aimed to streamline data processing and improve overall system performance, laying the groundwork for future enhancements and ensuring compliance with project specifications.
