@@ -1,3 +1,26 @@
+## June 16, 2026
+_Tuesday_
+
+### 🔀 Pull Requests
+| # | Repository | Title | Status |
+|---|------------|-------|--------|
+| [#5019](https://github.com/NOAA-EMC/global-workflow/pull/5019) | global-workflow | (dev/gfs.v17) Standardize ecf script module loads | ⬜ Draft |
+
+### 🐛 Issues
+_No issue activity for this date._
+
+### 🌿 Work in Progress
+| Repository (branch) | Work Description |
+|---------------------|------------------|
+| global-workflow (feature/gfsv17-ecflow branch) | feat(gfs_v17): add gfs_v17_test ecFlow suite definition · feat(gfs_v17_test): simplify workflow by removing marine and snow famili… · fix(gfs_v17_test): correct trigger paths in forecast tasks |
+| global-workflow (feature/gfsv17-modules branch) | Update ocean model output directory references · Refactor forecast_postdet.sh to remove unused code · Enhance forecast_postdet.sh for product table management |
+
+
+### 💾 Work Summary
+Standardized module loads across all ecf scripts in the open pull request [#5019](https://github.com/NOAA-EMC/global-workflow/pull/5019). Updated ocean model output directory references and refactored forecast_postdet.sh to remove unused code in the branch global-workflow/feature/gfsv17-modules. Enhanced forecast_postdet.sh for product table management while also working on the branch global-workflow/feature/gfsv17-ecflow, which involved adding the gfs_v17_test ecFlow suite definition, simplifying the workflow by removing marine and snow families, and correcting trigger paths in forecast tasks. Reverted several changes related to forecast_postdet.sh and ocean model output references to maintain stability in ongoing development efforts.
+
+---
+
 ## June 15, 2026
 _Monday_
 
@@ -15,7 +38,6 @@ _No issue activity for this date._
 |---------------------|------------------|
 | global-workflow (feature/gfsv17-modules branch) | chore(ecf): Standardize module loading across GDAS and GFS scripts · chore(ecf): Standardize module loading across enkfGDAS, GDAS, and GFS sc… · chore(ecf): Add ncdiag module loading to analysis scripts |
 | global-workflow (feature/gfsv17-ocn_logs branch) | Update ocean model output directory references · Refactor forecast_postdet.sh to remove unused code · Enhance forecast_postdet.sh for product table management |
-
 
 ### 💾 Work Summary
 Standardized module loads across all ecf scripts in global-workflow, addressing consistency for GDAS and GFS workflows. Opened pull requests [#5019](https://github.com/NOAA-EMC/global-workflow/pull/5019) and [#5016](https://github.com/NOAA-EMC/global-workflow/pull/5016) to implement these changes, including renaming the GDAS/ENKFGDAS ocean output prefix for improved clarity. In-progress work on branch global-workflow/feature/gfsv17-modules focused on further standardization of module loading, while branch global-workflow/feature/gfsv17-ocn_logs involved updating ocean model output directory references, refactoring forecast_postdet.sh to eliminate unused code, and enhancing it for better product table management.
