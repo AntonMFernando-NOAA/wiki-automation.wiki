@@ -1,3 +1,23 @@
+## June 17, 2026
+_Wednesday_
+
+### 🔀 Pull Requests
+_No pull request activity for this date._
+
+### 🐛 Issues
+_No issue activity for this date._
+
+### 🌿 Work in Progress
+| Repository (branch) | Work Description |
+|---------------------|------------------|
+| global-workflow (feature/gfsv17-ecflow branch) | fix(c96): remove time-based triggers from prep_fsm tasks and update task… · feat(c96): inline suite-level variables and strip wall-clock triggers · fix(c96): update type hints for Python 3.6 compatibility |
+
+
+### 💾 Work Summary
+Worked on branch global-workflow/feature/gfsv17-ecflow to enhance the prep_fsm tasks by removing time-based triggers and updating task naming conventions. Implemented inline suite-level variables and stripped wall-clock triggers to streamline the workflow. Updated type hints for Python 3.6 compatibility to ensure better code quality and maintainability. This work aimed to improve the overall efficiency and clarity of the codebase while aligning with modern Python standards.
+
+---
+
 ## June 16, 2026
 _Tuesday_
 
@@ -14,7 +34,6 @@ _No issue activity for this date._
 |---------------------|------------------|
 | global-workflow (feature/gfsv17-ecflow branch) | feat(gfs_v17): add gfs_v17_test ecFlow suite definition · feat(gfs_v17_test): simplify workflow by removing marine and snow famili… · fix(gfs_v17_test): correct trigger paths in forecast tasks |
 | global-workflow (feature/gfsv17-modules branch) | Update ocean model output directory references · Refactor forecast_postdet.sh to remove unused code · Enhance forecast_postdet.sh for product table management |
-
 
 ### 💾 Work Summary
 Standardized module loads across all ecf scripts in the open pull request [#5019](https://github.com/NOAA-EMC/global-workflow/pull/5019). Updated ocean model output directory references and refactored forecast_postdet.sh to remove unused code in the branch global-workflow/feature/gfsv17-modules. Enhanced forecast_postdet.sh for product table management while also working on the branch global-workflow/feature/gfsv17-ecflow, which involved adding the gfs_v17_test ecFlow suite definition, simplifying the workflow by removing marine and snow families, and correcting trigger paths in forecast tasks. Reverted several changes related to forecast_postdet.sh and ocean model output references to maintain stability in ongoing development efforts.
