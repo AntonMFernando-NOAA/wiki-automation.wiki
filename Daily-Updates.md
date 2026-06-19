@@ -1,3 +1,26 @@
+## June 18, 2026
+_Thursday_
+
+### 🔀 Pull Requests
+| # | Repository | Title | Status |
+|---|------------|-------|--------|
+| [#5016](https://github.com/NOAA-EMC/global-workflow/pull/5016) | global-workflow | (dev/gfs.v17) Rename GDAS/ENKFGDAS ocean output prefix from `ocn_da` to `ocn` | 🟣 Merged |
+| [#5039](https://github.com/NOAA-EMC/global-workflow/pull/5039) | global-workflow | Replace or Remove CDATE variable with PDY and cyc throughout codebase | 🟢 Open |
+
+### 🐛 Issues
+_No issue activity for this date._
+
+### 🌿 Work in Progress
+| Repository (branch) | Work Description |
+|---------------------|------------------|
+| global-workflow (feature/gfsv17-CDATE branch) | (dev/gfs.v17) Rename GDAS/ENKFGDAS ocean output prefix from `ocn_da` to … · refactor: Replace CDATE variable with PDY and cyc throughout codebase · docs: Remove trailing whitespace and CDATE variable from copilot-instruc… |
+
+
+### 💾 Work Summary
+Merged PR [#5016](https://github.com/NOAA-EMC/global-workflow/pull/5016) in global-workflow, renaming the GDAS/ENKFGDAS ocean output prefix from `ocn_da` to `ocn` to standardize output filenames. Continued work on branch global-workflow/feature/gfsv17-CDATE, focusing on replacing the CDATE variable with PDY and cyc throughout the codebase, streamlining execution in various ECF scripts across analysis, forecast, prep, and product categories. Removed trailing whitespace and CDATE variable from copilot-instructions documentation. Reviewed PR [#5038](https://github.com/NOAA-EMC/global-workflow/pull/5038), providing comments on the addition of MOM6 hourly output logs capability.
+
+---
+
 ## June 17, 2026
 _Wednesday_
 
@@ -11,7 +34,6 @@ _No issue activity for this date._
 | Repository (branch) | Work Description |
 |---------------------|------------------|
 | global-workflow (feature/gfsv17-ecflow branch) | fix(c96): remove time-based triggers from prep_fsm tasks and update task… · feat(c96): inline suite-level variables and strip wall-clock triggers · fix(c96): update type hints for Python 3.6 compatibility |
-
 
 ### 💾 Work Summary
 Worked on branch global-workflow/feature/gfsv17-ecflow to enhance the prep_fsm tasks by removing time-based triggers and updating task naming conventions. Implemented inline suite-level variables and stripped wall-clock triggers to streamline the workflow. Updated type hints for Python 3.6 compatibility to ensure better code quality and maintainability. This work aimed to improve the overall efficiency and clarity of the codebase while aligning with modern Python standards.
