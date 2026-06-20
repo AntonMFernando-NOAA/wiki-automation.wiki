@@ -1,3 +1,26 @@
+## Week of 6/15/2026-6/19/2026
+_Automatically maintained log of weekly GitHub activity._
+
+### 🔀 Pull Requests
+| # | Repository | Title | Status |
+|---|------------|-------|--------|
+| [#5016](https://github.com/NOAA-EMC/global-workflow/pull/5016) | global-workflow | (dev/gfs.v17) Rename GDAS/ENKFGDAS ocean output prefix from `ocn_da` to `ocn` | 🟣 Merged |
+| [#5039](https://github.com/NOAA-EMC/global-workflow/pull/5039) | global-workflow | Replace or Remove CDATE variable with PDY and cyc throughout codebase | 🟢 Open |
+| [#5019](https://github.com/NOAA-EMC/global-workflow/pull/5019) | global-workflow | (dev/gfs.v17) Standardize ecf script module loads | ⬜ Draft |
+
+### 🌿 Work in Progress
+| Repository (branch) | Work Description |
+|---------------------|------------------|
+| global-workflow (feature/gfsv17-CDATE branch) | (dev/gfs.v17) Rename GDAS/ENKFGDAS ocean output prefix from `ocn_da` to … · refactor: Replace CDATE variable with PDY and cyc throughout codebase · docs: Remove trailing whitespace and CDATE variable from copilot-instruc… |
+| global-workflow (feature/gfsv17-ecflow branch) | feat(gfs_v17): add gfs_v17_test ecFlow suite definition · feat(gfs_v17_test): simplify workflow by removing marine and snow famili… · fix(gfs_v17_test): correct trigger paths in forecast tasks |
+| global-workflow (feature/gfsv17-modules branch) | chore(ecf): Standardize module loading across GDAS and GFS scripts · chore(ecf): Standardize module loading across enkfGDAS, GDAS, and GFS sc… · chore(ecf): Add ncdiag module loading to analysis scripts |
+
+
+### 💾 Work Summary
+Merged [#5016](https://github.com/NOAA-EMC/global-workflow/pull/5016), renaming the GDAS/ENKFGDAS ocean output prefix for consistency in file naming. Continued work in global-workflow on [#5039](https://github.com/NOAA-EMC/global-workflow/pull/5039) to replace CDATE with PDY and cyc throughout the codebase, streamlining internal references. In-progress tasks included standardizing module loads across various ecf scripts and enhancing the ecFlow suite definition for GFS v17. Reviewed [#5038](https://github.com/NOAA-EMC/global-workflow/pull/5038), providing feedback on the addition of MOM6 hourly output logs capability. Focused on improving code maintainability and ensuring alignment with project standards.
+
+---
+
 ## Week of 6/8/2026-6/12/2026
 _Automatically maintained log of weekly GitHub activity._
 
@@ -14,7 +37,6 @@ _Automatically maintained log of weekly GitHub activity._
 | global-workflow (feature/gfsv17-configs branch) | [dev/gfs.v17] Forecast Manager: Real-Time Product Copy to COM with Adapt… · feat(config): Add forecast manager configuration and resources |
 | global-workflow (feature/gfsv17-ecflow branch) | feat(c96): add C96_cycle.def ecFlow suite definition |
 | global-workflow (feature/gfsv17-gfs_triggers branch) | [dev/gfs.v17] Forecast Manager: Real-Time Product Copy to COM with Adapt… · Add Forecast Manager Configs to `parm/config/gfs` (#4980) · fix(gfs): restrict ocean/ice history output to GFS runs and update wave … |
-
 
 ### 💾 Work Summary
 Merged [#4980](https://github.com/NOAA-EMC/global-workflow/pull/4980) to add forecast manager configurations to `parm/config/gfs`, ensuring legacy paths were updated following [#4907](https://github.com/NOAA-EMC/global-workflow/pull/4907), which introduced a robust forecast manager for real-time product copying to COM. Continued work in the global-workflow repository on the branch feature/gfsv17-configs, focusing on enhancing the forecast manager configuration and resources. Progressed on the branch feature/gfsv17-ecflow by adding the C96_cycle.def ecFlow suite definition. Advanced tasks in the branch feature/gfsv17-gfs_triggers, which included restricting ocean/ice history output to GFS runs and updating wave task triggers. Reviewed PRs [#4984](https://github.com/NOAA-EMC/global-workflow/pull/4984) and [#4934](https://github.com/NOAA-EMC/global-workflow/pull/4934), providing comments for improvements.
