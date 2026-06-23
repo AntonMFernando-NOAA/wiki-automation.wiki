@@ -1,3 +1,19 @@
+## June 22, 2026
+_Monday_
+
+### 🔀 Pull Requests
+| # | Repository | Title | Status |
+|---|------------|-------|--------|
+| [#5039](https://github.com/NOAA-EMC/global-workflow/pull/5039) | global-workflow | (dev/gfs.v17) Replace or Remove CDATE variable with PDY and cyc throughout codebase | 🟣 Merged |
+
+### 🐛 Issues
+_No issue activity for this date._
+
+### 💾 Work Summary
+Merged [#5039](https://github.com/NOAA-EMC/global-workflow/pull/5039) in global-workflow, which involved replacing or removing the CDATE variable with PDY and cyc throughout the codebase. This update eliminated internal usage of CDATE, ensuring consistency by utilizing ${PDY}${cyc} where appropriate. The only remaining references to CDATE were identified in external components, which will be addressed in future work. This change aimed to streamline the code and improve maintainability by standardizing date handling across the project.
+
+---
+
 ## June 19, 2026
 _Friday_
 
