@@ -1,3 +1,24 @@
+## June 24, 2026
+_Wednesday_
+
+### 🔀 Pull Requests
+_No pull request activity for this date._
+
+### 🐛 Issues
+_No issue activity for this date._
+
+### 🌿 Work in Progress
+| Repository (branch) | Work Description |
+|---------------------|------------------|
+| GDASApp (feature/gfsv17-gdas_config_com branch) | Update COM template variables in workflow scripts · Remove CRTM subproject from source directory · Remove gsibec subproject from source directory |
+| global-workflow (feature/gfsv17-config-com branch) | Refactor COM path templates: replace config.com with com_paths.py for be… · Remove nexus.fd submodule from index - not part of config-com feature · Remove config.com sourcing - replaced by com_paths.py |
+
+
+### 💾 Work Summary
+Updated workflow scripts in GDASApp/feature/gfsv17-gdas_config_com by modifying COM template variables, removing the CRTM and gsibec subprojects from the source directory. In global-workflow/feature/gfsv17-config-com, refactored COM path templates to enhance management and clarity by replacing config.com with com_paths.py, and removed the nexus.fd submodule from the index as it was not part of the config-com feature. Additionally, removed sourcing of config.com, now fully replaced by com_paths.py. Committed hourly work log updates to the [copilot-instructions] branch throughout the day.
+
+---
+
 ## June 23, 2026
 _Tuesday_
 
@@ -11,7 +32,6 @@ _No issue activity for this date._
 | Repository (branch) | Work Description |
 |---------------------|------------------|
 | global-workflow (feature/gfsv17-com branch) | Refactor COMIN_OBS variable assignment across multiple job scripts for c… |
-
 
 ### 💾 Work Summary
 Refactored COMIN_OBS variable assignment across multiple job scripts in the global-workflow/feature/gfsv17-com branch for improved consistency and clarity. This work aimed to streamline the variable handling process, ensuring that all scripts adhere to a unified standard, which will enhance maintainability and reduce potential errors in future updates. Focused on identifying discrepancies in variable assignments and implementing corrections across the relevant scripts, laying the groundwork for a more robust workflow.
