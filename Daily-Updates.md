@@ -1,3 +1,23 @@
+## June 25, 2026
+_Thursday_
+
+### 🔀 Pull Requests
+_No pull request activity for this date._
+
+### 🐛 Issues
+_No issue activity for this date._
+
+### 🌿 Work in Progress
+| Repository (branch) | Work Description |
+|---------------------|------------------|
+| global-workflow (feature/gfsv17-config-com branch) | Fix PYTHONPATH order: set local wxflow after module load to ensure prece… · Add all fixed COM_*_TMPL exports to config.base.j2 for job runtime · Revert "Add all fixed COM_*_TMPL exports to config.base.j2 for job runti… |
+
+
+### 💾 Work Summary
+Updated hourly work logs in the [copilot-instructions] repository, committing multiple entries throughout the day. In-progress work in the global-workflow/feature/gfsv17-config-com branch focused on fixing the PYTHONPATH order to ensure local wxflow precedence after module load on WCOSS2. Added all fixed COM_*_TMPL exports to config.base.j2 for job runtime, followed by a reversion of the previous commit that added those exports.
+
+---
+
 ## June 24, 2026
 _Wednesday_
 
@@ -12,7 +32,6 @@ _No issue activity for this date._
 |---------------------|------------------|
 | GDASApp (feature/gfsv17-gdas_config_com branch) | Update COM template variables in workflow scripts · Remove CRTM subproject from source directory · Remove gsibec subproject from source directory |
 | global-workflow (feature/gfsv17-config-com branch) | Refactor COM path templates: replace config.com with com_paths.py for be… · Remove nexus.fd submodule from index - not part of config-com feature · Remove config.com sourcing - replaced by com_paths.py |
-
 
 ### 💾 Work Summary
 Updated workflow scripts in GDASApp/feature/gfsv17-gdas_config_com by modifying COM template variables, removing the CRTM and gsibec subprojects from the source directory. In global-workflow/feature/gfsv17-config-com, refactored COM path templates to enhance management and clarity by replacing config.com with com_paths.py, and removed the nexus.fd submodule from the index as it was not part of the config-com feature. Additionally, removed sourcing of config.com, now fully replaced by com_paths.py. Committed hourly work log updates to the [copilot-instructions] branch throughout the day.
