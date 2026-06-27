@@ -1,3 +1,27 @@
+## Week of 6/22/2026-6/26/2026
+_Automatically maintained log of weekly GitHub activity._
+
+### 🔀 Pull Requests
+| # | Repository | Title | Status |
+|---|------------|-------|--------|
+| [#5039](https://github.com/NOAA-EMC/global-workflow/pull/5039) | global-workflow | (dev/gfs.v17) Replace or Remove CDATE variable with PDY and cyc throughout codebase | 🟣 Merged |
+| [#2183](https://github.com/NOAA-EMC/GDASApp/pull/2183) | GDASApp | Remove `config.com` dependency from GDASApp | 🟢 Open |
+| [#5068](https://github.com/NOAA-EMC/global-workflow/pull/5068) | global-workflow | (dev/gfs.v17) Remove `config.com` dependency from Global Workflow | 🟢 Open |
+
+### 🌿 Work in Progress
+| Repository (branch) | Work Description |
+|---------------------|------------------|
+| global-workflow (feature/gfsv17-com branch) | (dev/gfs.v17) Replace or Remove CDATE variable with PDY and cyc througho… · Refactor COMIN_OBS variable assignment across multiple job scripts for c… |
+| global-workflow (feature/gfsv17-config-com branch) | (dev/gfs.v17) Replace or Remove CDATE variable with PDY and cyc througho… · Refactor COM path templates: replace config.com with com_paths.py for be… · Remove nexus.fd submodule from index - not part of config-com feature |
+| global-workflow (feature/gfsv17-hardcoded_files branch) | (dev/gfs.v17) Replace or Remove CDATE variable with PDY and cyc througho… |
+| GDASApp (feature/gfsv17-gdas_config_com branch) | Update COM template variables in workflow scripts · Remove CRTM subproject from source directory · Remove gsibec subproject from source directory |
+
+
+### 💾 Work Summary
+Merged [#5039](https://github.com/NOAA-EMC/global-workflow/pull/5039) in global-workflow, which replaced internal usage of CDATE with ${PDY}${cyc} throughout the codebase. Worked on removing the legacy `config.com` dependency in both GDASApp and global-workflow, with ongoing efforts in branches global-workflow/feature/gfsv17-config-com and GDASApp/feature/gfsv17-gdas_config_com. Refactored COM path templates for better management and clarity, while also addressing submodule removals in global-workflow. Continued to refine variable assignments for consistency across job scripts in the global-workflow/feature/gfsv17-com branch.
+
+---
+
 ## Week of 6/15/2026-6/19/2026
 _Automatically maintained log of weekly GitHub activity._
 
@@ -14,7 +38,6 @@ _Automatically maintained log of weekly GitHub activity._
 | global-workflow (feature/gfsv17-CDATE branch) | (dev/gfs.v17) Rename GDAS/ENKFGDAS ocean output prefix from `ocn_da` to … · refactor: Replace CDATE variable with PDY and cyc throughout codebase · docs: Remove trailing whitespace and CDATE variable from copilot-instruc… |
 | global-workflow (feature/gfsv17-ecflow branch) | feat(gfs_v17): add gfs_v17_test ecFlow suite definition · feat(gfs_v17_test): simplify workflow by removing marine and snow famili… · fix(gfs_v17_test): correct trigger paths in forecast tasks |
 | global-workflow (feature/gfsv17-modules branch) | chore(ecf): Standardize module loading across GDAS and GFS scripts · chore(ecf): Standardize module loading across enkfGDAS, GDAS, and GFS sc… · chore(ecf): Add ncdiag module loading to analysis scripts |
-
 
 ### 💾 Work Summary
 Merged [#5016](https://github.com/NOAA-EMC/global-workflow/pull/5016), renaming the GDAS/ENKFGDAS ocean output prefix for consistency in file naming. Continued work in global-workflow on [#5039](https://github.com/NOAA-EMC/global-workflow/pull/5039) to replace CDATE with PDY and cyc throughout the codebase, streamlining internal references. In-progress tasks included standardizing module loads across various ecf scripts and enhancing the ecFlow suite definition for GFS v17. Reviewed [#5038](https://github.com/NOAA-EMC/global-workflow/pull/5038), providing feedback on the addition of MOM6 hourly output logs capability. Focused on improving code maintainability and ensuring alignment with project standards.
