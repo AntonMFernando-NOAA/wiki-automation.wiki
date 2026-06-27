@@ -1,3 +1,26 @@
+## June 26, 2026
+_Friday_
+
+### 🔀 Pull Requests
+| # | Repository | Title | Status |
+|---|------------|-------|--------|
+| [#2183](https://github.com/NOAA-EMC/GDASApp/pull/2183) | GDASApp | Remove `config.com` dependency from GDASApp | 🟢 Open |
+| [#5068](https://github.com/NOAA-EMC/global-workflow/pull/5068) | global-workflow | (dev/gfs.v17) Remove `config.com` dependency from Global Workflow | 🟢 Open |
+
+### 🐛 Issues
+_No issue activity for this date._
+
+### 🌿 Work in Progress
+| Repository (branch) | Work Description |
+|---------------------|------------------|
+| global-workflow (feature/gfsv17-config-com branch) | Fix syntax error in logger initialization in exglobal_archive_vrfy.py |
+
+
+### 💾 Work Summary
+Removed `config.com` dependency from Global Workflow in preparation for a cleaner configuration mechanism, as outlined in [#5068](https://github.com/NOAA-EMC/global-workflow/pull/5068). Addressed a syntax error in logger initialization within exglobal_archive_vrfy.py, ensuring proper logging functionality. Continued work on branch global-workflow/feature/gfsv17-config-com to further refine the logger initialization issue. Updated the hourly work log to reflect progress made on these tasks.
+
+---
+
 ## June 25, 2026
 _Thursday_
 
@@ -11,7 +34,6 @@ _No issue activity for this date._
 | Repository (branch) | Work Description |
 |---------------------|------------------|
 | global-workflow (feature/gfsv17-config-com branch) | Fix PYTHONPATH order: set local wxflow after module load to ensure prece… · Add all fixed COM_*_TMPL exports to config.base.j2 for job runtime · Revert "Add all fixed COM_*_TMPL exports to config.base.j2 for job runti… |
-
 
 ### 💾 Work Summary
 Updated hourly work logs in the [copilot-instructions] repository, committing multiple entries throughout the day. In-progress work in the global-workflow/feature/gfsv17-config-com branch focused on fixing the PYTHONPATH order to ensure local wxflow precedence after module load on WCOSS2. Added all fixed COM_*_TMPL exports to config.base.j2 for job runtime, followed by a reversion of the previous commit that added those exports.
