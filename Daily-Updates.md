@@ -1,3 +1,26 @@
+## June 29, 2026
+_Monday_
+
+### 🔀 Pull Requests
+| # | Repository | Title | Status |
+|---|------------|-------|--------|
+| [#5068](https://github.com/NOAA-EMC/global-workflow/pull/5068) | global-workflow | (dev/gfs.v17) Remove `config.com` dependency from Global Workflow | ⬜ Draft |
+
+### 🐛 Issues
+_No issue activity for this date._
+
+### 🌿 Work in Progress
+| Repository (branch) | Work Description |
+|---------------------|------------------|
+| global-workflow (feature/gfsv17-config-com branch) | Refactor scripts to remove unnecessary imports and streamline COM templa… · update TMPL · remove crtm submodule |
+| GDASApp (feature/gfsv17-gdas_config_com-2 branch) | update TMPL · Remove CRTM subproject from source directory |
+
+
+### 💾 Work Summary
+Removed `config.com` dependency from Global Workflow in preparation for a cleaner architecture, as outlined in the open pull request [#5068](https://github.com/NOAA-EMC/global-workflow/pull/5068). Refactored scripts in the branch global-workflow/feature/gfsv17-config-com to eliminate unnecessary imports and streamline COM template handling. Updated TMPL and removed the crtm submodule, enhancing overall project efficiency. In GDASApp, worked on the branch GDASApp/feature/gfsv17-gdas_config_com-2 to further update TMPL and remove the CRTM subproject from the source directory, contributing to the transition away from legacy configurations.
+
+---
+
 ## June 26, 2026
 _Friday_
 
@@ -14,7 +37,6 @@ _No issue activity for this date._
 | Repository (branch) | Work Description |
 |---------------------|------------------|
 | global-workflow (feature/gfsv17-config-com branch) | Fix syntax error in logger initialization in exglobal_archive_vrfy.py |
-
 
 ### 💾 Work Summary
 Removed `config.com` dependency from Global Workflow in preparation for a cleaner configuration mechanism, as outlined in [#5068](https://github.com/NOAA-EMC/global-workflow/pull/5068). Addressed a syntax error in logger initialization within exglobal_archive_vrfy.py, ensuring proper logging functionality. Continued work on branch global-workflow/feature/gfsv17-config-com to further refine the logger initialization issue. Updated the hourly work log to reflect progress made on these tasks.
