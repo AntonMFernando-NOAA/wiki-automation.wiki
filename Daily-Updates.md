@@ -1,3 +1,25 @@
+## June 30, 2026
+_Tuesday_
+
+### 🔀 Pull Requests
+| # | Repository | Title | Status |
+|---|------------|-------|--------|
+| [#5068](https://github.com/NOAA-EMC/global-workflow/pull/5068) | global-workflow | (dev/gfs.v17) Remove `config.com` dependency from Global Workflow | ⬜ Draft |
+
+### 🐛 Issues
+_No issue activity for this date._
+
+### 🌿 Work in Progress
+| Repository (branch) | Work Description |
+|---------------------|------------------|
+| global-workflow (feature/gfsv17-config-com branch) | update GDAS app |
+
+
+### 💾 Work Summary
+Removed `config.com` dependency from Global Workflow in preparation for the ongoing transition to a more modern configuration mechanism. Focused on updating the GDASApp to eliminate legacy references, ensuring a smoother integration with the new system. Continued work on the branch global-workflow/feature/gfsv17-config-com, which involved further updates to the GDAS app to enhance functionality and performance. Maintained regular updates to the hourly work log, documenting progress and changes made throughout the day. Opened pull request [#5068](https://github.com/NOAA-EMC/global-workflow/pull/5068) to facilitate review and collaboration on the removal of the outdated configuration method.
+
+---
+
 ## June 29, 2026
 _Monday_
 
@@ -14,7 +36,6 @@ _No issue activity for this date._
 |---------------------|------------------|
 | global-workflow (feature/gfsv17-config-com branch) | Refactor scripts to remove unnecessary imports and streamline COM templa… · update TMPL · remove crtm submodule |
 | GDASApp (feature/gfsv17-gdas_config_com-2 branch) | update TMPL · Remove CRTM subproject from source directory |
-
 
 ### 💾 Work Summary
 Removed `config.com` dependency from Global Workflow in preparation for a cleaner architecture, as outlined in the open pull request [#5068](https://github.com/NOAA-EMC/global-workflow/pull/5068). Refactored scripts in the branch global-workflow/feature/gfsv17-config-com to eliminate unnecessary imports and streamline COM template handling. Updated TMPL and removed the crtm submodule, enhancing overall project efficiency. In GDASApp, worked on the branch GDASApp/feature/gfsv17-gdas_config_com-2 to further update TMPL and remove the CRTM subproject from the source directory, contributing to the transition away from legacy configurations.
