@@ -1,5 +1,12 @@
 # Progress Report
 
+- **June 2026**:
+  - Merged updates in [global-workflow PR #5039](https://github.com/NOAA-EMC/global-workflow/pull/5039) to replace CDATE variable with PDY and cyc throughout the codebase, enhancing consistency in date handling.
+  - Completed renaming of GDAS/ENKFGDAS ocean output prefix in [global-workflow PR #5016](https://github.com/NOAA-EMC/global-workflow/pull/5016) to align output filenames with current standards.
+  - Added forecast manager configurations in [global-workflow PR #4980](https://github.com/NOAA-EMC/global-workflow/pull/4980) to the legacy config directory, ensuring compatibility with existing workflows.
+  - Engaged in multiple in-progress tasks in the gfs.v17 branch of GDASApp, focusing on updating COM template variables and removing obsolete subprojects.
+  - Reviewed [global-workflow PR #5038](https://github.com/NOAA-EMC/global-workflow/pull/5038) regarding the addition of MOM6 hourly output logs capability, providing feedback for further improvements.
+
 - **May 2026**:
   - Merged [global-workflow PR #4895](https://github.com/NOAA-EMC/global-workflow/pull/4895) to add informative error messages to all err_exit calls, addressing an issue flagged for GCAFS and removing err_exit calls from ush/ sc.
   - Worked on integrating the forecast manager for GCAFS in task definitions and scripts in the develop branch of global-workflow, including adding a fcst_manager step to config.resources.
