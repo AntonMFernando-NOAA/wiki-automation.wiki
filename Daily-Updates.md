@@ -1,3 +1,29 @@
+## July 1, 2026
+_Wednesday_
+
+### 🔀 Pull Requests
+| # | Repository | Title | Status |
+|---|------------|-------|--------|
+| [#5087](https://github.com/NOAA-EMC/global-workflow/pull/5087) | global-workflow | Remove hard-coded paths from `obsprep/obsdb` | 🟢 Open |
+| [#2183](https://github.com/NOAA-EMC/GDASApp/pull/2183) | GDASApp | Remove `config.com` dependency from GDASApp | 🟢 Open |
+| [#5068](https://github.com/NOAA-EMC/global-workflow/pull/5068) | global-workflow | (dev/gfs.v17) Remove `config.com` dependency from Global Workflow | 🟢 Open |
+
+### 🐛 Issues
+_No issue activity for this date._
+
+### 🌿 Work in Progress
+| Repository (branch) | Work Description |
+|---------------------|------------------|
+| GDASApp (feature/gfsv17-gdas_config_com branch) | Refactor path variables in configuration files for clarity and consisten… · Refactor file paths in configuration templates for consistency and clari… |
+| global-workflow (feature/gfsv17-config-com branch) | update gdas app with COMIN-COMOUT vars · update subproject reference for gdas · refactor: update file path variable for wave GRIB2 products in gfswave.y… |
+| global-workflow (feature/gfsv17-hardcoded_files branch) | Refactor database initialization to use environment variable for DCOM di… · Update DCOMROOT environment variable handling in database initialization |
+
+
+### 💾 Work Summary
+Removed hard-coded paths from `obsprep/obsdb` in the global-workflow repository, replacing them with environment variable loading as part of ongoing improvements. Continued efforts to eliminate the legacy `config.com` dependency from both GDASApp and global-workflow, with significant refactoring of path variables in configuration files and templates for clarity and consistency. In-progress work on branches GDASApp/feature/gfsv17-gdas_config_com and global-workflow/feature/gfsv17-config-com focused on updating the GDAS app with COMIN-COMOUT variables and refining subproject references. Additional refactoring of database initialization to utilize environment variables for the DCOM directory occurred in global-workflow/feature/gfsv17-hardcoded_files, enhancing overall configuration management.
+
+---
+
 ## June 30, 2026
 _Tuesday_
 
@@ -13,7 +39,6 @@ _No issue activity for this date._
 | Repository (branch) | Work Description |
 |---------------------|------------------|
 | global-workflow (feature/gfsv17-config-com branch) | update GDAS app |
-
 
 ### 💾 Work Summary
 Removed `config.com` dependency from Global Workflow in preparation for the ongoing transition to a more modern configuration mechanism. Focused on updating the GDASApp to eliminate legacy references, ensuring a smoother integration with the new system. Continued work on the branch global-workflow/feature/gfsv17-config-com, which involved further updates to the GDAS app to enhance functionality and performance. Maintained regular updates to the hourly work log, documenting progress and changes made throughout the day. Opened pull request [#5068](https://github.com/NOAA-EMC/global-workflow/pull/5068) to facilitate review and collaboration on the removal of the outdated configuration method.
