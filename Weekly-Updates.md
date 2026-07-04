@@ -1,3 +1,27 @@
+## Week of 6/29/2026-7/3/2026
+_Automatically maintained log of weekly GitHub activity._
+
+### 🔀 Pull Requests
+| # | Repository | Title | Status |
+|---|------------|-------|--------|
+| [#5087](https://github.com/NOAA-EMC/global-workflow/pull/5087) | global-workflow | Remove hard-coded paths from `obsprep/obsdb` | 🟢 Open |
+| [#2183](https://github.com/NOAA-EMC/GDASApp/pull/2183) | GDASApp | Remove `config.com` dependency from GDASApp | 🟢 Open |
+| [#5068](https://github.com/NOAA-EMC/global-workflow/pull/5068) | global-workflow | (dev/gfs.v17) Remove `config.com` dependency from Global Workflow | 🟢 Open |
+
+### 🌿 Work in Progress
+| Repository (branch) | Work Description |
+|---------------------|------------------|
+| GDASApp (feature/gfsv17-gdas_config_com branch) | update TMPL · Remove CRTM subproject from source directory · Refactor path variables in configuration files for clarity and consisten… |
+| GDASApp (feature/gfsv17-gdas_config_com-2 branch) | update TMPL · Remove CRTM subproject from source directory |
+| global-workflow (feature/gfsv17-config-com branch) | Refactor scripts to remove unnecessary imports and streamline COM templa… · update TMPL · remove crtm submodule |
+| global-workflow (feature/gfsv17-hardcoded_files branch) | Refactor database initialization to use environment variable for DCOM di… · Update DCOMROOT environment variable handling in database initialization |
+
+
+### 💾 Work Summary
+Removed hard-coded paths from `obsprep/obsdb` in [#5087](https://github.com/NOAA-EMC/global-workflow/pull/5087), transitioning to environment variable loading. Continued efforts to eliminate the legacy `config.com` dependency in GDASApp through ongoing work in the branch GDASApp/feature/gfsv17-gdas_config_com, which included updating templates and refactoring path variables for clarity and consistency. In parallel, addressed similar changes in the global-workflow repository by working on the branch global-workflow/feature/gfsv17-config-com, focusing on script refactoring to streamline COM template handling and removing unnecessary imports. Progress was also made on database initialization refactoring to utilize environment variables for DCOM directory handling in the branch global-workflow/feature/gfsv17-hardcoded_files.
+
+---
+
 ## Week of 6/22/2026-6/26/2026
 _Automatically maintained log of weekly GitHub activity._
 
@@ -15,7 +39,6 @@ _Automatically maintained log of weekly GitHub activity._
 | global-workflow (feature/gfsv17-config-com branch) | (dev/gfs.v17) Replace or Remove CDATE variable with PDY and cyc througho… · Refactor COM path templates: replace config.com with com_paths.py for be… · Remove nexus.fd submodule from index - not part of config-com feature |
 | global-workflow (feature/gfsv17-hardcoded_files branch) | (dev/gfs.v17) Replace or Remove CDATE variable with PDY and cyc througho… |
 | GDASApp (feature/gfsv17-gdas_config_com branch) | Update COM template variables in workflow scripts · Remove CRTM subproject from source directory · Remove gsibec subproject from source directory |
-
 
 ### 💾 Work Summary
 Merged [#5039](https://github.com/NOAA-EMC/global-workflow/pull/5039) in global-workflow, which replaced internal usage of CDATE with ${PDY}${cyc} throughout the codebase. Worked on removing the legacy `config.com` dependency in both GDASApp and global-workflow, with ongoing efforts in branches global-workflow/feature/gfsv17-config-com and GDASApp/feature/gfsv17-gdas_config_com. Refactored COM path templates for better management and clarity, while also addressing submodule removals in global-workflow. Continued to refine variable assignments for consistency across job scripts in the global-workflow/feature/gfsv17-com branch.
