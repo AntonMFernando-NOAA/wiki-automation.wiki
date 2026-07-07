@@ -1,3 +1,26 @@
+## July 6, 2026
+_Monday_
+
+### 🔀 Pull Requests
+| # | Repository | Title | Status |
+|---|------------|-------|--------|
+| [#5087](https://github.com/NOAA-EMC/global-workflow/pull/5087) | global-workflow | Remove hard-coded paths from `obsprep/obsdb` | 🟣 Merged |
+| [#5094](https://github.com/NOAA-EMC/global-workflow/pull/5094) | global-workflow | Align AWIPS 20km forecast-hour fanout with parm-file frequency | ⬜ Draft |
+
+### 🐛 Issues
+_No issue activity for this date._
+
+### 🌿 Work in Progress
+| Repository (branch) | Work Description |
+|---------------------|------------------|
+| global-workflow (feature/gfsv17-awips branch) | Remove hard-coded paths from `obsprep/obsdb` (#5087) · feat(gfs/awips): Add FHOUT_HF_GFS_AWIPS override for high-frequency outp… · feat(gfs/awips): Add FHOUT_GFS_AWIPS and FHMAX_HF_GFS_AWIPS overrides |
+
+
+### 💾 Work Summary
+Merged [#5087](https://github.com/NOAA-EMC/global-workflow/pull/5087) in global-workflow, which removed hard-coded paths from `obsprep/obsdb`, enabling the use of environment variables for path management. Continued work on [#5094](https://github.com/NOAA-EMC/global-workflow/pull/5094) to align the AWIPS 20km forecast-hour fanout with the frequency of input parm files. In-progress work on branch global-workflow/feature/gfsv17-awips involved the addition of high-frequency output overrides, including FHOUT_HF_GFS_AWIPS, FHOUT_GFS_AWIPS, and FHMAX_HF_GFS_AWIPS, along with updates to gfs_tasks.py.
+
+---
+
 ## July 3, 2026
 _Friday_
 
