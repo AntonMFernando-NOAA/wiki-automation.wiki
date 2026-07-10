@@ -1,3 +1,27 @@
+## July 9, 2026
+_Thursday_
+
+### 🔀 Pull Requests
+| # | Repository | Title | Status |
+|---|------------|-------|--------|
+| [#5112](https://github.com/NOAA-EMC/global-workflow/pull/5112) | global-workflow | (develop) Rename GDAS/ENKFGDAS ocean output prefix from ocn_da to ocn | ⬜ Draft |
+| [#76](https://github.com/NOAA-EMC/wxflow/pull/76) | wxflow | Add `copy_safe` action to FileHandler | ⬜ Draft |
+
+### 🐛 Issues
+_No issue activity for this date._
+
+### 🌿 Work in Progress
+| Repository (branch) | Work Description |
+|---------------------|------------------|
+| global-workflow (feature/dev-ocn-logs branch) | fix(ufs): Remove "_da" suffix from MOM6 ocean output filenames |
+| wxflow (feature/cpsafe branch) | fix(file_utils): Add directory validation to FileHandler._safe_cp · test(file_utils): Add comprehensive tests for copy_safe operation |
+
+
+### 💾 Work Summary
+Renamed the GDAS/ENKFGDAS ocean output prefix from ocn_da to ocn in the global-workflow repository, aligning output filenames with established standards. Added a `copy_safe` action to FileHandler in the wxflow repository, enhancing file management capabilities by introducing a third copy operation alongside existing methods. Worked on branch global-workflow/feature/dev-ocn-logs to implement the removal of the "_da" suffix from MOM6 ocean output filenames, ensuring consistency across outputs. Continued development on branch wxflow/feature/cpsafe, which included adding directory validation to FileHandler._safe_cp and comprehensive tests for the new copy_safe operation, improving the robustness of file handling processes.
+
+---
+
 ## July 8, 2026
 _Wednesday_
 
