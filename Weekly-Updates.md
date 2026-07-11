@@ -1,3 +1,30 @@
+## Week of 7/6/2026-7/10/2026
+_Automatically maintained log of weekly GitHub activity._
+
+### 🔀 Pull Requests
+| # | Repository | Title | Status |
+|---|------------|-------|--------|
+| [#5087](https://github.com/NOAA-EMC/global-workflow/pull/5087) | global-workflow | Remove hard-coded paths from `obsprep/obsdb` | 🟣 Merged |
+| [#5112](https://github.com/NOAA-EMC/global-workflow/pull/5112) | global-workflow | (develop) Rename GDAS/ENKFGDAS ocean output prefix from ocn_da to ocn | 🟢 Open |
+| [#76](https://github.com/NOAA-EMC/wxflow/pull/76) | wxflow | Add `copy_safe` action to FileHandler | 🟢 Open |
+| [#5094](https://github.com/NOAA-EMC/global-workflow/pull/5094) | global-workflow | (dev/gfs.v17) Align AWIPS 20km forecast-hour fanout with parm-file frequency | 🟢 Open |
+| [#5068](https://github.com/NOAA-EMC/global-workflow/pull/5068) | global-workflow | (dev/gfs.v17) Remove `config.com` dependency from Global Workflow | 🟢 Open |
+
+### 🌿 Work in Progress
+| Repository (branch) | Work Description |
+|---------------------|------------------|
+| global-workflow (feature/dev-ocn-logs branch) | fix(ufs): Remove "_da" suffix from MOM6 ocean output filenames |
+| global-workflow (feature/gfsv17-awips branch) | Remove hard-coded paths from `obsprep/obsdb` (#5087) · feat(gfs/awips): Add FHOUT_HF_GFS_AWIPS override for high-frequency outp… · feat(gfs/awips): Add FHOUT_GFS_AWIPS and FHMAX_HF_GFS_AWIPS overrides |
+| global-workflow (feature/gfsv17-config-com branch) | Remove hard-coded paths from `obsprep/obsdb` (#5087) · refactor: remove unused RTOFS and TCVITAL COM template variables |
+| global-workflow (feature/gfsv17-gsidiag branch) | Remove hard-coded paths from `obsprep/obsdb` (#5087) · feat(gsidiag): Add temporary diagnostic cleanup with retention policy · feat(gsidiag): Remove unit test and streamline diagnostic cleanup logic |
+| wxflow (feature/cpsafe branch) | feat(fsutils): Add cpfs function for safe atomic file copy operations · refactor(fsutils): Move cpfs implementation to FileHandler._safe_cp · test: Remove copy_safe test cases |
+
+
+### 💾 Work Summary
+Removed hard-coded paths from `obsprep/obsdb` in [#5087](https://github.com/NOAA-EMC/global-workflow/pull/5087) to enhance configurability. Continued work in the global-workflow repository on renaming GDAS/ENKFGDAS ocean output prefixes and aligning AWIPS forecast-hour fanout with parameter file frequency, with several related tasks in progress. In wxflow, added a `copy_safe` action to `FileHandler` for improved file operations and refactored the implementation to enhance functionality. Reviewed [#5068](https://github.com/NOAA-EMC/global-workflow/pull/5068) to provide feedback on the removal of legacy configuration dependencies. Comprehensive testing and validation efforts were initiated for the new features in wxflow.
+
+---
+
 ## Week of 6/29/2026-7/3/2026
 _Automatically maintained log of weekly GitHub activity._
 
@@ -15,7 +42,6 @@ _Automatically maintained log of weekly GitHub activity._
 | GDASApp (feature/gfsv17-gdas_config_com-2 branch) | update TMPL · Remove CRTM subproject from source directory |
 | global-workflow (feature/gfsv17-config-com branch) | Refactor scripts to remove unnecessary imports and streamline COM templa… · update TMPL · remove crtm submodule |
 | global-workflow (feature/gfsv17-hardcoded_files branch) | Refactor database initialization to use environment variable for DCOM di… · Update DCOMROOT environment variable handling in database initialization |
-
 
 ### 💾 Work Summary
 Removed hard-coded paths from `obsprep/obsdb` in [#5087](https://github.com/NOAA-EMC/global-workflow/pull/5087), transitioning to environment variable loading. Continued efforts to eliminate the legacy `config.com` dependency in GDASApp through ongoing work in the branch GDASApp/feature/gfsv17-gdas_config_com, which included updating templates and refactoring path variables for clarity and consistency. In parallel, addressed similar changes in the global-workflow repository by working on the branch global-workflow/feature/gfsv17-config-com, focusing on script refactoring to streamline COM template handling and removing unnecessary imports. Progress was also made on database initialization refactoring to utilize environment variables for DCOM directory handling in the branch global-workflow/feature/gfsv17-hardcoded_files.
