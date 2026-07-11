@@ -1,3 +1,26 @@
+## July 10, 2026
+_Friday_
+
+### 🔀 Pull Requests
+| # | Repository | Title | Status |
+|---|------------|-------|--------|
+| [#5068](https://github.com/NOAA-EMC/global-workflow/pull/5068) | global-workflow | (dev/gfs.v17) Remove `config.com` dependency from Global Workflow | 🟢 Open |
+
+### 🐛 Issues
+_No issue activity for this date._
+
+### 🌿 Work in Progress
+| Repository (branch) | Work Description |
+|---------------------|------------------|
+| global-workflow (feature/gfsv17-config-com branch) | refactor: remove unused RTOFS and TCVITAL COM template variables |
+| global-workflow (feature/gfsv17-gsidiag branch) | feat(gsidiag): Add temporary diagnostic cleanup with retention policy · feat(gsidiag): Remove unit test and streamline diagnostic cleanup logic |
+
+
+### 💾 Work Summary
+Removed `config.com` dependency from Global Workflow in the open pull request [#5068](https://github.com/NOAA-EMC/global-workflow/pull/5068), addressing legacy configuration mechanisms. Refactored unused RTOFS and TCVITAL COM template variables in the branch global-workflow/feature/gfsv17-config-com. In the branch global-workflow/feature/gfsv17-gsidiag, added temporary diagnostic cleanup with a retention policy and streamlined diagnostic cleanup logic while removing the associated unit test. These changes aim to modernize the workflow and improve overall efficiency in the Global Workflow repository.
+
+---
+
 ## July 9, 2026
 _Thursday_
 
@@ -15,7 +38,6 @@ _No issue activity for this date._
 |---------------------|------------------|
 | global-workflow (feature/dev-ocn-logs branch) | fix(ufs): Remove "_da" suffix from MOM6 ocean output filenames |
 | wxflow (feature/cpsafe branch) | fix(file_utils): Add directory validation to FileHandler._safe_cp · test(file_utils): Add comprehensive tests for copy_safe operation |
-
 
 ### 💾 Work Summary
 Renamed the GDAS/ENKFGDAS ocean output prefix from ocn_da to ocn in the global-workflow repository, aligning output filenames with established standards. Added a `copy_safe` action to FileHandler in the wxflow repository, enhancing file management capabilities by introducing a third copy operation alongside existing methods. Worked on branch global-workflow/feature/dev-ocn-logs to implement the removal of the "_da" suffix from MOM6 ocean output filenames, ensuring consistency across outputs. Continued development on branch wxflow/feature/cpsafe, which included adding directory validation to FileHandler._safe_cp and comprehensive tests for the new copy_safe operation, improving the robustness of file handling processes.
