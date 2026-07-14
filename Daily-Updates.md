@@ -1,3 +1,26 @@
+## July 13, 2026
+_Monday_
+
+### 🔀 Pull Requests
+| # | Repository | Title | Status |
+|---|------------|-------|--------|
+| [#5068](https://github.com/NOAA-EMC/global-workflow/pull/5068) | global-workflow | (dev/gfs.v17) Remove `config.com` dependency from Global Workflow | 🟢 Open |
+
+### 🐛 Issues
+_No issue activity for this date._
+
+### 🌿 Work in Progress
+| Repository (branch) | Work Description |
+|---------------------|------------------|
+| global-workflow (feature/gfsv17-config-com branch) | docs(com_paths): simplify module docstring |
+| global-workflow (feature/gfsv17-gsidiag branch) | fix(remove_temp_diags.sh): Make flag comparison case-insensitive and imp… · fix(archive): Update copy operation to use safe mode in expdir.yaml |
+
+
+### 💾 Work Summary
+Removed `config.com` dependency from Global Workflow in the open pull request [#5068](https://github.com/NOAA-EMC/global-workflow/pull/5068), aiming to eliminate legacy configuration mechanisms. Simplified the module docstring in the branch global-workflow/feature/gfsv17-config-com to enhance clarity and maintainability. In the branch global-workflow/feature/gfsv17-gsidiag, improved the script remove_temp_diags.sh by making flag comparisons case-insensitive and enhancing fail-safe behavior. Updated the copy operation in expdir.yaml to use safe mode, ensuring more reliable archiving processes.
+
+---
+
 ## July 10, 2026
 _Friday_
 
@@ -14,7 +37,6 @@ _No issue activity for this date._
 |---------------------|------------------|
 | global-workflow (feature/gfsv17-config-com branch) | refactor: remove unused RTOFS and TCVITAL COM template variables |
 | global-workflow (feature/gfsv17-gsidiag branch) | feat(gsidiag): Add temporary diagnostic cleanup with retention policy · feat(gsidiag): Remove unit test and streamline diagnostic cleanup logic |
-
 
 ### 💾 Work Summary
 Removed `config.com` dependency from Global Workflow in the open pull request [#5068](https://github.com/NOAA-EMC/global-workflow/pull/5068), addressing legacy configuration mechanisms. Refactored unused RTOFS and TCVITAL COM template variables in the branch global-workflow/feature/gfsv17-config-com. In the branch global-workflow/feature/gfsv17-gsidiag, added temporary diagnostic cleanup with a retention policy and streamlined diagnostic cleanup logic while removing the associated unit test. These changes aim to modernize the workflow and improve overall efficiency in the Global Workflow repository.
