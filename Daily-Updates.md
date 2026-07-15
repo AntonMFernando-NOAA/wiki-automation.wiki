@@ -1,3 +1,31 @@
+## July 14, 2026
+_Tuesday_
+
+### 🔀 Pull Requests
+| # | Repository | Title | Status |
+|---|------------|-------|--------|
+| [#5112](https://github.com/NOAA-EMC/global-workflow/pull/5112) | global-workflow | (develop) Rename GDAS/ENKFGDAS ocean output prefix from ocn_da to ocn | 🟣 Merged |
+| [#5134](https://github.com/NOAA-EMC/global-workflow/pull/5134) | global-workflow | Clean up shared GSI diagnostic staging directory | ⬜ Draft |
+| [#5132](https://github.com/NOAA-EMC/global-workflow/pull/5132) | global-workflow | Remove tropical cyclone relocation from the tropcy QC job | ⬜ Draft |
+| [#2183](https://github.com/NOAA-EMC/GDASApp/pull/2183) | GDASApp | Remove `config.com` dependency from GDASApp | 🟢 Open |
+
+### 🐛 Issues
+| # | Repository | Title | Status |
+|---|------------|-------|--------|
+| [#5129](https://github.com/NOAA-EMC/global-workflow/issues/5129) | global-workflow | (dev/gfs.v17) Eliminate duplicated per-product scan/release blocks in `exglobal_fsm.sh` | 🟢 Open |
+
+### 🌿 Work in Progress
+| Repository (branch) | Work Description |
+|---------------------|------------------|
+| global-workflow (feature/gfsv17-reloc branch) | feat(tropcy): consolidate tropical cyclone QC, remove relocation process… |
+| GDASApp (feature/gfsv17-gdas_config_com branch) | refactor(snow): Rename path variable for clarity in snow analysis config |
+
+
+### 💾 Work Summary
+Merged [#5112](https://github.com/NOAA-EMC/global-workflow/pull/5112) in global-workflow to rename the GDAS/ENKFGDAS ocean output prefix for consistency in output filenames. Continued work on branch global-workflow/feature/gfsv17-reloc to consolidate tropical cyclone QC processes and remove unnecessary relocation processing. Progressed on branch GDASApp/feature/gfsv17-gdas_config_com to refactor the snow analysis configuration by renaming a path variable for improved clarity. Reviewed [#5125](https://github.com/NOAA-EMC/global-workflow/pull/5125) in global-workflow, providing comments on fixes related to undefined FSM array indexes and completion logs. Opened [#5132](https://github.com/NOAA-EMC/global-workflow/pull/5132) in global-workflow to remove the inactive tropical cyclone relocation from the QC job. Opened [#2183](https://github.com/NOAA-EMC/GDASApp/pull/2183) in GDASApp to eliminate the legacy `config.com` dependency.
+
+---
+
 ## July 13, 2026
 _Monday_
 
@@ -14,7 +42,6 @@ _No issue activity for this date._
 |---------------------|------------------|
 | global-workflow (feature/gfsv17-config-com branch) | docs(com_paths): simplify module docstring |
 | global-workflow (feature/gfsv17-gsidiag branch) | fix(remove_temp_diags.sh): Make flag comparison case-insensitive and imp… · fix(archive): Update copy operation to use safe mode in expdir.yaml |
-
 
 ### 💾 Work Summary
 Removed `config.com` dependency from Global Workflow in the open pull request [#5068](https://github.com/NOAA-EMC/global-workflow/pull/5068), aiming to eliminate legacy configuration mechanisms. Simplified the module docstring in the branch global-workflow/feature/gfsv17-config-com to enhance clarity and maintainability. In the branch global-workflow/feature/gfsv17-gsidiag, improved the script remove_temp_diags.sh by making flag comparisons case-insensitive and enhancing fail-safe behavior. Updated the copy operation in expdir.yaml to use safe mode, ensuring more reliable archiving processes.
