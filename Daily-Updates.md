@@ -1,3 +1,29 @@
+## July 15, 2026
+_Wednesday_
+
+### 🔀 Pull Requests
+| # | Repository | Title | Status |
+|---|------------|-------|--------|
+| [#5134](https://github.com/NOAA-EMC/global-workflow/pull/5134) | global-workflow | Clean up shared GSI diagnostic staging directory | ⬜ Draft |
+| [#5132](https://github.com/NOAA-EMC/global-workflow/pull/5132) | global-workflow | Remove tropical cyclone relocation from the tropcy QC job | ⬜ Draft |
+
+### 🐛 Issues
+| # | Repository | Title | Status |
+|---|------------|-------|--------|
+| [#5129](https://github.com/NOAA-EMC/global-workflow/issues/5129) | global-workflow | (dev/gfs.v17) Eliminate duplicated per-product scan/release blocks in `exglobal_fsm.sh` `GFS v17 - GW Team` | 🟢 Open |
+
+### 🌿 Work in Progress
+| Repository (branch) | Work Description |
+|---------------------|------------------|
+| global-workflow (feature/gfsv17-gsidiag branch) | test(gsidiag): Add instrumentation for cleanup verification · chore(gfs-diags): Enable temporary diagnostic retention for testing · feat(tropcy): Add copy_back control switch for tcvitals archiving |
+| global-workflow (feature/gfsv17-reloc branch) | revert once testing complete · revert once the testing done · revert after testing |
+
+
+### 💾 Work Summary
+Cleaned up the shared GSI diagnostic staging directory in the open PR [#5134](https://github.com/NOAA-EMC/global-workflow/pull/5134) and worked on removing tropical cyclone relocation from the tropcy QC job in the open PR [#5132](https://github.com/NOAA-EMC/global-workflow/pull/5132). Added instrumentation for cleanup verification and enabled temporary diagnostic retention for testing in the branch global-workflow/feature/gfsv17-gsidiag. Implemented a copy_back control switch for tcvitals archiving while also preparing for reverts in the branch global-workflow/feature/gfsv17-reloc. Addressed several fixes related to the copy_back condition and simplified checks for RUN_ENVIR in the ongoing work, enhancing the overall functionality and reliability of the global-workflow project.
+
+---
+
 ## July 14, 2026
 _Tuesday_
 
@@ -19,7 +45,6 @@ _Tuesday_
 |---------------------|------------------|
 | global-workflow (feature/gfsv17-reloc branch) | feat(tropcy): consolidate tropical cyclone QC, remove relocation process… |
 | GDASApp (feature/gfsv17-gdas_config_com branch) | refactor(snow): Rename path variable for clarity in snow analysis config |
-
 
 ### 💾 Work Summary
 Merged [#5112](https://github.com/NOAA-EMC/global-workflow/pull/5112) in global-workflow to rename the GDAS/ENKFGDAS ocean output prefix for consistency in output filenames. Continued work on branch global-workflow/feature/gfsv17-reloc to consolidate tropical cyclone QC processes and remove unnecessary relocation processing. Progressed on branch GDASApp/feature/gfsv17-gdas_config_com to refactor the snow analysis configuration by renaming a path variable for improved clarity. Reviewed [#5125](https://github.com/NOAA-EMC/global-workflow/pull/5125) in global-workflow, providing comments on fixes related to undefined FSM array indexes and completion logs. Opened [#5132](https://github.com/NOAA-EMC/global-workflow/pull/5132) in global-workflow to remove the inactive tropical cyclone relocation from the QC job. Opened [#2183](https://github.com/NOAA-EMC/GDASApp/pull/2183) in GDASApp to eliminate the legacy `config.com` dependency.
