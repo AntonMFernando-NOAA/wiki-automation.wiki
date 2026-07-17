@@ -1,3 +1,30 @@
+## July 16, 2026
+_Thursday_
+
+### 🔀 Pull Requests
+| # | Repository | Title | Status |
+|---|------------|-------|--------|
+| [#76](https://github.com/NOAA-EMC/wxflow/pull/76) | wxflow | Add `copy_safe` action to FileHandler | 🟣 Merged |
+| [#5094](https://github.com/NOAA-EMC/global-workflow/pull/5094) | global-workflow | (dev/gfs.v17) Align AWIPS 20km forecast-hour fanout with parm-file frequency | 🟣 Merged |
+| [#5134](https://github.com/NOAA-EMC/global-workflow/pull/5134) | global-workflow | Clean up shared GSI diagnostic staging directory | ⬜ Draft |
+| [#5132](https://github.com/NOAA-EMC/global-workflow/pull/5132) | global-workflow | Remove tropical cyclone relocation from the tropcy QC job | ⬜ Draft |
+
+### 🐛 Issues
+_No issue activity for this date._
+
+### 🌿 Work in Progress
+| Repository (branch) | Work Description |
+|---------------------|------------------|
+| global-workflow (feature/dev-awips branch) | feat(gfs): Add AWIPS-specific forecast hour configuration |
+| global-workflow (feature/gfsv17-gsidiag branch) | (dev/gfs.v17) Align AWIPS 20km forecast-hour fanout with parm-file frequ… · Revert "update wxflow" · Revert "fix(archive): Update copy operation to use safe mode in expdir.y… |
+| global-workflow (feature/gfsv17-reloc branch) | feat(workflow): Add envir variable to rocoto task environment · revert when done |
+
+
+### 💾 Work Summary
+Merged [#76](https://github.com/NOAA-EMC/wxflow/pull/76) to add a `copy_safe` action to `FileHandler`, enhancing file staging capabilities. Merged [#5094](https://github.com/NOAA-EMC/global-workflow/pull/5094) to align AWIPS 20km forecast-hour fanout with parm-file frequency, ensuring proper job execution intervals. Continued work in the global-workflow/feature/dev-awips branch to implement AWIPS-specific forecast hour configuration. In the global-workflow/feature/gfsv17-gsidiag branch, aligned AWIPS 20km forecast-hour fanout with parm-file frequency and reverted previous updates to maintain stability. Progressed on the global-workflow/feature/gfsv17-reloc branch by adding an environment variable to the rocoto task environment, with plans to revert changes when finalized.
+
+---
+
 ## July 15, 2026
 _Wednesday_
 
@@ -17,7 +44,6 @@ _Wednesday_
 |---------------------|------------------|
 | global-workflow (feature/gfsv17-gsidiag branch) | test(gsidiag): Add instrumentation for cleanup verification · chore(gfs-diags): Enable temporary diagnostic retention for testing · feat(tropcy): Add copy_back control switch for tcvitals archiving |
 | global-workflow (feature/gfsv17-reloc branch) | revert once testing complete · revert once the testing done · revert after testing |
-
 
 ### 💾 Work Summary
 Cleaned up the shared GSI diagnostic staging directory in the open PR [#5134](https://github.com/NOAA-EMC/global-workflow/pull/5134) and worked on removing tropical cyclone relocation from the tropcy QC job in the open PR [#5132](https://github.com/NOAA-EMC/global-workflow/pull/5132). Added instrumentation for cleanup verification and enabled temporary diagnostic retention for testing in the branch global-workflow/feature/gfsv17-gsidiag. Implemented a copy_back control switch for tcvitals archiving while also preparing for reverts in the branch global-workflow/feature/gfsv17-reloc. Addressed several fixes related to the copy_back condition and simplified checks for RUN_ENVIR in the ongoing work, enhancing the overall functionality and reliability of the global-workflow project.
