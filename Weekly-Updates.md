@@ -1,3 +1,32 @@
+## Week of 7/13/2026-7/17/2026
+_Automatically maintained log of weekly GitHub activity._
+
+### 🔀 Pull Requests
+| # | Repository | Title | Status |
+|---|------------|-------|--------|
+| [#5112](https://github.com/NOAA-EMC/global-workflow/pull/5112) | global-workflow | (develop) Rename GDAS/ENKFGDAS ocean output prefix from ocn_da to ocn | 🟣 Merged |
+| [#76](https://github.com/NOAA-EMC/wxflow/pull/76) | wxflow | Add `copy_safe` action to FileHandler | 🟣 Merged |
+| [#5094](https://github.com/NOAA-EMC/global-workflow/pull/5094) | global-workflow | (dev/gfs.v17) Align AWIPS 20km forecast-hour fanout with parm-file frequency | 🟣 Merged |
+| [#5134](https://github.com/NOAA-EMC/global-workflow/pull/5134) | global-workflow | Clean up shared GSI diagnostic staging directory | ⬜ Draft |
+| [#5132](https://github.com/NOAA-EMC/global-workflow/pull/5132) | global-workflow | Remove tropical cyclone relocation from the tropcy QC job | ⬜ Draft |
+| [#2183](https://github.com/NOAA-EMC/GDASApp/pull/2183) | GDASApp | Remove `config.com` dependency from GDASApp | 🟢 Open |
+| [#5068](https://github.com/NOAA-EMC/global-workflow/pull/5068) | global-workflow | (dev/gfs.v17) Remove `config.com` dependency from Global Workflow | 🟢 Open |
+
+### 🌿 Work in Progress
+| Repository (branch) | Work Description |
+|---------------------|------------------|
+| global-workflow (feature/dev-awips branch) | feat(gfs): Add AWIPS-specific forecast hour configuration |
+| global-workflow (feature/gfsv17-config-com branch) | docs(com_paths): simplify module docstring |
+| global-workflow (feature/gfsv17-gsidiag branch) | fix(remove_temp_diags.sh): Make flag comparison case-insensitive and imp… · fix(archive): Update copy operation to use safe mode in expdir.yaml · test(gsidiag): Add instrumentation for cleanup verification |
+| global-workflow (feature/gfsv17-reloc branch) | feat(tropcy): consolidate tropical cyclone QC, remove relocation process… · revert once testing complete · revert once the testing done |
+| GDASApp (feature/gfsv17-gdas_config_com branch) | refactor(snow): Rename path variable for clarity in snow analysis config |
+
+
+### 💾 Work Summary
+Merged several pull requests in the global-workflow repository, including renaming the GDAS/ENKFGDAS ocean output prefix and aligning AWIPS 20km forecast-hour fanout with parm-file frequency. Added a `copy_safe` action to the FileHandler in wxflow. Continued work on various branches in global-workflow, focusing on AWIPS-specific forecast hour configuration and simplifying module documentation. Addressed issues related to duplicated scan/release blocks in the workflow. Reviewed and commented on pull requests, including [#5132](https://github.com/NOAA-EMC/global-workflow/pull/5132) and [#5125](https://github.com/NOAA-EMC/global-workflow/pull/5125).
+
+---
+
 ## Week of 7/6/2026-7/10/2026
 _Automatically maintained log of weekly GitHub activity._
 
@@ -18,7 +47,6 @@ _Automatically maintained log of weekly GitHub activity._
 | global-workflow (feature/gfsv17-config-com branch) | Remove hard-coded paths from `obsprep/obsdb` (#5087) · refactor: remove unused RTOFS and TCVITAL COM template variables |
 | global-workflow (feature/gfsv17-gsidiag branch) | Remove hard-coded paths from `obsprep/obsdb` (#5087) · feat(gsidiag): Add temporary diagnostic cleanup with retention policy · feat(gsidiag): Remove unit test and streamline diagnostic cleanup logic |
 | wxflow (feature/cpsafe branch) | feat(fsutils): Add cpfs function for safe atomic file copy operations · refactor(fsutils): Move cpfs implementation to FileHandler._safe_cp · test: Remove copy_safe test cases |
-
 
 ### 💾 Work Summary
 Removed hard-coded paths from `obsprep/obsdb` in [#5087](https://github.com/NOAA-EMC/global-workflow/pull/5087) to enhance configurability. Continued work in the global-workflow repository on renaming GDAS/ENKFGDAS ocean output prefixes and aligning AWIPS forecast-hour fanout with parameter file frequency, with several related tasks in progress. In wxflow, added a `copy_safe` action to `FileHandler` for improved file operations and refactored the implementation to enhance functionality. Reviewed [#5068](https://github.com/NOAA-EMC/global-workflow/pull/5068) to provide feedback on the removal of legacy configuration dependencies. Comprehensive testing and validation efforts were initiated for the new features in wxflow.
