@@ -1,3 +1,27 @@
+## July 17, 2026
+_Friday_
+
+### 🔀 Pull Requests
+| # | Repository | Title | Status |
+|---|------------|-------|--------|
+| [#5134](https://github.com/NOAA-EMC/global-workflow/pull/5134) | global-workflow | Clean up shared GSI diagnostic staging directory | ⬜ Draft |
+| [#5132](https://github.com/NOAA-EMC/global-workflow/pull/5132) | global-workflow | Remove tropical cyclone relocation from the tropcy QC job | ⬜ Draft |
+
+### 🐛 Issues
+_No issue activity for this date._
+
+### 🌿 Work in Progress
+| Repository (branch) | Work Description |
+|---------------------|------------------|
+| global-workflow (feature/gfsv17-gsidiag branch) | chore(gfs-diags): Revert temporary diagnostic retention to default |
+| global-workflow (feature/gfsv17-reloc branch) | Update NTC bulletin generation for parallel environments · Update dev/scripts/exgfs_wave_prdgen_bulls.sh · Fix SHELLOPTS handling in bulletin generation script |
+
+
+### 💾 Work Summary
+Cleaned up the shared GSI diagnostic staging directory in the open PR [#5134](https://github.com/NOAA-EMC/global-workflow/pull/5134) and removed tropical cyclone relocation from the tropcy QC job in the open PR [#5132](https://github.com/NOAA-EMC/global-workflow/pull/5132). In the branch global-workflow/feature/gfsv17-gsidiag, reverted temporary diagnostic retention to default. In the branch global-workflow/feature/gfsv17-reloc, updated NTC bulletin generation for parallel environments, modified the script dev/scripts/exgfs_wave_prdgen_bulls.sh, and fixed SHELLOPTS handling in the bulletin generation script. These changes aimed to enhance the functionality and reliability of the global-workflow system.
+
+---
+
 ## July 16, 2026
 _Thursday_
 
@@ -18,7 +42,6 @@ _No issue activity for this date._
 | global-workflow (feature/dev-awips branch) | feat(gfs): Add AWIPS-specific forecast hour configuration |
 | global-workflow (feature/gfsv17-gsidiag branch) | (dev/gfs.v17) Align AWIPS 20km forecast-hour fanout with parm-file frequ… · Revert "update wxflow" · Revert "fix(archive): Update copy operation to use safe mode in expdir.y… |
 | global-workflow (feature/gfsv17-reloc branch) | feat(workflow): Add envir variable to rocoto task environment · revert when done |
-
 
 ### 💾 Work Summary
 Merged [#76](https://github.com/NOAA-EMC/wxflow/pull/76) to add a `copy_safe` action to `FileHandler`, enhancing file staging capabilities. Merged [#5094](https://github.com/NOAA-EMC/global-workflow/pull/5094) to align AWIPS 20km forecast-hour fanout with parm-file frequency, ensuring proper job execution intervals. Continued work in the global-workflow/feature/dev-awips branch to implement AWIPS-specific forecast hour configuration. In the global-workflow/feature/gfsv17-gsidiag branch, aligned AWIPS 20km forecast-hour fanout with parm-file frequency and reverted previous updates to maintain stability. Progressed on the global-workflow/feature/gfsv17-reloc branch by adding an environment variable to the rocoto task environment, with plans to revert changes when finalized.
