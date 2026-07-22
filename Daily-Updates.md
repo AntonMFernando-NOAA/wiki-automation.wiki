@@ -1,3 +1,27 @@
+## July 21, 2026
+_Tuesday_
+
+### 🔀 Pull Requests
+| # | Repository | Title | Status |
+|---|------------|-------|--------|
+| [#5132](https://github.com/NOAA-EMC/global-workflow/pull/5132) | global-workflow | Remove tropical cyclone relocation from the tropcy QC job | 🟢 Open |
+| [#5068](https://github.com/NOAA-EMC/global-workflow/pull/5068) | global-workflow | (dev/gfs.v17) Remove `config.com` dependency from Global Workflow | 🟢 Open |
+
+### 🐛 Issues
+_No issue activity for this date._
+
+### 🌿 Work in Progress
+| Repository (branch) | Work Description |
+|---------------------|------------------|
+| global-workflow (feature/gfsv17-config-com branch) | chore(jobs,codeowners): update marine and snow analysis job configs |
+| global-workflow (feature/gfsv17-reloc branch) | Update dev/scripts/exglobal_atmos_tropcy_qc.sh · Update dev/parm/config/gfs/config.prep.j2 |
+
+
+### 💾 Work Summary
+Removed tropical cyclone relocation from the tropcy QC job in the open pull request [#5132](https://github.com/NOAA-EMC/global-workflow/pull/5132) to streamline the GFS/GDAS workflow, as the relocation feature had never been active. Worked on eliminating the `config.com` dependency from the Global Workflow in the open pull request [#5068](https://github.com/NOAA-EMC/global-workflow/pull/5068), addressing legacy configuration issues. Updated scripts and configuration files in the branch global-workflow/feature/gfsv17-reloc, focusing on the exglobal_atmos_tropcy_qc.sh script and the config.prep.j2 file. Continued work on job configuration updates in the branch global-workflow/feature/gfsv17-config-com, enhancing marine and snow analysis job settings.
+
+---
+
 ## July 20, 2026
 _Monday_
 
@@ -15,7 +39,6 @@ _No issue activity for this date._
 |---------------------|------------------|
 | global-workflow (feature/gfsv17-gsidiag branch) | revert after testing |
 | global-workflow (feature/gfsv17-reloc branch) | chore(wave): Remove trailing newline from bulletin generation script · chore(gfsv17): Update realtime test configuration and wave bulletin gene… · chore(gfsv17): Update s2sw_realtime test configuration |
-
 
 ### 💾 Work Summary
 Cleaned up the shared GSI diagnostic staging directory in the open pull request [#5134](https://github.com/NOAA-EMC/global-workflow/pull/5134) within the global-workflow repository, focusing on the analysis producer jobs `gdas_anal` and `enkfgdas_eobs`. Removed tropical cyclone relocation from the tropcy QC job in the open pull request [#5132](https://github.com/NOAA-EMC/global-workflow/pull/5132), addressing the hard-wired `DO_RELOCATE` setting in `config.prep`. Continued work on the branch global-workflow/feature/gfsv17-gsidiag, implementing a revert after testing, and on the branch global-workflow/feature/gfsv17-reloc, which included removing a trailing newline from the bulletin generation script and updating the realtime test configuration and wave bulletin generation.
