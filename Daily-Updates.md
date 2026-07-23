@@ -1,3 +1,23 @@
+## July 22, 2026
+_Wednesday_
+
+### 🔀 Pull Requests
+_No pull request activity for this date._
+
+### 🐛 Issues
+_No issue activity for this date._
+
+### 🌿 Work in Progress
+| Repository (branch) | Work Description |
+|---------------------|------------------|
+| global-workflow (feature/gfsv17-build branch) | ci: Remove GEFS/GCAFS cases and update build target for GFS-v17 profile |
+
+
+### 💾 Work Summary
+Added technical documentation for the MCP & Graph RAG ecosystem in the General-Knowledge repository, enhancing clarity and usability for future developers. Created MCP-RAG.md to provide detailed insights into the functionality and integration of the components. In the global-workflow repository, worked on the branch global-workflow/feature/gfsv17-build, where CI configurations were updated by removing GEFS/GCAFS cases and adjusting the build target for the GFS-v17 profile, ensuring compatibility and streamlining the build process for the latest version.
+
+---
+
 ## July 21, 2026
 _Tuesday_
 
@@ -15,7 +35,6 @@ _No issue activity for this date._
 |---------------------|------------------|
 | global-workflow (feature/gfsv17-config-com branch) | chore(jobs,codeowners): update marine and snow analysis job configs |
 | global-workflow (feature/gfsv17-reloc branch) | Update dev/scripts/exglobal_atmos_tropcy_qc.sh · Update dev/parm/config/gfs/config.prep.j2 |
-
 
 ### 💾 Work Summary
 Removed tropical cyclone relocation from the tropcy QC job in the open pull request [#5132](https://github.com/NOAA-EMC/global-workflow/pull/5132) to streamline the GFS/GDAS workflow, as the relocation feature had never been active. Worked on eliminating the `config.com` dependency from the Global Workflow in the open pull request [#5068](https://github.com/NOAA-EMC/global-workflow/pull/5068), addressing legacy configuration issues. Updated scripts and configuration files in the branch global-workflow/feature/gfsv17-reloc, focusing on the exglobal_atmos_tropcy_qc.sh script and the config.prep.j2 file. Continued work on job configuration updates in the branch global-workflow/feature/gfsv17-config-com, enhancing marine and snow analysis job settings.
