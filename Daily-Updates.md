@@ -1,3 +1,26 @@
+## July 24, 2026
+_Friday_
+
+### 🔀 Pull Requests
+| # | Repository | Title | Status |
+|---|------------|-------|--------|
+| [#5134](https://github.com/NOAA-EMC/global-workflow/pull/5134) | global-workflow | Clean up shared GSI diagnostic staging directory | 🟢 Open |
+
+### 🐛 Issues
+_No issue activity for this date._
+
+### 🌿 Work in Progress
+| Repository (branch) | Work Description |
+|---------------------|------------------|
+| global-workflow (feature/gfsv17-build branch) | chore(build): Remove GEFS/SFS/GCAFS components from "all" build target |
+| global-workflow (feature/gfsv17-gsidiag branch) | Set KEEP_TEMP_DIAGS to 'NO' · Change KEEP_TEMP_DIAGS to 'NO' in config.ediag · fix(gfs-diags): Remove temporary diagnostic retention test instrumentati… |
+
+
+### 💾 Work Summary
+Cleaned up the shared GSI diagnostic staging directory in the open pull request [#5134](https://github.com/NOAA-EMC/global-workflow/pull/5134) by setting `KEEP_TEMP_DIAGS` to 'NO' and modifying the configuration in `config.ediag`. Removed temporary diagnostic retention test instrumentation to streamline the diagnostic process. Continued work on the branch global-workflow/feature/gfsv17-build by removing GEFS/SFS/GCAFS components from the "all" build target, ensuring a more focused build process. In parallel, progressed on the branch global-workflow/feature/gfsv17-gsidiag, implementing similar changes to `KEEP_TEMP_DIAGS` and addressing diagnostic retention to enhance overall efficiency in the global-workflow repository.
+
+---
+
 ## July 23, 2026
 _Thursday_
 
