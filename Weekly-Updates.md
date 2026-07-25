@@ -1,3 +1,27 @@
+## Week of 7/20/2026-7/24/2026
+_Automatically maintained log of weekly GitHub activity._
+
+### 🔀 Pull Requests
+| # | Repository | Title | Status |
+|---|------------|-------|--------|
+| [#5134](https://github.com/NOAA-EMC/global-workflow/pull/5134) | global-workflow | Clean up shared GSI diagnostic staging directory | 🟢 Open |
+| [#5132](https://github.com/NOAA-EMC/global-workflow/pull/5132) | global-workflow | (dev/gfs.v17) Remove tropical cyclone relocation from the tropcy QC job | 🟢 Open |
+| [#5068](https://github.com/NOAA-EMC/global-workflow/pull/5068) | global-workflow | (dev/gfs.v17) Remove `config.com` dependency from Global Workflow | 🟢 Open |
+
+### 🌿 Work in Progress
+| Repository (branch) | Work Description |
+|---------------------|------------------|
+| global-workflow (feature/gfsv17-build branch) | ci: Remove GEFS/GCAFS cases and update build target for GFS-v17 profile · chore(build): Remove GEFS/SFS/GCAFS components from "all" build target |
+| global-workflow (feature/gfsv17-config-com branch) | chore(jobs,codeowners): update marine and snow analysis job configs |
+| global-workflow (feature/gfsv17-gsidiag branch) | revert after testing · Set KEEP_TEMP_DIAGS to 'NO' · Change KEEP_TEMP_DIAGS to 'NO' in config.ediag |
+| global-workflow (feature/gfsv17-reloc branch) | chore(wave): Remove trailing newline from bulletin generation script · chore(gfsv17): Update realtime test configuration and wave bulletin gene… · chore(gfsv17): Update s2sw_realtime test configuration |
+
+
+### 💾 Work Summary
+Worked on cleaning up the shared GSI diagnostic staging directory in [#5134](https://github.com/NOAA-EMC/global-workflow/pull/5134) and removing tropical cyclone relocation from the tropcy QC job in [#5132](https://github.com/NOAA-EMC/global-workflow/pull/5132). Focused on eliminating the `config.com` dependency from the Global Workflow in [#5068](https://github.com/NOAA-EMC/global-workflow/pull/5068). In-progress work in the global-workflow repository included removing GEFS/GCAFS cases and updating the build target for the GFS-v17 profile, along with various updates to job configurations and diagnostic settings. Reviewed and approved PR [#5125]() related to the global-workflow.
+
+---
+
 ## Week of 7/13/2026-7/17/2026
 _Automatically maintained log of weekly GitHub activity._
 
@@ -20,7 +44,6 @@ _Automatically maintained log of weekly GitHub activity._
 | global-workflow (feature/gfsv17-gsidiag branch) | fix(remove_temp_diags.sh): Make flag comparison case-insensitive and imp… · fix(archive): Update copy operation to use safe mode in expdir.yaml · test(gsidiag): Add instrumentation for cleanup verification |
 | global-workflow (feature/gfsv17-reloc branch) | feat(tropcy): consolidate tropical cyclone QC, remove relocation process… · revert once testing complete · revert once the testing done |
 | GDASApp (feature/gfsv17-gdas_config_com branch) | refactor(snow): Rename path variable for clarity in snow analysis config |
-
 
 ### 💾 Work Summary
 Merged several pull requests in the global-workflow repository, including renaming the GDAS/ENKFGDAS ocean output prefix and aligning AWIPS 20km forecast-hour fanout with parm-file frequency. Added a `copy_safe` action to the FileHandler in wxflow. Continued work on various branches in global-workflow, focusing on AWIPS-specific forecast hour configuration and simplifying module documentation. Addressed issues related to duplicated scan/release blocks in the workflow. Reviewed and commented on pull requests, including [#5132](https://github.com/NOAA-EMC/global-workflow/pull/5132) and [#5125](https://github.com/NOAA-EMC/global-workflow/pull/5125).
