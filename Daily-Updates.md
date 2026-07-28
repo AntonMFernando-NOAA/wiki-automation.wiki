@@ -1,3 +1,25 @@
+## July 27, 2026
+_Monday_
+
+### 🔀 Pull Requests
+| # | Repository | Title | Status |
+|---|------------|-------|--------|
+| [#5153](https://github.com/NOAA-EMC/global-workflow/pull/5153) | global-workflow | (dev/gfs.v17) ci: GFS-only CI profile for dev/gfs.v17 (exclude GEFS/GCAFS/SFS) | ⬜ Draft |
+
+### 🐛 Issues
+_No issue activity for this date._
+
+### 🌿 Work in Progress
+| Repository (branch) | Work Description |
+|---------------------|------------------|
+| global-workflow (feature/gfsv17-build branch) | ci: Skip GEFS and GCAFS cases on all hosts for GFS-v17 branch |
+
+
+### 💾 Work Summary
+Worked on creating a GFS-only CI profile for the `dev/gfs.v17` branch in global-workflow, ensuring that the CI pipeline excludes GEFS, GCAFS, and SFS systems. Addressed the issue of the shared CI pipeline attempting to build and test out-of-scope systems by implementing changes to skip GEFS and GCAFS cases on all hosts for the GFS-v17 branch. Continued work on the branch global-workflow/feature/gfsv17-build, focusing on refining the CI configuration to enhance the efficiency of the GFS-specific development efforts. Opened pull request [#5153](https://github.com/NOAA-EMC/global-workflow/pull/5153) to facilitate review and integration of these changes into the main workflow.
+
+---
+
 ## July 24, 2026
 _Friday_
 
@@ -14,7 +36,6 @@ _No issue activity for this date._
 |---------------------|------------------|
 | global-workflow (feature/gfsv17-build branch) | chore(build): Remove GEFS/SFS/GCAFS components from "all" build target |
 | global-workflow (feature/gfsv17-gsidiag branch) | Set KEEP_TEMP_DIAGS to 'NO' · Change KEEP_TEMP_DIAGS to 'NO' in config.ediag · fix(gfs-diags): Remove temporary diagnostic retention test instrumentati… |
-
 
 ### 💾 Work Summary
 Cleaned up the shared GSI diagnostic staging directory in the open pull request [#5134](https://github.com/NOAA-EMC/global-workflow/pull/5134) by setting `KEEP_TEMP_DIAGS` to 'NO' and modifying the configuration in `config.ediag`. Removed temporary diagnostic retention test instrumentation to streamline the diagnostic process. Continued work on the branch global-workflow/feature/gfsv17-build by removing GEFS/SFS/GCAFS components from the "all" build target, ensuring a more focused build process. In parallel, progressed on the branch global-workflow/feature/gfsv17-gsidiag, implementing similar changes to `KEEP_TEMP_DIAGS` and addressing diagnostic retention to enhance overall efficiency in the global-workflow repository.
