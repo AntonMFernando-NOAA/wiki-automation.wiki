@@ -1,3 +1,35 @@
+## July 28, 2026
+_Tuesday_
+
+### 🔀 Pull Requests
+| # | Repository | Title | Status |
+|---|------------|-------|--------|
+| [#5153](https://github.com/NOAA-EMC/global-workflow/pull/5153) | global-workflow | (dev/gfs.v17) ci: GFS-only CI profile for dev/gfs.v17 (exclude GEFS/GCAFS/SFS) | 🟣 Merged |
+| [#2183](https://github.com/NOAA-EMC/GDASApp/pull/2183) | GDASApp | Remove `config.com` dependency from GDASApp | 🟣 Merged |
+| [#5068](https://github.com/NOAA-EMC/global-workflow/pull/5068) | global-workflow | (dev/gfs.v17) Remove `config.com` dependency from Global Workflow | 🟣 Merged |
+| [#4984](https://github.com/NOAA-EMC/global-workflow/pull/4984) | global-workflow | (dev/gfs.v17) Extend Forecast Manager to GDAS and enkfGDAS Forecasts | 🟣 Merged |
+| [#5134](https://github.com/NOAA-EMC/global-workflow/pull/5134) | global-workflow | Clean up shared GSI diagnostic staging directory | 🟢 Open |
+| [#5132](https://github.com/NOAA-EMC/global-workflow/pull/5132) | global-workflow | (dev/gfs.v17) Remove tropical cyclone relocation from the tropcy QC job | 🟢 Open |
+
+### 🐛 Issues
+_No issue activity for this date._
+
+### 🌿 Work in Progress
+| Repository (branch) | Work Description |
+|---------------------|------------------|
+| global-workflow (feature/gfsv17-build branch) | (dev/gfs.v17) Extend Forecast Manager to GDAS and enkfGDAS Forecasts (#4… · (dev/gfs.v17) Remove `config.com` dependency from Global Workflow (#5068… · revert build changes |
+| global-workflow (feature/gfsv17-config-com branch) | (dev/gfs.v17) Extend Forecast Manager to GDAS and enkfGDAS Forecasts (#4… · update gdas.cd |
+| global-workflow (feature/gfsv17-fcst-atmos branch) | (dev/gfs.v17) Extend Forecast Manager to GDAS and enkfGDAS Forecasts (#4… · (dev/gfs.v17) Remove `config.com` dependency from Global Workflow (#5068… |
+| global-workflow (feature/gfsv17-gsidiag branch) | (dev/gfs.v17) Extend Forecast Manager to GDAS and enkfGDAS Forecasts (#4… · (dev/gfs.v17) Remove `config.com` dependency from Global Workflow (#5068… · (dev/gfs.v17) ci: GFS-only CI profile for dev/gfs.v17 (exclude GEFS/GCAF… |
+| global-workflow (feature/gfsv17-reloc branch) | (dev/gfs.v17) Extend Forecast Manager to GDAS and enkfGDAS Forecasts (#4… · (dev/gfs.v17) Remove `config.com` dependency from Global Workflow (#5068… |
+| GDASApp (release/gfs.v17 branch) | Remove `config.com` dependency from GDASApp (#2183) |
+
+
+### 💾 Work Summary
+Merged multiple pull requests in the global-workflow repository, including [#5153](https://github.com/NOAA-EMC/global-workflow/pull/5153) to establish a GFS-only CI profile for the dev/gfs.v17 branch, and [#5068](https://github.com/NOAA-EMC/global-workflow/pull/5068) to remove the legacy `config.com` dependency. Extended the Forecast Manager to include GDAS and enkfGDAS forecasts through [#4984](https://github.com/NOAA-EMC/global-workflow/pull/4984). Continued work on branches global-workflow/feature/gfsv17-build, global-workflow/feature/gfsv17-config-com, global-workflow/feature/gfsv17-fcst-atmos, global-workflow/feature/gfsv17-gsidiag, and global-workflow/feature/gfsv17-reloc to further enhance the GFS workflow. In GDASApp, merged [#2183](https://github.com/NOAA-EMC/GDASApp/pull/2183) to eliminate the `config.com` dependency.
+
+---
+
 ## July 27, 2026
 _Monday_
 
@@ -13,7 +45,6 @@ _No issue activity for this date._
 | Repository (branch) | Work Description |
 |---------------------|------------------|
 | global-workflow (feature/gfsv17-build branch) | ci: Skip GEFS and GCAFS cases on all hosts for GFS-v17 branch |
-
 
 ### 💾 Work Summary
 Worked on creating a GFS-only CI profile for the `dev/gfs.v17` branch in global-workflow, ensuring that the CI pipeline excludes GEFS, GCAFS, and SFS systems. Addressed the issue of the shared CI pipeline attempting to build and test out-of-scope systems by implementing changes to skip GEFS and GCAFS cases on all hosts for the GFS-v17 branch. Continued work on the branch global-workflow/feature/gfsv17-build, focusing on refining the CI configuration to enhance the efficiency of the GFS-specific development efforts. Opened pull request [#5153](https://github.com/NOAA-EMC/global-workflow/pull/5153) to facilitate review and integration of these changes into the main workflow.
