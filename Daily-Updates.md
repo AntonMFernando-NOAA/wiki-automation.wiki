@@ -1,3 +1,26 @@
+## July 30, 2026
+_Thursday_
+
+### 🔀 Pull Requests
+| # | Repository | Title | Status |
+|---|------------|-------|--------|
+| [#5134](https://github.com/NOAA-EMC/global-workflow/pull/5134) | global-workflow | (dev/gfs.v17) Clean up shared GSI diagnostic staging directory | 🟢 Open |
+
+### 🐛 Issues
+_No issue activity for this date._
+
+### 🌿 Work in Progress
+| Repository (branch) | Work Description |
+|---------------------|------------------|
+| global-workflow (feature/gfsv17-fcst-atmos branch) | feat(exglobal_fsm.sh): refactor forecast scan/release logic into reusabl… |
+| global-workflow (feature/gfsv17-gsidiag branch) | Remove default 'envir' from envar_dict |
+
+
+### 💾 Work Summary
+Pull request activity centred on: [#5134](https://github.com/NOAA-EMC/global-workflow/pull/5134) (dev/gfs.v17) Clean up shared GSI diagnostic staging directo. Commit work included: [global-workflow]: Remove default 'envir' from envar_dict. In-progress work: feat(exglobal_fsm.sh): refactor forecast scan/release logic into reusable function; Remove default 'envir' from envar_dict.
+
+---
+
 ## July 29, 2026
 _Wednesday_
 
@@ -11,7 +34,6 @@ _No issue activity for this date._
 | Repository (branch) | Work Description |
 |---------------------|------------------|
 | global-workflow (feature/gfsv17-fcst-atmos branch) | fix(forecast_atm_barrier.sh): improve documentation and comments |
-
 
 ### 💾 Work Summary
 Improved documentation and comments in the script `forecast_atm_barrier.sh` within the branch global-workflow/feature/gfsv17-fcst-atmos. Focused on enhancing clarity and usability for future developers working with the atmospheric forecast barrier functionality. Ensured that all critical sections of the code were well-documented, providing context and explanations for complex logic. This work aimed to facilitate easier maintenance and onboarding for new contributors to the global workflow project.
