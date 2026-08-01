@@ -1,5 +1,8 @@
 # Progress Report
 
+- **July 2026**:
+  Work this month focused on (dev/gfs.v17) ci: GFS-only CI profile for dev/gfs.v17 (exclude GEFS/GCAFS/SFS); (develop) Rename GDAS/ENKFGDAS ocean output prefix from ocn_da to ocn; Add `copy_safe` action to FileHandler; (dev/gfs.v17) Align AWIPS 20km forecast-hour fanout with parm-file frequency. In-progress work: Remove `config.com` dependency from GDASApp (#2183); feat(gfs): Add AWIPS-specific forecast hour configuration; fix(ufs): Remove "_da" suffix from MOM6 ocean output filenames. Issues opened: (dev/gfs.v17) Eliminate duplicated per-product scan/release blocks in `exglobal_fsm.sh`.
+
 - **June 2026**:
   - Merged updates in [global-workflow PR #5039](https://github.com/NOAA-EMC/global-workflow/pull/5039) to replace CDATE variable with PDY and cyc throughout the codebase, enhancing consistency in date handling.
   - Completed renaming of GDAS/ENKFGDAS ocean output prefix in [global-workflow PR #5016](https://github.com/NOAA-EMC/global-workflow/pull/5016) to align output filenames with current standards.
