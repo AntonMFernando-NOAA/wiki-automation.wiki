@@ -1,3 +1,17 @@
+## July 31, 2026
+_Friday_
+
+### 🔀 Pull Requests
+_No pull request activity for this date._
+
+### 🐛 Issues
+_No issue activity for this date._
+
+### 💾 Work Summary
+Commit work included: [copilot-instructions]: update SPECS.
+
+---
+
 ## July 30, 2026
 _Thursday_
 
@@ -14,7 +28,6 @@ _No issue activity for this date._
 |---------------------|------------------|
 | global-workflow (feature/gfsv17-fcst-atmos branch) | feat(exglobal_fsm.sh): refactor forecast scan/release logic into reusabl… |
 | global-workflow (feature/gfsv17-gsidiag branch) | Remove default 'envir' from envar_dict |
-
 
 ### 💾 Work Summary
 Pull request activity centred on: [#5134](https://github.com/NOAA-EMC/global-workflow/pull/5134) (dev/gfs.v17) Clean up shared GSI diagnostic staging directo. Commit work included: [global-workflow]: Remove default 'envir' from envar_dict. In-progress work: feat(exglobal_fsm.sh): refactor forecast scan/release logic into reusable function; Remove default 'envir' from envar_dict.
