@@ -23,7 +23,7 @@ _Automatically maintained log of weekly GitHub activity._
 
 
 ### 💾 Work Summary
-This week's work covered: [#5153](https://github.com/NOAA-EMC/global-workflow/pull/5153) (dev/gfs.v17) ci: GFS-only CI profile for dev/gfs.v17 (exclu; [#2183](https://github.com/NOAA-EMC/GDASApp/pull/2183) Remove `config.com` dependency from GDASApp; [#5068](https://github.com/NOAA-EMC/global-workflow/pull/5068) (dev/gfs.v17) Remove `config.com` dependency from Global Wor. Commit work included: [copilot-instructions]: update SPECS; [copilot-instructions]: add SPECS folders. In-progress work: (dev/gfs.v17) Extend Forecast Manager to GDAS and enkfGDAS Forecasts (#4984); (dev/gfs.v17) Remove `config.com` dependency from Global Workflow (#5068); (dev/gfs.v17) ci: GFS-only CI profile for dev/gfs.v17 (exclude GEFS/GCAFS/SFS) (#5153). PRs reviewed: [#5134]() . Overall, 4 PRs merged across GDASApp, global-workflow.
+Merged 4 PRs in GDASApp, global-workflow, including (dev/gfs.v17) ci: gfs-only ci profile for dev/gfs.v17 (exclude gefs/gc and remove `config.com` dependency from gdasapp. Continued work on the bug/gfsv17-ocean_logs branch in global-workflow, focusing on (dev/gfs.v17) extend forecast manager to gdas and enkfgdas forecasts (. Continued work on the feature/gfsv17-build branch in global-workflow, focusing on ci: skip gefs and gcafs cases on all hosts for gfs-v17 branch. Reviewed and commented on PRs [#5134]().
 
 ---
 
