@@ -8,22 +8,22 @@ _Automatically maintained log of weekly GitHub activity._
 | [#2183](https://github.com/NOAA-EMC/GDASApp/pull/2183) | GDASApp | Remove `config.com` dependency from GDASApp | 🟣 Merged |
 | [#5068](https://github.com/NOAA-EMC/global-workflow/pull/5068) | global-workflow | (dev/gfs.v17) Remove `config.com` dependency from Global Workflow | 🟣 Merged |
 | [#4984](https://github.com/NOAA-EMC/global-workflow/pull/4984) | global-workflow | (dev/gfs.v17) Extend Forecast Manager to GDAS and enkfGDAS Forecasts | 🟣 Merged |
-| [#5134](https://github.com/NOAA-EMC/global-workflow/pull/5134) | global-workflow | (dev/gfs.v17) Clean up shared GSI diagnostic staging directory | 🟢 Open |
-| [#5132](https://github.com/NOAA-EMC/global-workflow/pull/5132) | global-workflow | (dev/gfs.v17) Remove tropical cyclone relocation from the tropcy QC job | 🟢 Open |
 
 ### 🌿 Work in Progress
 | Repository (branch) | Work Description |
 |---------------------|------------------|
-| GDASApp (release/gfs.v17 branch) | Remove `config.com` dependency from GDASApp (#2183) |
+| global-workflow (bug/gfsv17-ocean_logs branch) | (dev/gfs.v17) Extend Forecast Manager to GDAS and enkfGDAS Forecasts (#4… · (dev/gfs.v17) Remove `config.com` dependency from Global Workflow (#5068… · (dev/gfs.v17) ci: GFS-only CI profile for dev/gfs.v17 (exclude GEFS/GCAF… |
 | global-workflow (feature/gfsv17-build branch) | ci: Skip GEFS and GCAFS cases on all hosts for GFS-v17 branch · (dev/gfs.v17) Extend Forecast Manager to GDAS and enkfGDAS Forecasts (#4… · (dev/gfs.v17) Remove `config.com` dependency from Global Workflow (#5068… |
 | global-workflow (feature/gfsv17-config-com branch) | (dev/gfs.v17) Extend Forecast Manager to GDAS and enkfGDAS Forecasts (#4… · update gdas.cd |
 | global-workflow (feature/gfsv17-fcst-atmos branch) | (dev/gfs.v17) Extend Forecast Manager to GDAS and enkfGDAS Forecasts (#4… · (dev/gfs.v17) Remove `config.com` dependency from Global Workflow (#5068… · fix(forecast_atm_barrier.sh): improve documentation and comments |
 | global-workflow (feature/gfsv17-gsidiag branch) | (dev/gfs.v17) Extend Forecast Manager to GDAS and enkfGDAS Forecasts (#4… · (dev/gfs.v17) Remove `config.com` dependency from Global Workflow (#5068… · (dev/gfs.v17) ci: GFS-only CI profile for dev/gfs.v17 (exclude GEFS/GCAF… |
 | global-workflow (feature/gfsv17-reloc branch) | (dev/gfs.v17) Extend Forecast Manager to GDAS and enkfGDAS Forecasts (#4… · (dev/gfs.v17) Remove `config.com` dependency from Global Workflow (#5068… · (dev/gfs.v17) ci: GFS-only CI profile for dev/gfs.v17 (exclude GEFS/GCAF… |
+| global-workflow (feature/gfsv17-remove_deps branch) | (dev/gfs.v17) Extend Forecast Manager to GDAS and enkfGDAS Forecasts (#4… · (dev/gfs.v17) Remove `config.com` dependency from Global Workflow (#5068… · (dev/gfs.v17) ci: GFS-only CI profile for dev/gfs.v17 (exclude GEFS/GCAF… |
+| GDASApp (release/gfs.v17 branch) | Remove `config.com` dependency from GDASApp (#2183) |
 
 
 ### 💾 Work Summary
-This week's work covered: [#5153](https://github.com/NOAA-EMC/global-workflow/pull/5153) (dev/gfs.v17) ci: GFS-only CI profile for dev/gfs.v17 (exclu; [#2183](https://github.com/NOAA-EMC/GDASApp/pull/2183) Remove `config.com` dependency from GDASApp; [#5068](https://github.com/NOAA-EMC/global-workflow/pull/5068) (dev/gfs.v17) Remove `config.com` dependency from Global Wor. Commit work included: [copilot-instructions]: update SPECS; [copilot-instructions]: add SPECS folders; [global-workflow]: (dev/gfs.v17) Extend Forecast Manager to GDAS and enkfGDAS Forecasts (#4984); [global-workflow]: (dev/gfs.v17) Remove `config.com` dependency from Global Workflow (#5068). In-progress work: Remove `config.com` dependency from GDASApp (#2183); ci: Skip GEFS and GCAFS cases on all hosts for GFS-v17 branch; (dev/gfs.v17) Extend Forecast Manager to GDAS and enkfGDAS Forecasts (#4984). PRs reviewed: [#5134]() . Overall, 4 PRs merged and 2 PRs open with commits across GDASApp, global-workflow.
+This week's work covered: [#5153](https://github.com/NOAA-EMC/global-workflow/pull/5153) (dev/gfs.v17) ci: GFS-only CI profile for dev/gfs.v17 (exclu; [#2183](https://github.com/NOAA-EMC/GDASApp/pull/2183) Remove `config.com` dependency from GDASApp; [#5068](https://github.com/NOAA-EMC/global-workflow/pull/5068) (dev/gfs.v17) Remove `config.com` dependency from Global Wor. Commit work included: [copilot-instructions]: update SPECS; [copilot-instructions]: add SPECS folders. In-progress work: (dev/gfs.v17) Extend Forecast Manager to GDAS and enkfGDAS Forecasts (#4984); (dev/gfs.v17) Remove `config.com` dependency from Global Workflow (#5068); (dev/gfs.v17) ci: GFS-only CI profile for dev/gfs.v17 (exclude GEFS/GCAFS/SFS) (#5153). PRs reviewed: [#5134]() . Overall, 4 PRs merged across GDASApp, global-workflow.
 
 ---
 
