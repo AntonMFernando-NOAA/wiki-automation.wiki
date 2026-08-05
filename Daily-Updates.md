@@ -4,7 +4,7 @@ _Tuesday_
 ### 🔀 Pull Requests
 | # | Repository | Title | Status |
 |---|------------|-------|--------|
-| [#5195](https://github.com/NOAA-EMC/global-workflow/pull/5195) | global-workflow | (dev/gfs.v17) Fix GDAS CICE history sentinel offset in forecast manager | ⬜ Draft |
+| [#5195](https://github.com/NOAA-EMC/global-workflow/pull/5195) | global-workflow | (dev/gfs.v17) Fix GDAS CICE history sentinel offset in forecast manager | 🟢 Open |
 
 ### 🐛 Issues
 _No issue activity for this date._
@@ -17,7 +17,7 @@ _No issue activity for this date._
 
 
 ### 💾 Work Summary
-Pull request activity centred on: [#5195](https://github.com/NOAA-EMC/global-workflow/pull/5195) (dev/gfs.v17) Fix GDAS CICE history sentinel offset in forec. Commit work included: [global-workflow]: feat(forecast_manager): Standardize variable naming and improve error handling; [global-workflow]: revert when done; [global-workflow]: fix(forecast_postdet): Update CICE sentinel log offset calculation for IAU. In-progress work: feat(forecast_manager): Standardize variable naming and improve error handling; revert when done; fix(forecast_postdet): Update CICE sentinel log offset calculation for IAU; feat(forecast_manager): enhance error handling and add size validation.
+Pull request activity centred on: [#5195](https://github.com/NOAA-EMC/global-workflow/pull/5195) (dev/gfs.v17) Fix GDAS CICE history sentinel offset in forec. Commit work included: [global-workflow]: feat(forecast_manager): Standardize variable naming and improve error handling; [global-workflow]: revert when done; [global-workflow]: fix(forecast_postdet): Update CICE sentinel log offset calculation for IAU; [global-workflow]: Revert "revert when done". In-progress work: feat(forecast_manager): Standardize variable naming and improve error handling; revert when done; fix(forecast_postdet): Update CICE sentinel log offset calculation for IAU; Revert "revert when done".
 
 ---
 
