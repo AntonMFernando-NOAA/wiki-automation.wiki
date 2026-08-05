@@ -1,3 +1,27 @@
+## August 5, 2026
+_Wednesday_
+
+### 🔀 Pull Requests
+| # | Repository | Title | Status |
+|---|------------|-------|--------|
+| [#5195](https://github.com/NOAA-EMC/global-workflow/pull/5195) | global-workflow | (dev/gfs.v17) Fix GDAS CICE history sentinel offset in forecast manager | 🟣 Merged |
+| [#5134](https://github.com/NOAA-EMC/global-workflow/pull/5134) | global-workflow | (dev/gfs.v17) Clean up shared GSI diagnostic staging directory | 🟣 Merged |
+| [#5201](https://github.com/NOAA-EMC/global-workflow/pull/5201) | global-workflow | [dev/gfs.v17] Retain per-product ATM dep logs in COM and enhance error messages | ⬜ Draft |
+
+### 🐛 Issues
+_No issue activity for this date._
+
+### 🌿 Work in Progress
+| Repository (branch) | Work Description |
+|---------------------|------------------|
+| global-workflow (feature/gfsv17-remove_deps branch) | (dev/gfs.v17) Clean up shared GSI diagnostic staging directory (#5134) · (dev/gfs.v17) Fix GDAS CICE history sentinel offset in forecast manager … · chore(forecast_atm_barrier.sh): Add comprehensive inline documentation |
+
+
+### 💾 Work Summary
+Pull request activity centred on: [#5195](https://github.com/NOAA-EMC/global-workflow/pull/5195) (dev/gfs.v17) Fix GDAS CICE history sentinel offset in forec; [#5134](https://github.com/NOAA-EMC/global-workflow/pull/5134) (dev/gfs.v17) Clean up shared GSI diagnostic staging directo; [#5201](https://github.com/NOAA-EMC/global-workflow/pull/5201) [dev/gfs.v17] Retain per-product ATM dep logs in COM and enh. Commit work included: [global-workflow]: (dev/gfs.v17) Clean up shared GSI diagnostic staging directory (#5134); [global-workflow]: (dev/gfs.v17) Fix GDAS CICE history sentinel offset in forecast manager (#5195); [global-workflow]: chore(forecast_atm_barrier.sh): Add comprehensive inline documentation; [global-workflow]: fix(forecast_manager): Add error handling and warning detection for MPMD jobs. In-progress work: (dev/gfs.v17) Clean up shared GSI diagnostic staging directory (#5134); (dev/gfs.v17) Fix GDAS CICE history sentinel offset in forecast manager (#5195); chore(forecast_atm_barrier.sh): Add comprehensive inline documentation; fix(forecast_manager): Add error handling and warning detection for MPMD jobs.
+
+---
+
 ## August 4, 2026
 _Tuesday_
 
@@ -14,7 +38,6 @@ _No issue activity for this date._
 |---------------------|------------------|
 | global-workflow (bug/gfsv17-ocean_logs branch) | feat(forecast_manager): Standardize variable naming and improve error ha… · revert when done · fix(forecast_postdet): Update CICE sentinel log offset calculation for I… |
 | global-workflow (feature/gfsv17-fcst-atmos branch) | feat(forecast_manager): enhance error handling and add size validation |
-
 
 ### 💾 Work Summary
 Pull request activity centred on: [#5195](https://github.com/NOAA-EMC/global-workflow/pull/5195) (dev/gfs.v17) Fix GDAS CICE history sentinel offset in forec. Commit work included: [global-workflow]: feat(forecast_manager): Standardize variable naming and improve error handling; [global-workflow]: revert when done; [global-workflow]: fix(forecast_postdet): Update CICE sentinel log offset calculation for IAU; [global-workflow]: Revert "revert when done". In-progress work: feat(forecast_manager): Standardize variable naming and improve error handling; revert when done; fix(forecast_postdet): Update CICE sentinel log offset calculation for IAU; Revert "revert when done".
