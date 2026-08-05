@@ -1,28 +1,6 @@
 # Progress Report
 
-- **July 2026**:
-  - Merged [global-workflow PR #5153](https://github.com/NOAA-EMC/global-workflow/pull/5153): (dev/gfs.v17) ci: GFS-only CI profile for dev/gfs.v17 (exclude GEFS/GCAFS/SFS).
-  - Merged [global-workflow PR #5112](https://github.com/NOAA-EMC/global-workflow/pull/5112): (develop) Rename GDAS/ENKFGDAS ocean output prefix from ocn_da to ocn.
-  - Merged [wxflow PR #76](https://github.com/NOAA-EMC/wxflow/pull/76): Add `copy_safe` action to FileHandler.
-  - Merged [global-workflow PR #5094](https://github.com/NOAA-EMC/global-workflow/pull/5094): (dev/gfs.v17) Align AWIPS 20km forecast-hour fanout with parm-file frequency.
-  - Merged [global-workflow PR #5087](https://github.com/NOAA-EMC/global-workflow/pull/5087): Remove hard-coded paths from `obsprep/obsdb`.
-  - Merged [GDASApp PR #2183](https://github.com/NOAA-EMC/GDASApp/pull/2183): Remove `config.com` dependency from GDASApp.
-  - Merged [global-workflow PR #5068](https://github.com/NOAA-EMC/global-workflow/pull/5068): (dev/gfs.v17) Remove `config.com` dependency from Global Workflow.
-  - Merged [global-workflow PR #4984](https://github.com/NOAA-EMC/global-workflow/pull/4984): (dev/gfs.v17) Extend Forecast Manager to GDAS and enkfGDAS Forecasts.
-  - Opened [global-workflow issue #5129](https://github.com/NOAA-EMC/global-workflow/issues/5129): (dev/gfs.v17) Eliminate duplicated per-product scan/release blocks in `exglobal_fsm.sh`.
-  - Continued in-progress work on the gfs.v17 branch of global-workflow: Remove hard-coded paths from `obsprep/obsdb` (#5087); (dev/gfs.v17) Align AWIPS 20km forecast-hour fanout with parm-file frequency (#5094).
-  - Continued in-progress work on global-workflow: feat(gfs): Add AWIPS-specific forecast hour configuration.
-  - Continued in-progress work on global-workflow: fix(ufs): Remove "_da" suffix from MOM6 ocean output filenames.
-  - Continued in-progress work on the gfs.v17 branch of global-workflow: Remove hard-coded paths from `obsprep/obsdb` (#5087); feat(gfs/awips): Add FHOUT_HF_GFS_AWIPS override for high-frequency output and update gfs_tasks.py.
-  - Continued in-progress work on the gfs.v17 branch of global-workflow: Remove hard-coded paths from `obsprep/obsdb` (#5087); (dev/gfs.v17) Align AWIPS 20km forecast-hour fanout with parm-file frequency (#5094).
-  - Continued in-progress work on the gfs.v17 branch of global-workflow: update gdas app with COMIN-COMOUT vars; update subproject reference for gdas.
-  - Continued in-progress work on the gfs.v17 branch of global-workflow: Remove hard-coded paths from `obsprep/obsdb` (#5087); (dev/gfs.v17) Align AWIPS 20km forecast-hour fanout with parm-file frequency (#5094).
-  - Continued in-progress work on the gfs.v17 branch of global-workflow: Remove hard-coded paths from `obsprep/obsdb` (#5087); feat(gsidiag): Add temporary diagnostic cleanup with retention policy.
-  - Continued in-progress work on the gfs.v17 branch of global-workflow: Refactor database initialization to use environment variable for DCOM directory; Update DCOMROOT environment variable handling in database initialization.
-  - Continued in-progress work on the gfs.v17 branch of global-workflow: Remove hard-coded paths from `obsprep/obsdb` (#5087); feat(tropcy): consolidate tropical cyclone QC, remove relocation processing.
-  - Continued in-progress work on GDASApp: Remove `config.com` dependency from GDASApp (#2183).
-  - Continued in-progress work on the gfs.v17 branch of GDASApp: Refactor path variables in configuration files for clarity and consistency; Refactor file paths in configuration templates for consistency and clarity.
-  - Continued in-progress work on wxflow: feat(fsutils): Add cpfs function for safe atomic file copy operations; refactor(fsutils): Move cpfs implementation to FileHandler._safe_cp.
+- **July 2026**: Work this month focused on (dev/gfs.v17) ci: GFS-only CI profile for dev/gfs.v17 (exclude GEFS/GCAFS/SFS); (develop) Rename GDAS/ENKFGDAS ocean output prefix from ocn_da to ocn; Add `copy_safe` action to FileHandler; (dev/gfs.v17) Align AWIPS 20km forecast-hour fanout with parm-file frequency. In-progress work: Remove hard-coded paths from `obsprep/obsdb` (#5087); (dev/gfs.v17) Align AWIPS 20km forecast-hour fanout with parm-file frequency (#5094); (dev/gfs.v17) Extend Forecast Manager to GDAS and enkfGDAS Forecasts (#4984). Issues opened: (dev/gfs.v17) Eliminate duplicated per-product scan/release blocks in `exglobal_fsm.sh`.
 
 - **June 2026**:
   - Merged updates in [global-workflow PR #5039](https://github.com/NOAA-EMC/global-workflow/pull/5039) to replace CDATE variable with PDY and cyc throughout the codebase, enhancing consistency in date handling.
