@@ -1,3 +1,25 @@
+## August 6, 2026
+_Thursday_
+
+### 🔀 Pull Requests
+| # | Repository | Title | Status |
+|---|------------|-------|--------|
+| [#5201](https://github.com/NOAA-EMC/global-workflow/pull/5201) | global-workflow | [dev/gfs.v17] Retain per-product ATM dep logs in COM and Standardize Python/Perl interpreters | ⬜ Draft |
+
+### 🐛 Issues
+_No issue activity for this date._
+
+### 🌿 Work in Progress
+| Repository (branch) | Work Description |
+|---------------------|------------------|
+| global-workflow (feature/gfsv17-remove_deps branch) | fix(forecast_manager): Guard grep pipeline against pipefail with || true |
+
+
+### 💾 Work Summary
+Worked on the open PR [#5201](https://github.com/NOAA-EMC/global-workflow/pull/5201) in global-workflow, [dev/gfs.v17] Retain per-product ATM dep logs in COM and Standardize Python/Perl. Continued work in the branch global-workflow/feature/gfsv17-remove_deps, focusing on fix(forecast_manager): Guard grep pipeline against pipefail with || true.
+
+---
+
 ## August 5, 2026
 _Wednesday_
 
@@ -17,7 +39,6 @@ _No issue activity for this date._
 |---------------------|------------------|
 | global-workflow (feature/gfsv17-reloc branch) | (dev/gfs.v17) Clean up shared GSI diagnostic staging directory (#5134) · (dev/gfs.v17) Fix GDAS CICE history sentinel offset in forecast manager … |
 | global-workflow (feature/gfsv17-remove_deps branch) | (dev/gfs.v17) Clean up shared GSI diagnostic staging directory (#5134) · (dev/gfs.v17) Fix GDAS CICE history sentinel offset in forecast manager … · chore(forecast_atm_barrier.sh): Add comprehensive inline documentation |
-
 
 ### 💾 Work Summary
 Worked on the merged PR [#5195](https://github.com/NOAA-EMC/global-workflow/pull/5195) in global-workflow, (dev/gfs.v17) Fix GDAS CICE history sentinel offset in forecast manager. Worked on the merged PR [#5134](https://github.com/NOAA-EMC/global-workflow/pull/5134) in global-workflow, (dev/gfs.v17) Clean up shared GSI diagnostic staging directory. Worked on the open PR [#5201](https://github.com/NOAA-EMC/global-workflow/pull/5201) in global-workflow, [dev/gfs.v17] Retain per-product ATM dep logs in COM and Standardize Python/Perl. Continued work in the branch global-workflow/feature/gfsv17-reloc, focusing on (dev/gfs.v17) Clean up shared GSI diagnostic staging directory (#5134). Continued work in the branch global-workflow/feature/gfsv17-remove_deps, focusing on (dev/gfs.v17) Clean up shared GSI diagnostic staging directory (#5134).
