@@ -1,3 +1,28 @@
+## Week of 8/3/2026-8/7/2026
+_Automatically maintained log of weekly GitHub activity._
+
+### 🔀 Pull Requests
+| # | Repository | Title | Status |
+|---|------------|-------|--------|
+| [#5195](https://github.com/NOAA-EMC/global-workflow/pull/5195) | global-workflow | (dev/gfs.v17) Fix GDAS CICE history sentinel offset in forecast manager | 🟣 Merged |
+| [#5134](https://github.com/NOAA-EMC/global-workflow/pull/5134) | global-workflow | (dev/gfs.v17) Clean up shared GSI diagnostic staging directory | 🟣 Merged |
+| [#5201](https://github.com/NOAA-EMC/global-workflow/pull/5201) | global-workflow | [dev/gfs.v17] Retain per-product ATM dep logs in COM and Standardize Python/Perl interpreters | 🟢 Open |
+| [#5132](https://github.com/NOAA-EMC/global-workflow/pull/5132) | global-workflow | (dev/gfs.v17) Remove tropical cyclone relocation from the tropcy QC job | 🟢 Open |
+
+### 🌿 Work in Progress
+| Repository (branch) | Work Description |
+|---------------------|------------------|
+| global-workflow (bug/gfsv17-ocean_logs branch) | feat(forecast_manager): Standardize variable naming and improve error ha… · revert when done · fix(forecast_postdet): Update CICE sentinel log offset calculation for I… |
+| global-workflow (feature/gfsv17-fcst-atmos branch) | feat(forecast_manager): enhance error handling and add size validation |
+| global-workflow (feature/gfsv17-reloc branch) | (dev/gfs.v17) Clean up shared GSI diagnostic staging directory (#5134) · (dev/gfs.v17) Fix GDAS CICE history sentinel offset in forecast manager … |
+| global-workflow (feature/gfsv17-remove_deps branch) | (dev/gfs.v17) Clean up shared GSI diagnostic staging directory (#5134) · (dev/gfs.v17) Fix GDAS CICE history sentinel offset in forecast manager … · chore(forecast_atm_barrier.sh): Add comprehensive inline documentation |
+
+
+### 💾 Work Summary
+Merged 2 PRs in global-workflow, including (dev/gfs.v17) fix gdas cice history sentinel offset in forecast manage and (dev/gfs.v17) clean up shared gsi diagnostic staging directory. Continued work on PR [#5201](https://github.com/NOAA-EMC/global-workflow/pull/5201) in global-workflow, [dev/gfs.v17] Retain per-product ATM dep logs in COM and Sta. Continued work on PR [#5132](https://github.com/NOAA-EMC/global-workflow/pull/5132) in global-workflow, (dev/gfs.v17) Remove tropical cyclone relocation from the tr. Continued work on the bug/gfsv17-ocean_logs branch in global-workflow, focusing on feat(forecast_manager): standardize variable naming and improve error . Continued work on the feature/gfsv17-fcst-atmos branch in global-workflow, focusing on feat(forecast_manager): enhance error handling and add size validation. Reviewed and commented on PRs [#5205]().
+
+---
+
 ## Week of 7/27/2026-7/31/2026
 _Automatically maintained log of weekly GitHub activity._
 
@@ -20,7 +45,6 @@ _Automatically maintained log of weekly GitHub activity._
 | global-workflow (feature/gfsv17-reloc branch) | (dev/gfs.v17) Extend Forecast Manager to GDAS and enkfGDAS Forecasts (#4… · (dev/gfs.v17) Remove `config.com` dependency from Global Workflow (#5068… · (dev/gfs.v17) ci: GFS-only CI profile for dev/gfs.v17 (exclude GEFS/GCAF… |
 | global-workflow (feature/gfsv17-remove_deps branch) | (dev/gfs.v17) Extend Forecast Manager to GDAS and enkfGDAS Forecasts (#4… · (dev/gfs.v17) Remove `config.com` dependency from Global Workflow (#5068… · (dev/gfs.v17) ci: GFS-only CI profile for dev/gfs.v17 (exclude GEFS/GCAF… |
 | GDASApp (release/gfs.v17 branch) | Remove `config.com` dependency from GDASApp (#2183) |
-
 
 ### 💾 Work Summary
 Merged 4 PRs in GDASApp, global-workflow, including (dev/gfs.v17) ci: gfs-only ci profile for dev/gfs.v17 (exclude gefs/gc and remove `config.com` dependency from gdasapp. Continued work on the bug/gfsv17-ocean_logs branch in global-workflow, focusing on (dev/gfs.v17) extend forecast manager to gdas and enkfgdas forecasts (. Continued work on the feature/gfsv17-build branch in global-workflow, focusing on ci: skip gefs and gcafs cases on all hosts for gfs-v17 branch. Reviewed and commented on PRs [#5134]().
