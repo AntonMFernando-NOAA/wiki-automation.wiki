@@ -1,3 +1,23 @@
+## August 10, 2026
+_Monday_
+
+### 🔀 Pull Requests
+_No pull request activity for this date._
+
+### 🐛 Issues
+_No issue activity for this date._
+
+### 🌿 Work in Progress
+| Repository (branch) | Work Description |
+|---------------------|------------------|
+| global-workflow (bug/gfsv17-forecast-FHMAX branch) | Modify last segment check for MOM6 output · Refactor final segment detection for MOM6 output · Implement conditional cleanup based on KEEPDATA |
+
+
+### 💾 Work Summary
+Continued work in the branch global-workflow/bug/gfsv17-forecast-FHMAX, focusing on Modify last segment check for MOM6 output.
+
+---
+
 ## August 7, 2026
 _Friday_
 
