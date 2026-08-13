@@ -1,3 +1,25 @@
+## August 12, 2026
+_Wednesday_
+
+### 🔀 Pull Requests
+| # | Repository | Title | Status |
+|---|------------|-------|--------|
+| [#5210](https://github.com/NOAA-EMC/global-workflow/pull/5210) | global-workflow | (dev/gfs.v17) Fix OCN product table lstop sentinel using FCST_SEGMENTS | 🟢 Open |
+
+### 🐛 Issues
+_No issue activity for this date._
+
+### 🌿 Work in Progress
+| Repository (branch) | Work Description |
+|---------------------|------------------|
+| global-workflow (bug/gfsv17-forecast-FHMAX branch) | fix(ush/forecast_postdet.sh): Simplify MOM6 final forecast hour detectio… |
+
+
+### 💾 Work Summary
+Worked on the open PR [#5210](https://github.com/NOAA-EMC/global-workflow/pull/5210) in global-workflow, (dev/gfs.v17) Fix OCN product table lstop sentinel using FCST_SEGMENTS. Continued work in the branch global-workflow/bug/gfsv17-forecast-FHMAX, focusing on fix(ush/forecast_postdet.sh): Simplify MOM6 final forecast hour detection.
+
+---
+
 ## August 11, 2026
 _Tuesday_
 
@@ -15,7 +37,6 @@ _Tuesday_
 | Repository (branch) | Work Description |
 |---------------------|------------------|
 | global-workflow (bug/gfsv17-forecast-FHMAX branch) | Simplify cleanup process in JGLOBAL_CLEANUP · Change KEEPDATA to use Jinja2 template syntax · Export KEEPDATA variable in config.base.j2 |
-
 
 ### 💾 Work Summary
 Worked on the open PR [#5210](https://github.com/NOAA-EMC/global-workflow/pull/5210) in global-workflow, (dev/gfs.v17) Fix OCN product table lstop sentinel using FCST_SEGMENTS. Continued work in the branch global-workflow/bug/gfsv17-forecast-FHMAX, focusing on Simplify cleanup process in JGLOBAL_CLEANUP.
