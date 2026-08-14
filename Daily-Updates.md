@@ -1,3 +1,27 @@
+## August 13, 2026
+_Thursday_
+
+### 🔀 Pull Requests
+| # | Repository | Title | Status |
+|---|------------|-------|--------|
+| [#5201](https://github.com/NOAA-EMC/global-workflow/pull/5201) | global-workflow | [dev/gfs.v17] Retain per-product ATM dep logs in COM and Standardize Python/Perl interpreters | 🟣 Merged |
+| [#5132](https://github.com/NOAA-EMC/global-workflow/pull/5132) | global-workflow | (dev/gfs.v17) Remove tropical cyclone relocation from the tropcy QC job | 🟣 Merged |
+| [#5210](https://github.com/NOAA-EMC/global-workflow/pull/5210) | global-workflow | (dev/gfs.v17) Fix OCN product table lstop sentinel using FCST_SEGMENTS | 🟢 Open |
+
+### 🐛 Issues
+_No issue activity for this date._
+
+### 🌿 Work in Progress
+| Repository (branch) | Work Description |
+|---------------------|------------------|
+| global-workflow (bug/gfsv17-forecast-FHMAX branch) | (dev/gfs.v17) Remove tropical cyclone relocation from the tropcy QC job … · [dev/gfs.v17] Retain per-product ATM dep logs in COM and Standardize Pyt… |
+
+
+### 💾 Work Summary
+Worked on the merged PR [#5201](https://github.com/NOAA-EMC/global-workflow/pull/5201) in global-workflow, [dev/gfs.v17] Retain per-product ATM dep logs in COM and Standardize Python/Perl. Worked on the merged PR [#5132](https://github.com/NOAA-EMC/global-workflow/pull/5132) in global-workflow, (dev/gfs.v17) Remove tropical cyclone relocation from the tropcy QC job. Worked on the open PR [#5210](https://github.com/NOAA-EMC/global-workflow/pull/5210) in global-workflow, (dev/gfs.v17) Fix OCN product table lstop sentinel using FCST_SEGMENTS. Continued work in the branch global-workflow/bug/gfsv17-forecast-FHMAX, focusing on (dev/gfs.v17) Remove tropical cyclone relocation from the tropcy QC job (#5132).
+
+---
+
 ## August 12, 2026
 _Wednesday_
 
@@ -13,7 +37,6 @@ _No issue activity for this date._
 | Repository (branch) | Work Description |
 |---------------------|------------------|
 | global-workflow (bug/gfsv17-forecast-FHMAX branch) | fix(ush/forecast_postdet.sh): Simplify MOM6 final forecast hour detectio… |
-
 
 ### 💾 Work Summary
 Worked on the open PR [#5210](https://github.com/NOAA-EMC/global-workflow/pull/5210) in global-workflow, (dev/gfs.v17) Fix OCN product table lstop sentinel using FCST_SEGMENTS. Continued work in the branch global-workflow/bug/gfsv17-forecast-FHMAX, focusing on fix(ush/forecast_postdet.sh): Simplify MOM6 final forecast hour detection.
