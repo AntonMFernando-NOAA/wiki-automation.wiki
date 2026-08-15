@@ -1,3 +1,25 @@
+## Week of 8/10/2026-8/14/2026
+_Automatically maintained log of weekly GitHub activity._
+
+### 🔀 Pull Requests
+| # | Repository | Title | Status |
+|---|------------|-------|--------|
+| [#5201](https://github.com/NOAA-EMC/global-workflow/pull/5201) | global-workflow | [dev/gfs.v17] Retain per-product ATM dep logs in COM and Standardize Python/Perl interpreters | 🟣 Merged |
+| [#5132](https://github.com/NOAA-EMC/global-workflow/pull/5132) | global-workflow | (dev/gfs.v17) Remove tropical cyclone relocation from the tropcy QC job | 🟣 Merged |
+| [#5210](https://github.com/NOAA-EMC/global-workflow/pull/5210) | global-workflow | (dev/gfs.v17) Fix OCN product table lstop sentinel using FCST_SEGMENTS | 🟢 Open |
+
+### 🌿 Work in Progress
+| Repository (branch) | Work Description |
+|---------------------|------------------|
+| global-workflow (bug/gfsv17-forecast-FHMAX branch) | Modify last segment check for MOM6 output · Refactor final segment detection for MOM6 output · Implement conditional cleanup based on KEEPDATA |
+| global-workflow (feature/gfsv17-module-awips branch) | (dev/gfs.v17) Remove tropical cyclone relocation from the tropcy QC job … · [dev/gfs.v17] Retain per-product ATM dep logs in COM and Standardize Pyt… · update modules and create a checker scripts |
+
+
+### 💾 Work Summary
+Merged 2 PRs in global-workflow, including [dev/gfs.v17] retain per-product atm dep logs in com and standardize p and (dev/gfs.v17) remove tropical cyclone relocation from the tropcy qc jo. Continued work on PR [#5210](https://github.com/NOAA-EMC/global-workflow/pull/5210) in global-workflow, (dev/gfs.v17) Fix OCN product table lstop sentinel using FCS. Continued work on the bug/gfsv17-forecast-FHMAX branch in global-workflow, focusing on modify last segment check for mom6 output. Continued work on the feature/gfsv17-module-awips branch in global-workflow, focusing on (dev/gfs.v17) remove tropical cyclone relocation from the tropcy qc jo. Opened issue [#5209](https://github.com/NOAA-EMC/global-workflow/issues/5209) in global-workflow regarding (dev/gfs.v17) ocn product table references wrong mom6 log se.
+
+---
+
 ## Week of 8/3/2026-8/7/2026
 _Automatically maintained log of weekly GitHub activity._
 
@@ -16,7 +38,6 @@ _Automatically maintained log of weekly GitHub activity._
 | global-workflow (feature/gfsv17-fcst-atmos branch) | feat(forecast_manager): enhance error handling and add size validation |
 | global-workflow (feature/gfsv17-reloc branch) | (dev/gfs.v17) Clean up shared GSI diagnostic staging directory (#5134) · (dev/gfs.v17) Fix GDAS CICE history sentinel offset in forecast manager … |
 | global-workflow (feature/gfsv17-remove_deps branch) | (dev/gfs.v17) Clean up shared GSI diagnostic staging directory (#5134) · (dev/gfs.v17) Fix GDAS CICE history sentinel offset in forecast manager … · chore(forecast_atm_barrier.sh): Add comprehensive inline documentation |
-
 
 ### 💾 Work Summary
 Merged 2 PRs in global-workflow, including (dev/gfs.v17) fix gdas cice history sentinel offset in forecast manage and (dev/gfs.v17) clean up shared gsi diagnostic staging directory. Continued work on PR [#5201](https://github.com/NOAA-EMC/global-workflow/pull/5201) in global-workflow, [dev/gfs.v17] Retain per-product ATM dep logs in COM and Sta. Continued work on PR [#5132](https://github.com/NOAA-EMC/global-workflow/pull/5132) in global-workflow, (dev/gfs.v17) Remove tropical cyclone relocation from the tr. Continued work on the bug/gfsv17-ocean_logs branch in global-workflow, focusing on feat(forecast_manager): standardize variable naming and improve error . Continued work on the feature/gfsv17-fcst-atmos branch in global-workflow, focusing on feat(forecast_manager): enhance error handling and add size validation. Reviewed and commented on PRs [#5205]().
