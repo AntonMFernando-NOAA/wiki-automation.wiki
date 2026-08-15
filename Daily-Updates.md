@@ -1,3 +1,23 @@
+## August 14, 2026
+_Friday_
+
+### 🔀 Pull Requests
+_No pull request activity for this date._
+
+### 🐛 Issues
+_No issue activity for this date._
+
+### 🌿 Work in Progress
+| Repository (branch) | Work Description |
+|---------------------|------------------|
+| global-workflow (feature/gfsv17-module-awips branch) | update modules and create a checker scripts · update scripts · update check_modules_usage.sh |
+
+
+### 💾 Work Summary
+Continued work in the branch global-workflow/feature/gfsv17-module-awips, focusing on update modules and create a checker scripts.
+
+---
+
 ## August 13, 2026
 _Thursday_
 
@@ -15,7 +35,6 @@ _No issue activity for this date._
 | Repository (branch) | Work Description |
 |---------------------|------------------|
 | global-workflow (bug/gfsv17-forecast-FHMAX branch) | (dev/gfs.v17) Remove tropical cyclone relocation from the tropcy QC job … · [dev/gfs.v17] Retain per-product ATM dep logs in COM and Standardize Pyt… |
-
 
 ### 💾 Work Summary
 Worked on the merged PR [#5201](https://github.com/NOAA-EMC/global-workflow/pull/5201) in global-workflow, [dev/gfs.v17] Retain per-product ATM dep logs in COM and Standardize Python/Perl. Worked on the merged PR [#5132](https://github.com/NOAA-EMC/global-workflow/pull/5132) in global-workflow, (dev/gfs.v17) Remove tropical cyclone relocation from the tropcy QC job. Worked on the open PR [#5210](https://github.com/NOAA-EMC/global-workflow/pull/5210) in global-workflow, (dev/gfs.v17) Fix OCN product table lstop sentinel using FCST_SEGMENTS. Continued work in the branch global-workflow/bug/gfsv17-forecast-FHMAX, focusing on (dev/gfs.v17) Remove tropical cyclone relocation from the tropcy QC job (#5132).
