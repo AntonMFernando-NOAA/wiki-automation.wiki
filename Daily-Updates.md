@@ -1,3 +1,26 @@
+## August 17, 2026
+_Monday_
+
+### 🔀 Pull Requests
+| # | Repository | Title | Status |
+|---|------------|-------|--------|
+| [#5210](https://github.com/NOAA-EMC/global-workflow/pull/5210) | global-workflow | (dev/gfs.v17) Fix OCN product table lstop sentinel using FCST_SEGMENTS | 🟢 Open |
+
+### 🐛 Issues
+_No issue activity for this date._
+
+### 🌿 Work in Progress
+| Repository (branch) | Work Description |
+|---------------------|------------------|
+| global-workflow (bug/gfsv17-forecast-FHMAX branch) | fix(ush/forecast_postdet.sh): Simplify MOM6 final forecast hour extracti… |
+| global-workflow (feature/gfsv17-module-awips branch) | chore(dev): refactor module loading output to use version variables · chore(gfs/atmos): parameterize cfp and cray-pals module versions · chore(atmos/npoess): update ve module loading to use versioned variable |
+
+
+### 💾 Work Summary
+Worked on the open PR [#5210](https://github.com/NOAA-EMC/global-workflow/pull/5210) in global-workflow, (dev/gfs.v17) Fix OCN product table lstop sentinel using FCST_SEGMENTS. Continued work in the branch global-workflow/bug/gfsv17-forecast-FHMAX, focusing on fix(ush/forecast_postdet.sh): Simplify MOM6 final forecast hour extraction. Continued work in the branch global-workflow/feature/gfsv17-module-awips, focusing on chore(dev): refactor module loading output to use version variables.
+
+---
+
 ## August 14, 2026
 _Friday_
 
@@ -11,7 +34,6 @@ _No issue activity for this date._
 | Repository (branch) | Work Description |
 |---------------------|------------------|
 | global-workflow (feature/gfsv17-module-awips branch) | update modules and create a checker scripts · update scripts · update check_modules_usage.sh |
-
 
 ### 💾 Work Summary
 Continued work in the branch global-workflow/feature/gfsv17-module-awips, focusing on update modules and create a checker scripts.
