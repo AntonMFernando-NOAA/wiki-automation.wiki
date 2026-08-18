@@ -16,7 +16,7 @@ _Automatically maintained log of weekly GitHub activity._
 
 
 ### 💾 Work Summary
-Merged 2 PRs in global-workflow, including [dev/gfs.v17] retain per-product atm dep logs in com and standardize p and (dev/gfs.v17) remove tropical cyclone relocation from the tropcy qc jo. Continued work on PR [#5210](https://github.com/NOAA-EMC/global-workflow/pull/5210) in global-workflow, (dev/gfs.v17) Fix OCN product table lstop sentinel using FCS. Continued work on the bug/gfsv17-forecast-FHMAX branch in global-workflow, focusing on modify last segment check for mom6 output. Continued work on the feature/gfsv17-module-awips branch in global-workflow, focusing on (dev/gfs.v17) remove tropical cyclone relocation from the tropcy qc jo. Opened issue [#5209](https://github.com/NOAA-EMC/global-workflow/issues/5209) in global-workflow regarding (dev/gfs.v17) ocn product table references wrong mom6 log se.
+Merged changes in the global-workflow repository to retain per-product ATM dependency logs in COM, ensuring downstream jobs can verify product copying. Additionally, removed the tropical cyclone relocation from the tropcy QC job, which had been inactive due to hard-coded settings. Ongoing work in the branch global-workflow/bug/gfsv17-forecast-FHMAX focused on modifying the last segment check and refactoring final segment detection for MOM6 output. Implemented a conditional cleanup process based on the KEEPDATA setting to streamline operations. On the configuration side, updated the ecFlow host configuration in the setup guide and exported the KEEPDATA variable in the configuration template. An issue was opened regarding the OCN product table referencing an incorrect MOM6 log sentinel at the final forecast hour, highlighting areas for further improvement.
 
 ---
 
