@@ -1,3 +1,25 @@
+## Week of 8/17/2026-8/21/2026
+_Automatically maintained log of weekly GitHub activity._
+
+### 🔀 Pull Requests
+| # | Repository | Title | Status |
+|---|------------|-------|--------|
+| [#5210](https://github.com/NOAA-EMC/global-workflow/pull/5210) | global-workflow | (dev/gfs.v17) Fix OCN product table lstop sentinel using FCST_SEGMENTS | 🟣 Merged |
+| [#5225](https://github.com/NOAA-EMC/global-workflow/pull/5225) | global-workflow | (dev/gfs.v17) Minimize module loading for GFS product (atmos/ice/ocean) ecf scripts | ⬜ Draft |
+
+### 🌿 Work in Progress
+| Repository (branch) | Work Description |
+|---------------------|------------------|
+| global-workflow (bug/gfsv17-forecast-FHMAX branch) | fix(ush/forecast_postdet.sh): Simplify MOM6 final forecast hour extracti… |
+| global-workflow (feature/gfsv17-module-atmos_prod branch) | chore(dev): refactor module loading output to use version variables · chore(gfs/atmos): parameterize cfp and cray-pals module versions · chore(atmos/npoess): update ve module loading to use versioned variable |
+| global-workflow (feature/gfsv17-module-awips branch) | chore(dev): refactor module loading output to use version variables · chore(gfs/atmos): parameterize cfp and cray-pals module versions · chore(atmos/npoess): update ve module loading to use versioned variable |
+
+
+### 💾 Work Summary
+Merged a fix in [#5210](https://github.com/NOAA-EMC/global-workflow/pull/5210) that corrected the OCN product table's sentinel filename issue, which had caused the forecast manager OCN rank to stall. Continued refining module loading across various scripts to enhance efficiency, including parameterizing module versions and streamlining dependencies in multiple atmos and gempak scripts. In parallel, ongoing work in the branch global-workflow/bug/gfsv17-forecast-FHMAX focuses on simplifying the extraction process for the final forecast hour in the MOM6 model. Additionally, progress is being made in two feature branches aimed at further refining module loading outputs and versioning. Reviewed and approved PR [#5215](https://github.com/NOAA-EMC/global-workflow/pull/5215), contributing to the overall improvement of the global-workflow repository.
+
+---
+
 ## Week of 8/10/2026-8/14/2026
 _Automatically maintained log of weekly GitHub activity._
 
@@ -13,7 +35,6 @@ _Automatically maintained log of weekly GitHub activity._
 |---------------------|------------------|
 | global-workflow (bug/gfsv17-forecast-FHMAX branch) | Modify last segment check for MOM6 output · Refactor final segment detection for MOM6 output · Implement conditional cleanup based on KEEPDATA |
 | global-workflow (feature/gfsv17-module-awips branch) | (dev/gfs.v17) Remove tropical cyclone relocation from the tropcy QC job … · [dev/gfs.v17] Retain per-product ATM dep logs in COM and Standardize Pyt… · update modules and create a checker scripts |
-
 
 ### 💾 Work Summary
 Merged changes in the global-workflow repository to retain per-product ATM dependency logs in COM, ensuring downstream jobs can verify product copying. Additionally, removed the tropical cyclone relocation from the tropcy QC job, which had been inactive due to hard-coded settings. Ongoing work in the branch global-workflow/bug/gfsv17-forecast-FHMAX focused on modifying the last segment check and refactoring final segment detection for MOM6 output. Implemented a conditional cleanup process based on the KEEPDATA setting to streamline operations. On the configuration side, updated the ecFlow host configuration in the setup guide and exported the KEEPDATA variable in the configuration template. An issue was opened regarding the OCN product table referencing an incorrect MOM6 log sentinel at the final forecast hour, highlighting areas for further improvement.
