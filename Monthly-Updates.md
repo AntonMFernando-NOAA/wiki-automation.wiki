@@ -1,5 +1,12 @@
 # Progress Report
 
+- **August 2026**:
+  - Merged a fix in [global-workflow PR #5210](https://github.com/NOAA-EMC/global-workflow/pull/5210) that corrected the OCN product table's reference to the MOM6 log sentinel, resolving issue [#5209](https://github.com/NOAA-EMC/global-workflow/issues/5209).
+  - Addressed the cleanup of the shared GSI diagnostic staging directory in multiple branches, including the gfs.v17 branch of global-workflow, as seen in [global-workflow PR #5134](https://github.com/NOAA-EMC/global-workflow/pull/5134).
+  - Implemented improvements to the GDAS CICE history sentinel offset in the forecast manager, with ongoing work reflected in several branches, including the gfs.v17 branch of global-workflow and [global-workflow PR #5195](https://github.com/NOAA-EMC/global-workflow/pull/5195).
+  - Initiated enhancements to error handling and variable naming in the forecast manager, with ongoing modifications in the gfs.v17 branch of global-workflow.
+  - Opened a new issue in global-workflow regarding the incorrect reference of the MOM6 log sentinel in the OCN product table, further emphasizing the need for accurate forecasting data.
+
 - **July 2026**:
   - Merged [global-workflow PR #5153](https://github.com/NOAA-EMC/global-workflow/pull/5153): (dev/gfs.v17) ci: GFS-only CI profile for dev/gfs.v17 (exclude GEFS/GCAFS/SFS).
   - Merged [global-workflow PR #5112](https://github.com/NOAA-EMC/global-workflow/pull/5112): (develop) Rename GDAS/ENKFGDAS ocean output prefix from ocn_da to ocn.
