@@ -1,3 +1,25 @@
+## August 25, 2026
+_Tuesday_
+
+### 🔀 Pull Requests
+| # | Repository | Title | Status |
+|---|------------|-------|--------|
+| [#5234](https://github.com/NOAA-EMC/global-workflow/pull/5234) | global-workflow | (dev/gfs.v17) Refactor FSM scan/release into shared function | ⬜ Draft |
+
+### 🐛 Issues
+_No issue activity for this date._
+
+### 🌿 Work in Progress
+| Repository (branch) | Work Description |
+|---------------------|------------------|
+| global-workflow (feature/gfsv17-fsm branch) | feat(exglobal_fcst_fsm.sh): refactor FSM scan/release logic into shared … · refactor(exglobal_fcst_fsm.sh): improve code formatting and documentatio… · refactor(exglobal_fcst_fsm.sh): remove prep workflow logic and simplify … |
+
+
+### 💾 Work Summary
+Focused on refactoring the FSM scan/release logic in the global-workflow repository, introducing a new `scan_and_release()` function in `exglobal_fcst_fsm.sh` to eliminate redundancy and enhance code maintainability. This consolidation, which resolves [#51](https://github.com/NOAA-EMC/global-workflow/issues/51), simplifies the workflow and improves clarity, making future updates more efficient. Continued refining the code with improvements in formatting and documentation, ensuring adherence to best practices by addressing shellcheck directives. Reviewed and commented on [#5232](https://github.com/NOAA-EMC/global-workflow/pull/5232), providing feedback on updates for wave jobs and forecasts, which aligns with ongoing efforts to enhance the overall functionality of the system.
+
+---
+
 ## August 24, 2026
 _Monday_
 
