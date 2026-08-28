@@ -1,3 +1,19 @@
+## August 27, 2026
+_Thursday_
+
+### 🔀 Pull Requests
+_No pull request activity for this date._
+
+### 🐛 Issues
+| # | Repository | Title | Status |
+|---|------------|-------|--------|
+| [#5129](https://github.com/NOAA-EMC/global-workflow/issues/5129) | global-workflow | Eliminate duplicated per-product scan/release blocks in `exglobal_fsm.sh` | 🟢 Open |
+
+### 💾 Work Summary
+_No activity recorded for August 27, 2026._
+
+---
+
 ## August 26, 2026
 _Wednesday_
 
@@ -13,7 +29,6 @@ _No issue activity for this date._
 | Repository (branch) | Work Description |
 |---------------------|------------------|
 | global-workflow (feature/gfsv17-fsm branch) | style(exglobal_fcst_fsm.sh): add shellcheck directives for array declara… · style(exglobal_fcst_fsm.sh): consolidate shellcheck directives and remov… |
-
 
 ### 💾 Work Summary
 Focused on refactoring the FSM scan/release functionality in the global-workflow repository by introducing a new `scan_and_release()` function in `exglobal_fcst_fsm.sh`. This consolidation of seven duplicated loops into a single reusable routine aims to enhance code maintainability and efficiency, directly addressing issue [#51](https://github.com/NOAA-EMC/global-workflow/issues/51). In support of this effort, added shellcheck directives for array declarations and consolidated existing directives, ensuring the code adheres to best practices and is easier to understand. Continued refining the branch global-workflow/feature/gfsv17-fsm with these style improvements, reinforcing the commitment to high-quality, maintainable code that benefits the entire development team.
