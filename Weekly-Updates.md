@@ -1,3 +1,20 @@
+## Week of 8/24/2026-8/28/2026
+_Automatically maintained log of weekly GitHub activity._
+
+### 🔀 Pull Requests
+_No pull requests this week._
+
+### 🌿 Work in Progress
+| Repository (branch) | Work Description |
+|---------------------|------------------|
+| global-workflow (feature/gfsv17-fsm branch) | feat(exglobal_fcst_fsm.sh): refactor FSM scan/release logic into shared … · refactor(exglobal_fcst_fsm.sh): improve code formatting and documentatio… · refactor(exglobal_fcst_fsm.sh): remove prep workflow logic and simplify … |
+
+
+### 💾 Work Summary
+Refactoring efforts on the branch global-workflow/feature/gfsv17-fsm focused on enhancing the FSM scan and release logic by consolidating it into a shared function. Improvements were made to code formatting and documentation clarity, which will facilitate future maintenance. Additionally, unnecessary preparation workflow logic was removed, simplifying the overall FSM structure. In parallel, a review of PR [#5232](https://github.com/NOAA-EMC/global-workflow/pull/5232) took place, which involved updating modules related to wave jobs and forecasts in the dev/gfs.v17 branch. Feedback was provided to ensure the changes align with project standards and enhance functionality. Overall, the week was productive, with significant strides made in both code quality and collaborative review processes.
+
+---
+
 ## Week of 8/17/2026-8/21/2026
 _Automatically maintained log of weekly GitHub activity._
 
@@ -13,7 +30,6 @@ _Automatically maintained log of weekly GitHub activity._
 | global-workflow (bug/gfsv17-forecast-FHMAX branch) | fix(ush/forecast_postdet.sh): Simplify MOM6 final forecast hour extracti… |
 | global-workflow (feature/gfsv17-module-atmos_prod branch) | chore(dev): refactor module loading output to use version variables · chore(gfs/atmos): parameterize cfp and cray-pals module versions · chore(atmos/npoess): update ve module loading to use versioned variable |
 | global-workflow (feature/gfsv17-module-awips branch) | chore(dev): refactor module loading output to use version variables · chore(gfs/atmos): parameterize cfp and cray-pals module versions · chore(atmos/npoess): update ve module loading to use versioned variable |
-
 
 ### 💾 Work Summary
 Merged a fix in [#5210](https://github.com/NOAA-EMC/global-workflow/pull/5210) that corrected the OCN product table's sentinel filename issue, which had caused the forecast manager OCN rank to stall. Continued refining module loading across various scripts to enhance efficiency, including parameterizing module versions and streamlining dependencies in multiple atmos and gempak scripts. In parallel, ongoing work in the branch global-workflow/bug/gfsv17-forecast-FHMAX focuses on simplifying the extraction process for the final forecast hour in the MOM6 model. Additionally, progress is being made in two feature branches aimed at further refining module loading outputs and versioning. Reviewed and approved PR [#5215](https://github.com/NOAA-EMC/global-workflow/pull/5215), contributing to the overall improvement of the global-workflow repository.
