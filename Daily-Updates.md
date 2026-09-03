@@ -1,3 +1,25 @@
+## September 2, 2026
+_Wednesday_
+
+### 🔀 Pull Requests
+| # | Repository | Title | Status |
+|---|------------|-------|--------|
+| [#5257](https://github.com/NOAA-EMC/global-workflow/pull/5257) | global-workflow | (develop) DBN alert restructuring and fixes from dev/gfs.v17 | ⬜ Draft |
+
+### 🐛 Issues
+_No issue activity for this date._
+
+### 🌿 Work in Progress
+| Repository (branch) | Work Description |
+|---------------------|------------------|
+| global-workflow (feature/dev-dbn-cdate branch) | fix: Re-enable DBN alerts and SENDDBN configuration for GFS jobs · feat(dbn): Add fake dbn_alert stub and enable DBN configuration for GFS · fix(gfs): Use HOMEglobal variable for DBNROOT path |
+
+
+### 💾 Work Summary
+Focused on enhancing the DBN alert system within the global-workflow repository, specifically addressing issues related to GFS jobs. Commits included re-enabling DBN alerts and refining the SENDDBN configuration, which are crucial for ensuring accurate data transmission in weather forecasting. Developed a fake dbn_alert stub to facilitate testing and enabled the DBN configuration for GFS, while also correcting the DBNROOT path to utilize the HOMEglobal variable. Continued refining the dbn_alert logging by extracting RUN.PDY from the file path, which improves traceability and debugging. Work in progress on the branch global-workflow/feature/dev-dbn-cdate aims to solidify these enhancements, ultimately advancing the reliability and functionality of the system.
+
+---
+
 ## September 1, 2026
 _Tuesday_
 
@@ -13,7 +35,6 @@ _No issue activity for this date._
 | Repository (branch) | Work Description |
 |---------------------|------------------|
 | global-workflow (feature/dev-dbn-cdate branch) | fix: Remove legacy DBN alerts and fix shell script bugs |
-
 
 ### 💾 Work Summary
 Merged [#5225](https://github.com/NOAA-EMC/global-workflow/pull/5225), which minimized module loading for GFS product generation ecFlow scripts, ensuring that each job only loads the necessary modules. This improvement not only enhances efficiency but also addresses issues raised in [#4518](https://github.com/NOAA-EMC/global-workflow/issues/4518) and [#4519](https://github.com/NOAA-EMC/global-workflow/issues/4519), contributing to a more streamlined workflow. Continued work on the branch global-workflow/feature/dev-dbn-cdate focused on removing legacy DBN alerts and fixing shell script bugs, further refining the system's reliability and performance. This ongoing effort aims to eliminate outdated processes and enhance overall functionality, aligning with the project's long-term goals.
