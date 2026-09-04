@@ -1,3 +1,27 @@
+## September 3, 2026
+_Thursday_
+
+### 🔀 Pull Requests
+| # | Repository | Title | Status |
+|---|------------|-------|--------|
+| [#5257](https://github.com/NOAA-EMC/global-workflow/pull/5257) | global-workflow | (develop) DBN alert restructuring and fixes from dev/gfs.v17 | 🟣 Merged |
+| [#5260](https://github.com/NOAA-EMC/global-workflow/pull/5260) | global-workflow | (develop) Remove CDATE variable, harden JTWC bulletin handling, and add fake DBN alert stub | ⬜ Draft |
+
+### 🐛 Issues
+_No issue activity for this date._
+
+### 🌿 Work in Progress
+| Repository (branch) | Work Description |
+|---------------------|------------------|
+| global-workflow (feature/CDATE_and_JTWC branch) | chore: Remove CDATE environment variable usage across workflows · feat(dbn_alert): Add fake DBN alert stub for development and testing · chore: Standardize date variable naming across verification jobs |
+| global-workflow (feature/reloc branch) | refactor: Simplify tropical cyclone QC job naming and remove relocation … |
+
+
+### 💾 Work Summary
+Merged [#5257](https://github.com/NOAA-EMC/global-workflow/pull/5257), which focused on restructuring the DBN alert system and implementing fixes from dev/gfs.v17, enhancing the robustness of alert handling. Continued refining the workflow by removing the CDATE variable across processes and standardizing date variable naming, ensuring consistency and reducing potential errors. In-progress work on the branch global-workflow/feature/CDATE_and_JTWC advanced the addition of a fake DBN alert stub for non-production testing, facilitating smoother development and testing phases. Additionally, progress on global-workflow/feature/reloc simplified the tropical cyclone QC job naming and eliminated unnecessary relocation logic, streamlining operations for future enhancements.
+
+---
+
 ## September 2, 2026
 _Wednesday_
 
@@ -13,7 +37,6 @@ _No issue activity for this date._
 | Repository (branch) | Work Description |
 |---------------------|------------------|
 | global-workflow (feature/dev-dbn-cdate branch) | fix: Re-enable DBN alerts and SENDDBN configuration for GFS jobs · feat(dbn): Add fake dbn_alert stub and enable DBN configuration for GFS · fix(gfs): Use HOMEglobal variable for DBNROOT path |
-
 
 ### 💾 Work Summary
 Focused on enhancing the DBN alert system within the global-workflow repository, specifically addressing issues related to GFS jobs. Commits included re-enabling DBN alerts and refining the SENDDBN configuration, which are crucial for ensuring accurate data transmission in weather forecasting. Developed a fake dbn_alert stub to facilitate testing and enabled the DBN configuration for GFS, while also correcting the DBNROOT path to utilize the HOMEglobal variable. Continued refining the dbn_alert logging by extracting RUN.PDY from the file path, which improves traceability and debugging. Work in progress on the branch global-workflow/feature/dev-dbn-cdate aims to solidify these enhancements, ultimately advancing the reliability and functionality of the system.
