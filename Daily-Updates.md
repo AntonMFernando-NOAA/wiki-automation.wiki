@@ -1,3 +1,27 @@
+## September 4, 2026
+_Friday_
+
+### 🔀 Pull Requests
+| # | Repository | Title | Status |
+|---|------------|-------|--------|
+| [#5260](https://github.com/NOAA-EMC/global-workflow/pull/5260) | global-workflow | (develop) Remove CDATE variable, harden JTWC bulletin handling, and add fake DBN alert stub | 🟣 Merged |
+| [#5266](https://github.com/NOAA-EMC/global-workflow/pull/5266) | global-workflow | (develop) Align AWIPS forecast-hour fanout and clean up GSI diagnostic staging | ⬜ Draft |
+| [#5264](https://github.com/NOAA-EMC/global-workflow/pull/5264) | global-workflow | (develop) Remove tropical cyclone relocation from the tropcy QC job | ⬜ Draft |
+
+### 🐛 Issues
+_No issue activity for this date._
+
+### 🌿 Work in Progress
+| Repository (branch) | Work Description |
+|---------------------|------------------|
+| global-workflow (feature/gsi-awips branch) | feat(awips,diag): Add AWIPS-specific forecast hour configuration and dia… |
+
+
+### 💾 Work Summary
+Merged changes in [#5260](https://github.com/NOAA-EMC/global-workflow/pull/5260) that removed the CDATE variable, hardened JTWC bulletin handling, and added a fake DBN alert stub, enhancing non-production testing capabilities. Continued refining the alignment of AWIPS forecast-hour fanout and GSI diagnostic staging in the open PR [#5266](https://github.com/NOAA-EMC/global-workflow/pull/5266), which ports critical updates from `dev/gfs.v17`. Progressed work on the branch global-workflow/feature/gsi-awips, focusing on adding AWIPS-specific forecast hour configuration and diagnostic retention controls, which will improve the overall forecasting accuracy and data management. Each of these efforts contributes to a more robust global workflow, ensuring better performance and reliability in weather forecasting systems.
+
+---
+
 ## September 3, 2026
 _Thursday_
 
@@ -15,7 +39,6 @@ _No issue activity for this date._
 |---------------------|------------------|
 | global-workflow (feature/CDATE_and_JTWC branch) | chore: Remove CDATE environment variable usage across workflows · feat(dbn_alert): Add fake DBN alert stub for development and testing · chore: Standardize date variable naming across verification jobs |
 | global-workflow (feature/reloc branch) | refactor: Simplify tropical cyclone QC job naming and remove relocation … |
-
 
 ### 💾 Work Summary
 Merged [#5257](https://github.com/NOAA-EMC/global-workflow/pull/5257), which focused on restructuring the DBN alert system and implementing fixes from dev/gfs.v17, enhancing the robustness of alert handling. Continued refining the workflow by removing the CDATE variable across processes and standardizing date variable naming, ensuring consistency and reducing potential errors. In-progress work on the branch global-workflow/feature/CDATE_and_JTWC advanced the addition of a fake DBN alert stub for non-production testing, facilitating smoother development and testing phases. Additionally, progress on global-workflow/feature/reloc simplified the tropical cyclone QC job naming and eliminated unnecessary relocation logic, streamlining operations for future enhancements.
