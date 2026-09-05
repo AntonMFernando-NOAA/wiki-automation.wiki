@@ -1,3 +1,29 @@
+## Week of 8/31/2026-9/4/2026
+_Automatically maintained log of weekly GitHub activity._
+
+### 🔀 Pull Requests
+| # | Repository | Title | Status |
+|---|------------|-------|--------|
+| [#5260](https://github.com/NOAA-EMC/global-workflow/pull/5260) | global-workflow | (develop) Remove CDATE variable, harden JTWC bulletin handling, and add fake DBN alert stub | 🟣 Merged |
+| [#5257](https://github.com/NOAA-EMC/global-workflow/pull/5257) | global-workflow | (develop) DBN alert restructuring and fixes from dev/gfs.v17 | 🟣 Merged |
+| [#5225](https://github.com/NOAA-EMC/global-workflow/pull/5225) | global-workflow | (dev/gfs.v17) Minimize module loading for GFS product (atmos/ice/ocean) ecf scripts | 🟣 Merged |
+| [#5266](https://github.com/NOAA-EMC/global-workflow/pull/5266) | global-workflow | (develop) Align AWIPS forecast-hour fanout and clean up GSI diagnostic staging | ⬜ Draft |
+| [#5264](https://github.com/NOAA-EMC/global-workflow/pull/5264) | global-workflow | (develop) Remove tropical cyclone relocation from the tropcy QC job | ⬜ Draft |
+
+### 🌿 Work in Progress
+| Repository (branch) | Work Description |
+|---------------------|------------------|
+| global-workflow (feature/CDATE_and_JTWC branch) | chore: Remove CDATE environment variable usage across workflows · feat(dbn_alert): Add fake DBN alert stub for development and testing · chore: Standardize date variable naming across verification jobs |
+| global-workflow (feature/dev-dbn-cdate branch) | fix: Remove legacy DBN alerts and fix shell script bugs · fix: Re-enable DBN alerts and SENDDBN configuration for GFS jobs · feat(dbn): Add fake dbn_alert stub and enable DBN configuration for GFS |
+| global-workflow (feature/gsi-awips branch) | feat(awips,diag): Add AWIPS-specific forecast hour configuration and dia… |
+| global-workflow (feature/reloc branch) | refactor: Simplify tropical cyclone QC job naming and remove relocation … |
+
+
+### 💾 Work Summary
+Merged several pull requests in the global-workflow repository, including the removal of the CDATE variable and enhancements to JTWC bulletin handling, which also introduced a fake DBN alert stub for testing purposes in [#5260](https://github.com/NOAA-EMC/global-workflow/pull/5260). Continued with restructuring and fixes for DBN alerts, improving the overall functionality as seen in [#5257](https://github.com/NOAA-EMC/global-workflow/pull/5257). On the configuration side, work was done to minimize module loading in GFS product generation scripts, addressing issues referenced in [#5225](https://github.com/NOAA-EMC/global-workflow/pull/5225). In parallel, ongoing efforts in the branch global-workflow/feature/CDATE_and_JTWC focused on standardizing date variable naming and enhancing DBN alert configurations. Additionally, a review was conducted for PR [#5182](https://github.com/NOAA-EMC/global-workflow/pull/5182), which received approval.
+
+---
+
 ## Week of 8/24/2026-8/28/2026
 _Automatically maintained log of weekly GitHub activity._
 
@@ -8,7 +34,6 @@ _No pull requests this week._
 | Repository (branch) | Work Description |
 |---------------------|------------------|
 | global-workflow (feature/gfsv17-fsm branch) | feat(exglobal_fcst_fsm.sh): refactor FSM scan/release logic into shared … · refactor(exglobal_fcst_fsm.sh): improve code formatting and documentatio… · refactor(exglobal_fcst_fsm.sh): remove prep workflow logic and simplify … |
-
 
 ### 💾 Work Summary
 Refactoring efforts on the branch global-workflow/feature/gfsv17-fsm focused on enhancing the FSM scan and release logic by consolidating it into a shared function. Improvements were made to code formatting and documentation clarity, which will facilitate future maintenance. Additionally, unnecessary preparation workflow logic was removed, simplifying the overall FSM structure. In parallel, a review of PR [#5232](https://github.com/NOAA-EMC/global-workflow/pull/5232) took place, which involved updating modules related to wave jobs and forecasts in the dev/gfs.v17 branch. Feedback was provided to ensure the changes align with project standards and enhance functionality. Overall, the week was productive, with significant strides made in both code quality and collaborative review processes.
