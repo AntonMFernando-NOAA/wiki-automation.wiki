@@ -1,3 +1,19 @@
+## September 8, 2026
+_Tuesday_
+
+### 🔀 Pull Requests
+| # | Repository | Title | Status |
+|---|------------|-------|--------|
+| [#5264](https://github.com/NOAA-EMC/global-workflow/pull/5264) | global-workflow | (develop) Remove tropical cyclone relocation from the tropcy QC job | 🟣 Merged |
+
+### 🐛 Issues
+_No issue activity for this date._
+
+### 💾 Work Summary
+Focused on refining the tropical cyclone quality control processes in the global-workflow repository. Merged [#5264](https://github.com/NOAA-EMC/global-workflow/pull/5264), which removed the hurricane relocation logic from the tropcy QC job, streamlining the workflow and enhancing the accuracy of tropical cyclone assessments. This change not only simplifies the codebase but also aligns with ongoing efforts to improve model performance and reliability in forecasting. The renaming of `JGLOBAL_ATMOS_TROPCY_QC_RELOC` to `JGLOBAL_ATMOS_TRO` further clarifies the purpose of the variable, contributing to better code readability and maintainability for future development.
+
+---
+
 ## September 7, 2026
 _Monday_
 
