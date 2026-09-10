@@ -1,3 +1,25 @@
+## September 9, 2026
+_Wednesday_
+
+### 🔀 Pull Requests
+| # | Repository | Title | Status |
+|---|------------|-------|--------|
+| [#5266](https://github.com/NOAA-EMC/global-workflow/pull/5266) | global-workflow | (develop) Align AWIPS forecast-hour fanout and clean up GSI diagnostic staging | 🟣 Merged |
+
+### 🐛 Issues
+_No issue activity for this date._
+
+### 🌿 Work in Progress
+| Repository (branch) | Work Description |
+|---------------------|------------------|
+| global-workflow (feature/ecf-jjob branch) | chore: Convert job script filenames to lowercase and add extensions |
+
+
+### 💾 Work Summary
+Merged [#5266](https://github.com/NOAA-EMC/global-workflow/pull/5266), which aligned AWIPS forecast-hour fanout and cleaned up GSI diagnostic staging, effectively integrating critical updates from `dev/gfs.v17`. This work not only enhances the accuracy of forecast outputs but also streamlines diagnostic processes, contributing to improved operational efficiency. Continued progress on the branch global-workflow/feature/ecf-jjob involved converting job script filenames to lowercase and adding extensions, ensuring consistency and adherence to best practices in file management. These efforts collectively advance the project's goal of delivering reliable and maintainable software solutions for meteorological applications.
+
+---
+
 ## September 8, 2026
 _Tuesday_
 
