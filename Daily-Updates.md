@@ -1,3 +1,25 @@
+## September 10, 2026
+_Thursday_
+
+### 🔀 Pull Requests
+| # | Repository | Title | Status |
+|---|------------|-------|--------|
+| [#5275](https://github.com/NOAA-EMC/global-workflow/pull/5275) | global-workflow | (develop) Apply consistent ecf, J-Job, and ex-script naming | ⬜ Draft |
+
+### 🐛 Issues
+_No issue activity for this date._
+
+### 🌿 Work in Progress
+| Repository (branch) | Work Description |
+|---------------------|------------------|
+| global-workflow (feature/ecf-jjob-copy branch) | Adopt gfs.v17 ecFlow scripts with per-job module loading |
+
+
+### 💾 Work Summary
+Focused on adopting gfs.v17 ecFlow scripts with per-job module loading in the branch global-workflow/feature/ecf-jjob-copy. This work aims to enhance the modularity and efficiency of job execution, ultimately improving the overall performance of the workflow. By implementing these changes, the project can better manage resources and streamline operations, which is crucial for meeting upcoming project deadlines and ensuring scalability. Continued refining the integration of these scripts, ensuring that each module aligns with existing infrastructure and adheres to best practices, thus laying a solid foundation for future enhancements.
+
+---
+
 ## September 9, 2026
 _Wednesday_
 
@@ -13,7 +35,6 @@ _No issue activity for this date._
 | Repository (branch) | Work Description |
 |---------------------|------------------|
 | global-workflow (feature/ecf-jjob branch) | chore: Convert job script filenames to lowercase and add extensions |
-
 
 ### 💾 Work Summary
 Merged [#5266](https://github.com/NOAA-EMC/global-workflow/pull/5266), which aligned AWIPS forecast-hour fanout and cleaned up GSI diagnostic staging, effectively integrating critical updates from `dev/gfs.v17`. This work not only enhances the accuracy of forecast outputs but also streamlines diagnostic processes, contributing to improved operational efficiency. Continued progress on the branch global-workflow/feature/ecf-jjob involved converting job script filenames to lowercase and adding extensions, ensuring consistency and adherence to best practices in file management. These efforts collectively advance the project's goal of delivering reliable and maintainable software solutions for meteorological applications.
