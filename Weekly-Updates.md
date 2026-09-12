@@ -1,3 +1,26 @@
+## Week of 9/7/2026-9/11/2026
+_Automatically maintained log of weekly GitHub activity._
+
+### 🔀 Pull Requests
+| # | Repository | Title | Status |
+|---|------------|-------|--------|
+| [#5266](https://github.com/NOAA-EMC/global-workflow/pull/5266) | global-workflow | (develop) Align AWIPS forecast-hour fanout and clean up GSI diagnostic staging | 🟣 Merged |
+| [#5264](https://github.com/NOAA-EMC/global-workflow/pull/5264) | global-workflow | (develop) Remove tropical cyclone relocation from the tropcy QC job | 🟣 Merged |
+| [#5275](https://github.com/NOAA-EMC/global-workflow/pull/5275) | global-workflow | (develop) Apply consistent ecf, J-Job, and ex-script naming | 🟢 Open |
+
+### 🌿 Work in Progress
+| Repository (branch) | Work Description |
+|---------------------|------------------|
+| global-workflow (bugfix/gaeac6-dtn branch) | chore: Convert job script filenames to lowercase and add extensions · Add dtn module type and guard module reset on Gaea C6 |
+| global-workflow (feature/ecf-jjob branch) | chore: Convert job script filenames to lowercase and add extensions |
+| global-workflow (feature/ecf-jjob-copy branch) | chore: Convert job script filenames to lowercase and add extensions · Adopt gfs.v17 ecFlow scripts with per-job module loading |
+
+
+### 💾 Work Summary
+Merged changes in the global-workflow repository to align the AWIPS forecast-hour fanout and streamline GSI diagnostic staging through PR [#5266](https://github.com/NOAA-EMC/global-workflow/pull/5266). Additionally, removed hurricane relocation logic from the tropical cyclone QC job, as detailed in PR [#5264](https://github.com/NOAA-EMC/global-workflow/pull/5264). In parallel, work continued on several branches to standardize job script filenames by converting them to lowercase and adding necessary extensions. This effort is part of the ongoing enhancements in the global-workflow repository, with branches such as global-workflow/bugfix/gaeac6-dtn and global-workflow/feature/ecf-jjob actively addressing these improvements. PRs were also reviewed, including an approval for [#5256](https://github.com/NOAA-EMC/global-workflow/pull/5256) and comments provided on another related submission.
+
+---
+
 ## Week of 8/31/2026-9/4/2026
 _Automatically maintained log of weekly GitHub activity._
 
@@ -17,7 +40,6 @@ _Automatically maintained log of weekly GitHub activity._
 | global-workflow (feature/dev-dbn-cdate branch) | fix: Remove legacy DBN alerts and fix shell script bugs · fix: Re-enable DBN alerts and SENDDBN configuration for GFS jobs · feat(dbn): Add fake dbn_alert stub and enable DBN configuration for GFS |
 | global-workflow (feature/gsi-awips branch) | feat(awips,diag): Add AWIPS-specific forecast hour configuration and dia… |
 | global-workflow (feature/reloc branch) | refactor: Simplify tropical cyclone QC job naming and remove relocation … |
-
 
 ### 💾 Work Summary
 Merged several pull requests in the global-workflow repository, including the removal of the CDATE variable and enhancements to JTWC bulletin handling, which also introduced a fake DBN alert stub for testing purposes in [#5260](https://github.com/NOAA-EMC/global-workflow/pull/5260). Continued with restructuring and fixes for DBN alerts, improving the overall functionality as seen in [#5257](https://github.com/NOAA-EMC/global-workflow/pull/5257). On the configuration side, work was done to minimize module loading in GFS product generation scripts, addressing issues referenced in [#5225](https://github.com/NOAA-EMC/global-workflow/pull/5225). In parallel, ongoing efforts in the branch global-workflow/feature/CDATE_and_JTWC focused on standardizing date variable naming and enhancing DBN alert configurations. Additionally, a review was conducted for PR [#5182](https://github.com/NOAA-EMC/global-workflow/pull/5182), which received approval.
