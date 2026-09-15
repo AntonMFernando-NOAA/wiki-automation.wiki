@@ -1,3 +1,26 @@
+## September 14, 2026
+_Monday_
+
+### 🔀 Pull Requests
+| # | Repository | Title | Status |
+|---|------------|-------|--------|
+| [#5275](https://github.com/NOAA-EMC/global-workflow/pull/5275) | global-workflow | (develop) Apply consistent ecf, J-Job, and ex-script naming | 🟢 Open |
+
+### 🐛 Issues
+_No issue activity for this date._
+
+### 🌿 Work in Progress
+| Repository (branch) | Work Description |
+|---------------------|------------------|
+| global-workflow (feature/ci-hist_init branch) | chore(ctests): rename wave prep directory to init across test cases |
+| global-workflow (feature/ecf-jjob branch) | Add dtn module type and guard module reset on Gaea C6 · Update ush/module-setup.sh |
+
+
+### 💾 Work Summary
+Focused on enhancing consistency in job naming conventions within the GFS package by addressing the requirements outlined in [#5275](https://github.com/NOAA-EMC/global-workflow/pull/5275). This involved applying standardized naming for ecFlow scripts, J-Jobs, and ex-scripts, ensuring that all components align correctly to improve maintainability and clarity. Continued refining the branch global-workflow/feature/ecf-jjob by adding a dtn module type and implementing a guard module reset on Gaea C6, which directly supports the overall stability and functionality of the workflow. Additionally, updated ush/module-setup.sh to reflect these changes, reinforcing the infrastructure for future development. Progress was also made on global-workflow/feature/ci-hist_init, where the wave prep directory was renamed to init across test cases, further streamlining the testing process.
+
+---
+
 ## September 11, 2026
 _Friday_
 
@@ -11,7 +34,6 @@ _No issue activity for this date._
 | Repository (branch) | Work Description |
 |---------------------|------------------|
 | global-workflow (bugfix/gaeac6-dtn branch) | Add dtn module type and guard module reset on Gaea C6 |
-
 
 ### 💾 Work Summary
 Focused on enhancing the Gaea C6 module by adding the dtn module type and implementing a guard for module reset in the branch global-workflow/bugfix/gaeac6-dtn. This work aims to improve the stability and reliability of the Gaea C6 system, ensuring that module resets occur only under appropriate conditions, which is crucial for maintaining system integrity. By addressing this bug, progress was made toward a more robust workflow, ultimately advancing the overall functionality and user experience of the application. Continued refinement of these features will pave the way for future enhancements and a smoother deployment process.
