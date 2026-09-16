@@ -1,3 +1,23 @@
+## September 15, 2026
+_Tuesday_
+
+### 🔀 Pull Requests
+_No pull request activity for this date._
+
+### 🐛 Issues
+_No issue activity for this date._
+
+### 🌿 Work in Progress
+| Repository (branch) | Work Description |
+|---------------------|------------------|
+| global-workflow (feature/ecflow-test branch) | feat(c96): Add C96 S2SW workflow configuration and ECF scripts · feat(c96): Update C96 S2SW workflow for Ursa/Slurm migration |
+
+
+### 💾 Work Summary
+Focused on enhancing the C96 S2SW workflow configuration in the branch global-workflow/feature/ecflow-test, which is crucial for streamlining the migration to Ursa/Slurm. Added new ECF scripts to support this transition, ensuring that the workflow remains efficient and robust. Updated existing configurations to align with the latest requirements, thereby advancing the overall project goals of improving computational efficiency and resource management. This work not only addresses immediate needs but also lays the groundwork for future scalability and performance enhancements within the workflow system.
+
+---
+
 ## September 14, 2026
 _Monday_
 
@@ -14,7 +34,6 @@ _No issue activity for this date._
 |---------------------|------------------|
 | global-workflow (feature/ci-hist_init branch) | chore(ctests): rename wave prep directory to init across test cases |
 | global-workflow (feature/ecf-jjob branch) | Add dtn module type and guard module reset on Gaea C6 · Update ush/module-setup.sh |
-
 
 ### 💾 Work Summary
 Focused on enhancing consistency in job naming conventions within the GFS package by addressing the requirements outlined in [#5275](https://github.com/NOAA-EMC/global-workflow/pull/5275). This involved applying standardized naming for ecFlow scripts, J-Jobs, and ex-scripts, ensuring that all components align correctly to improve maintainability and clarity. Continued refining the branch global-workflow/feature/ecf-jjob by adding a dtn module type and implementing a guard module reset on Gaea C6, which directly supports the overall stability and functionality of the workflow. Additionally, updated ush/module-setup.sh to reflect these changes, reinforcing the infrastructure for future development. Progress was also made on global-workflow/feature/ci-hist_init, where the wave prep directory was renamed to init across test cases, further streamlining the testing process.
