@@ -1,3 +1,25 @@
+## September 16, 2026
+_Wednesday_
+
+### 🔀 Pull Requests
+| # | Repository | Title | Status |
+|---|------------|-------|--------|
+| [#5275](https://github.com/NOAA-EMC/global-workflow/pull/5275) | global-workflow | (develop) Apply consistent ecf, J-Job, and ex-script naming | 🟣 Merged |
+
+### 🐛 Issues
+_No issue activity for this date._
+
+### 🌿 Work in Progress
+| Repository (branch) | Work Description |
+|---------------------|------------------|
+| global-workflow (feature/ecflow-test branch) | feat(ursa): Add suite deletion before loading in bootstrap workflow · feat(ursa): Add HPC account and queue variables to bootstrap workflow · chore(ursa): Remove shebang from ECF scripts |
+
+
+### 💾 Work Summary
+Merged [#5275](https://github.com/NOAA-EMC/global-workflow/pull/5275), applying consistent naming conventions for ecFlow scripts, J-Jobs, and ex-scripts within the GFS package. This alignment fulfills an EE2 requirement, enhancing clarity and maintainability across the project. Continued work in the branch global-workflow/feature/ecflow-test focused on adding suite deletion before loading in the bootstrap workflow, alongside introducing HPC account and queue variables. Additionally, removed the shebang from ECF scripts to streamline execution. These enhancements aim to improve workflow efficiency and adaptability, ensuring the system meets evolving operational needs.
+
+---
+
 ## September 15, 2026
 _Tuesday_
 
@@ -11,7 +33,6 @@ _No issue activity for this date._
 | Repository (branch) | Work Description |
 |---------------------|------------------|
 | global-workflow (feature/ecflow-test branch) | feat(c96): Add C96 S2SW workflow configuration and ECF scripts · feat(c96): Update C96 S2SW workflow for Ursa/Slurm migration |
-
 
 ### 💾 Work Summary
 Focused on enhancing the C96 S2SW workflow configuration in the branch global-workflow/feature/ecflow-test, which is crucial for streamlining the migration to Ursa/Slurm. Added new ECF scripts to support this transition, ensuring that the workflow remains efficient and robust. Updated existing configurations to align with the latest requirements, thereby advancing the overall project goals of improving computational efficiency and resource management. This work not only addresses immediate needs but also lays the groundwork for future scalability and performance enhancements within the workflow system.
