@@ -1,3 +1,24 @@
+## September 17, 2026
+_Thursday_
+
+### 🔀 Pull Requests
+_No pull request activity for this date._
+
+### 🐛 Issues
+_No issue activity for this date._
+
+### 🌿 Work in Progress
+| Repository (branch) | Work Description |
+|---------------------|------------------|
+| global-workflow (feature/ecflow-c48-atm branch) | chore(ecflow): Add ECF scripts and workflow utilities for GFS forecastin… · fix(ecflow): Escape printf format string in atmos_prod.ecf · feat(ecflow): Add cleanup status tracking and conditional experiment ove… |
+| global-workflow (feature/ecflow-test branch) | feat(ursa): Migrate C96 bootstrap from shell to Python · feat(ecflow): Add forecast hour grouping and scaling to product tasks · feat(ursa): Add default CI variable handling to bootstrap YAML loader |
+
+
+### 💾 Work Summary
+Focused on enhancing the ECF workflow in the global-workflow repository, specifically in the branch global-workflow/feature/ecflow-c48-atm. Added ECF scripts and workflow utilities for GFS forecasting, which are crucial for improving forecasting accuracy and efficiency. Addressed a bug by escaping the printf format string in atmos_prod.ecf, ensuring stability in the workflow. Advanced the project by implementing cleanup status tracking and conditional experiment overwrite features, which streamline the management of experiments. Simultaneously, in the branch global-workflow/feature/ecflow-test, migrated the C96 bootstrap process from shell to Python, enhancing maintainability and flexibility. Introduced forecast hour grouping and scaling to product tasks, along with default CI variable handling in the bootstrap YAML loader, all aimed at optimizing the overall forecasting process.
+
+---
+
 ## September 16, 2026
 _Wednesday_
 
@@ -13,7 +34,6 @@ _No issue activity for this date._
 | Repository (branch) | Work Description |
 |---------------------|------------------|
 | global-workflow (feature/ecflow-test branch) | feat(ursa): Add suite deletion before loading in bootstrap workflow · feat(ursa): Add HPC account and queue variables to bootstrap workflow · chore(ursa): Remove shebang from ECF scripts |
-
 
 ### 💾 Work Summary
 Merged [#5275](https://github.com/NOAA-EMC/global-workflow/pull/5275), applying consistent naming conventions for ecFlow scripts, J-Jobs, and ex-scripts within the GFS package. This alignment fulfills an EE2 requirement, enhancing clarity and maintainability across the project. Continued work in the branch global-workflow/feature/ecflow-test focused on adding suite deletion before loading in the bootstrap workflow, alongside introducing HPC account and queue variables. Additionally, removed the shebang from ECF scripts to streamline execution. These enhancements aim to improve workflow efficiency and adaptability, ensuring the system meets evolving operational needs.
