@@ -1,3 +1,25 @@
+## Week of 9/14/2026-9/18/2026
+_Automatically maintained log of weekly GitHub activity._
+
+### 🔀 Pull Requests
+| # | Repository | Title | Status |
+|---|------------|-------|--------|
+| [#5275](https://github.com/NOAA-EMC/global-workflow/pull/5275) | global-workflow | (develop) Apply consistent ecf, J-Job, and ex-script naming | 🟣 Merged |
+
+### 🌿 Work in Progress
+| Repository (branch) | Work Description |
+|---------------------|------------------|
+| global-workflow (feature/ci-hist_init branch) | chore(ctests): rename wave prep directory to init across test cases |
+| global-workflow (feature/ecf-jjob branch) | Add dtn module type and guard module reset on Gaea C6 · Update ush/module-setup.sh |
+| global-workflow (feature/ecflow-c48-atm branch) | chore(ecflow): Add ECF scripts and workflow utilities for GFS forecastin… · fix(ecflow): Escape printf format string in atmos_prod.ecf · feat(ecflow): Add cleanup status tracking and conditional experiment ove… |
+| global-workflow (feature/ecflow-test branch) | feat(c96): Add C96 S2SW workflow configuration and ECF scripts · feat(c96): Update C96 S2SW workflow for Ursa/Slurm migration · feat(ursa): Add suite deletion before loading in bootstrap workflow |
+
+
+### 💾 Work Summary
+Merged a pull request in the global-workflow repository that established consistent naming conventions for ecFlow scripts, J-Jobs, and ex-scripts, addressing an EE2 requirement for the GFS package, as detailed in [#5275](https://github.com/NOAA-EMC/global-workflow/pull/5275). In parallel, work continued on the branch global-workflow/feature/ci-hist_init, which involved renaming the wave preparation directory to "init" across various test cases. Additionally, enhancements were made on the global-workflow/feature/ecf-jjob branch by adding a dtn module type and implementing a guard for module resets on Gaea C6, along with updates to the module setup script. New ECF scripts and workflow utilities for GFS forecasting were introduced on the global-workflow/feature/ecflow-c48-atm branch, while the global-workflow/feature/ecflow-test branch saw the addition of C96 S2SW workflow configurations and improvements for Ursa/Slurm migration.
+
+---
+
 ## Week of 9/7/2026-9/11/2026
 _Automatically maintained log of weekly GitHub activity._
 
@@ -14,7 +36,6 @@ _Automatically maintained log of weekly GitHub activity._
 | global-workflow (bugfix/gaeac6-dtn branch) | chore: Convert job script filenames to lowercase and add extensions · Add dtn module type and guard module reset on Gaea C6 |
 | global-workflow (feature/ecf-jjob branch) | chore: Convert job script filenames to lowercase and add extensions |
 | global-workflow (feature/ecf-jjob-copy branch) | chore: Convert job script filenames to lowercase and add extensions · Adopt gfs.v17 ecFlow scripts with per-job module loading |
-
 
 ### 💾 Work Summary
 Merged changes in the global-workflow repository to align the AWIPS forecast-hour fanout and streamline GSI diagnostic staging through PR [#5266](https://github.com/NOAA-EMC/global-workflow/pull/5266). Additionally, removed hurricane relocation logic from the tropical cyclone QC job, as detailed in PR [#5264](https://github.com/NOAA-EMC/global-workflow/pull/5264). In parallel, work continued on several branches to standardize job script filenames by converting them to lowercase and adding necessary extensions. This effort is part of the ongoing enhancements in the global-workflow repository, with branches such as global-workflow/bugfix/gaeac6-dtn and global-workflow/feature/ecf-jjob actively addressing these improvements. PRs were also reviewed, including an approval for [#5256](https://github.com/NOAA-EMC/global-workflow/pull/5256) and comments provided on another related submission.
