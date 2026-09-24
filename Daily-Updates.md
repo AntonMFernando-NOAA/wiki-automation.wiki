@@ -1,3 +1,24 @@
+## September 23, 2026
+_Wednesday_
+
+### 🔀 Pull Requests
+_No pull request activity for this date._
+
+### 🐛 Issues
+_No issue activity for this date._
+
+### 🌿 Work in Progress
+| Repository (branch) | Work Description |
+|---------------------|------------------|
+| global-workflow (feature/c48_gefs_test branch) | fix(ecflow): Fix sys.path resolution for ecflow package imports · fix(ecflow): Remove --load-only flag and always defer suite start · fix(ecflow): Add suite deletion command to post-load instructions |
+| global-workflow (feature/ecflow-c48-atm branch) | fix(ecflow): Fix sys.path resolution for ecflow package imports · fix(ecflow): Remove --load-only flag and always defer suite start · fix(ecflow): Add suite deletion command to post-load instructions |
+
+
+### 💾 Work Summary
+Focused on enhancing the ecflow package within the global-workflow repository, significant improvements were made to sys.path resolution, ensuring smoother imports. Adjustments included removing the --load-only flag to always defer suite start, which simplifies the workflow and enhances usability. Additionally, added a suite deletion command to post-load instructions, streamlining the process for users. These changes, implemented in both branches global-workflow/feature/c48_gefs_test and global-workflow/feature/ecflow-c48-atm, aim to improve the overall efficiency and reliability of the ecflow package, ultimately advancing project goals by providing a more robust testing environment.
+
+---
+
 ## September 22, 2026
 _Tuesday_
 
@@ -11,7 +32,6 @@ _No issue activity for this date._
 | Repository (branch) | Work Description |
 |---------------------|------------------|
 | global-workflow (feature/ecflow-c48-atm branch) | refactor(ecflow): Rename symlink_map to copy_map for clarity · fix(gfs): Add Ursa machine support and improve ecflow error handling · feat(ecflow): Add ECF_HOME requirement and improve suite loading UX |
-
 
 ### 💾 Work Summary
 Focused on enhancing the ecflow functionality in the global-workflow repository, specifically in the branch global-workflow/feature/ecflow-c48-atm. Refactored the symlink_map to copy_map for improved clarity, which will aid future developers in understanding the codebase more intuitively. Added support for the Ursa machine and improved error handling within the GFS component, ensuring a more robust and user-friendly experience. Introduced the ECF_HOME requirement and enhanced the suite loading user experience, which is crucial for streamlining workflows and reducing setup friction for users. These improvements collectively advance the goal of creating a more efficient and reliable environment for managing ecflow tasks.
