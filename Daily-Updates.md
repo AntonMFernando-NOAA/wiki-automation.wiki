@@ -1,3 +1,24 @@
+## September 24, 2026
+_Thursday_
+
+### 🔀 Pull Requests
+_No pull request activity for this date._
+
+### 🐛 Issues
+_No issue activity for this date._
+
+### 🌿 Work in Progress
+| Repository (branch) | Work Description |
+|---------------------|------------------|
+| global-workflow (feature/c48_gefs_test branch) | refactor(ecflow): Make ensemble member variables conditional in product … · chore(ecflow): Force overwrite in sync_ecf_scripts.sh copy operation · refactor(ecflow): Support nested copy map destinations with directory cr… |
+| global-workflow (feature/ecflow-c48-atm branch) | refactor(ecflow): Replace static slurm.h include with dynamic ecf_sbatch… · refactor(ecflow): Simplify cycle family naming to use hour only · fix(ecflow): Add PDY and cyc stub variables to ecf_sbatch.sh |
+
+
+### 💾 Work Summary
+Focused on enhancing the ecflow functionality in the global-workflow repository, particularly within the branches global-workflow/feature/c48_gefs_test and global-workflow/feature/ecflow-c48-atm. Refactoring efforts included making ensemble member variables conditional in product tasks and simplifying cycle family naming to improve clarity and usability. These changes aim to streamline the workflow and support more complex directory structures, which ultimately enhances the robustness of the system. Additionally, reviewed PR [#185](https://github.com/NOAA-EMC/MOM6/pull/185) regarding the ufs-wm outputlog feature, providing feedback to ensure alignment with project goals and maintain high code quality standards.
+
+---
+
 ## September 23, 2026
 _Wednesday_
 
@@ -12,7 +33,6 @@ _No issue activity for this date._
 |---------------------|------------------|
 | global-workflow (feature/c48_gefs_test branch) | fix(ecflow): Fix sys.path resolution for ecflow package imports · fix(ecflow): Remove --load-only flag and always defer suite start · fix(ecflow): Add suite deletion command to post-load instructions |
 | global-workflow (feature/ecflow-c48-atm branch) | fix(ecflow): Fix sys.path resolution for ecflow package imports · fix(ecflow): Remove --load-only flag and always defer suite start · fix(ecflow): Add suite deletion command to post-load instructions |
-
 
 ### 💾 Work Summary
 Focused on enhancing the ecflow package within the global-workflow repository, significant improvements were made to sys.path resolution, ensuring smoother imports. Adjustments included removing the --load-only flag to always defer suite start, which simplifies the workflow and enhances usability. Additionally, added a suite deletion command to post-load instructions, streamlining the process for users. These changes, implemented in both branches global-workflow/feature/c48_gefs_test and global-workflow/feature/ecflow-c48-atm, aim to improve the overall efficiency and reliability of the ecflow package, ultimately advancing project goals by providing a more robust testing environment.
