@@ -1,3 +1,21 @@
+## Week of 9/21/2026-9/25/2026
+_Automatically maintained log of weekly GitHub activity._
+
+### 🔀 Pull Requests
+_No pull requests this week._
+
+### 🌿 Work in Progress
+| Repository (branch) | Work Description |
+|---------------------|------------------|
+| global-workflow (feature/c48_gefs_test branch) | feat(ecflow): Add C48_ATM ecFlow suite with task mappings and triggers · refactor(ecflow): Restructure task definitions into modular factory patt… · feat(ecflow): Add CLI overrides for pslot, expdir, and comroot |
+| global-workflow (feature/ecflow-c48-atm branch) | feat(ecflow): Add C48_ATM ecFlow suite with task mappings and triggers · refactor(ecflow): Restructure task definitions into modular factory patt… · feat(ecflow): Add CLI overrides for pslot, expdir, and comroot |
+
+
+### 💾 Work Summary
+In-progress work on the branch global-workflow/feature/c48_gefs_test involved adding the C48_ATM ecFlow suite, complete with task mappings and triggers. Refactoring efforts focused on restructuring task definitions into a modular factory pattern, enhancing maintainability and scalability. Additionally, command-line interface overrides for parameters such as pslot, expdir, and comroot were introduced to improve user flexibility. In parallel, similar enhancements were made in the branch global-workflow/feature/ecflow-c48-atm, ensuring consistency across both branches. A review of PR [#185](https://github.com/NOAA-EMC/MOM6/pull/185) was conducted, which involved commenting on a refactor of the ufs-wm output log feature, aimed at improving logging functionality within the MOM6 repository. This week’s efforts contributed significantly to the ongoing development and refinement of the project.
+
+---
+
 ## Week of 9/14/2026-9/18/2026
 _Automatically maintained log of weekly GitHub activity._
 
@@ -13,7 +31,6 @@ _Automatically maintained log of weekly GitHub activity._
 | global-workflow (feature/ecf-jjob branch) | Add dtn module type and guard module reset on Gaea C6 · Update ush/module-setup.sh |
 | global-workflow (feature/ecflow-c48-atm branch) | chore(ecflow): Add ECF scripts and workflow utilities for GFS forecastin… · fix(ecflow): Escape printf format string in atmos_prod.ecf · feat(ecflow): Add cleanup status tracking and conditional experiment ove… |
 | global-workflow (feature/ecflow-test branch) | feat(c96): Add C96 S2SW workflow configuration and ECF scripts · feat(c96): Update C96 S2SW workflow for Ursa/Slurm migration · feat(ursa): Add suite deletion before loading in bootstrap workflow |
-
 
 ### 💾 Work Summary
 Merged a pull request in the global-workflow repository that established consistent naming conventions for ecFlow scripts, J-Jobs, and ex-scripts, addressing an EE2 requirement for the GFS package, as detailed in [#5275](https://github.com/NOAA-EMC/global-workflow/pull/5275). In parallel, work continued on the branch global-workflow/feature/ci-hist_init, which involved renaming the wave preparation directory to "init" across various test cases. Additionally, enhancements were made on the global-workflow/feature/ecf-jjob branch by adding a dtn module type and implementing a guard for module resets on Gaea C6, along with updates to the module setup script. New ECF scripts and workflow utilities for GFS forecasting were introduced on the global-workflow/feature/ecflow-c48-atm branch, while the global-workflow/feature/ecflow-test branch saw the addition of C96 S2SW workflow configurations and improvements for Ursa/Slurm migration.
