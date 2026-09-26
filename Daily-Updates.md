@@ -1,3 +1,23 @@
+## September 25, 2026
+_Friday_
+
+### 🔀 Pull Requests
+_No pull request activity for this date._
+
+### 🐛 Issues
+_No issue activity for this date._
+
+### 🌿 Work in Progress
+| Repository (branch) | Work Description |
+|---------------------|------------------|
+| global-workflow (feature/ecflow-c48-atm branch) | docs(ecflow): Add machine detection workaround and clarify HOMEglobal se… · fix(detect_machine.sh): Improve machine detection logic with hostname-ba… · docs(ecflow): Update README with dedicated ecFlow node requirement |
+
+
+### 💾 Work Summary
+Focused on enhancing the machine detection capabilities within the ecFlow setup in the branch global-workflow/feature/ecflow-c48-atm. Improved the logic in `detect_machine.sh` to utilize hostname-based Ursa identification, which aims to streamline the environment configuration process and reduce setup errors. Added documentation to clarify the HOMEglobal setup and included a dedicated ecFlow node requirement in the README, ensuring that users have clear guidance on the necessary configurations. These updates not only advance the project's usability but also contribute to a more robust and user-friendly deployment experience.
+
+---
+
 ## September 24, 2026
 _Thursday_
 
@@ -12,7 +32,6 @@ _No issue activity for this date._
 |---------------------|------------------|
 | global-workflow (feature/c48_gefs_test branch) | refactor(ecflow): Make ensemble member variables conditional in product … · chore(ecflow): Force overwrite in sync_ecf_scripts.sh copy operation · refactor(ecflow): Support nested copy map destinations with directory cr… |
 | global-workflow (feature/ecflow-c48-atm branch) | refactor(ecflow): Replace static slurm.h include with dynamic ecf_sbatch… · refactor(ecflow): Simplify cycle family naming to use hour only · fix(ecflow): Add PDY and cyc stub variables to ecf_sbatch.sh |
-
 
 ### 💾 Work Summary
 Focused on enhancing the ecflow functionality in the global-workflow repository, particularly within the branches global-workflow/feature/c48_gefs_test and global-workflow/feature/ecflow-c48-atm. Refactoring efforts included making ensemble member variables conditional in product tasks and simplifying cycle family naming to improve clarity and usability. These changes aim to streamline the workflow and support more complex directory structures, which ultimately enhances the robustness of the system. Additionally, reviewed PR [#185](https://github.com/NOAA-EMC/MOM6/pull/185) regarding the ufs-wm outputlog feature, providing feedback to ensure alignment with project goals and maintain high code quality standards.
