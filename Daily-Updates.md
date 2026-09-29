@@ -1,3 +1,28 @@
+## September 28, 2026
+_Monday_
+
+### 🔀 Pull Requests
+| # | Repository | Title | Status |
+|---|------------|-------|--------|
+| [#5302](https://github.com/NOAA-EMC/global-workflow/pull/5302) | global-workflow | Add ecFlow suite generator for GFS forecast-only (C48 ATM) | ⬜ Draft |
+
+### 🐛 Issues
+| # | Repository | Title | Status |
+|---|------------|-------|--------|
+| [#5301](https://github.com/NOAA-EMC/global-workflow/issues/5301) | global-workflow | ecFlow: C48 ATM forecast-only test on Ursa | 🟢 Open |
+| [#5300](https://github.com/NOAA-EMC/global-workflow/issues/5300) | global-workflow | ecFlow suite generator for global-workflow | 🟢 Open |
+
+### 🌿 Work in Progress
+| Repository (branch) | Work Description |
+|---------------------|------------------|
+| global-workflow (feature/ecflow-c48-atm branch) | fix(ecflow): Consolidate Slurm configuration into dedicated header file · fix(ecflow): Remove hardcoded ecFlow server connection settings from sui… · refactor(ecflow): Reorganize scripts and headers into category-based dir… |
+
+
+### 💾 Work Summary
+Focused on advancing the ecFlow suite generator for GFS forecast-only workflows in [#5302](https://github.com/NOAA-EMC/global-workflow/pull/5302), which aims to enhance the efficiency and organization of task management. Consolidated Slurm configuration into a dedicated header file and removed hardcoded server connection settings to improve flexibility and maintainability. Continued refining the directory structure for scripts and headers, ensuring better categorization and readability. In-progress work on branch global-workflow/feature/ecflow-c48-atm further supports these improvements, laying the groundwork for a more robust and user-friendly workflow setup, ultimately contributing to more reliable forecasting capabilities.
+
+---
+
 ## September 25, 2026
 _Friday_
 
@@ -11,7 +36,6 @@ _No issue activity for this date._
 | Repository (branch) | Work Description |
 |---------------------|------------------|
 | global-workflow (feature/ecflow-c48-atm branch) | docs(ecflow): Add machine detection workaround and clarify HOMEglobal se… · fix(detect_machine.sh): Improve machine detection logic with hostname-ba… · docs(ecflow): Update README with dedicated ecFlow node requirement |
-
 
 ### 💾 Work Summary
 Focused on enhancing the machine detection capabilities within the ecFlow setup in the branch global-workflow/feature/ecflow-c48-atm. Improved the logic in `detect_machine.sh` to utilize hostname-based Ursa identification, which aims to streamline the environment configuration process and reduce setup errors. Added documentation to clarify the HOMEglobal setup and included a dedicated ecFlow node requirement in the README, ensuring that users have clear guidance on the necessary configurations. These updates not only advance the project's usability but also contribute to a more robust and user-friendly deployment experience.
