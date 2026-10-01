@@ -1,5 +1,12 @@
 # Progress Report
 
+- **September 2026**:
+  - Merged several pull requests in the develop branch of global-workflow, including updates for consistent naming of ecFlow scripts and enhancements to GSI diagnostic staging, as seen in [PR #5275](https://github.com/NOAA-EMC/global-workflow/pull/5275) and [PR #5266](https://github.com/NOAA-EMC/global-workflow/pull/5266).
+  - Removed unnecessary hurricane relocation logic from the tropical cyclone QC job in the develop branch of global-workflow, as documented in [PR #5264](https://github.com/NOAA-EMC/global-workflow/pull/5264).
+  - Implemented improvements to JTWC bulletin handling and added a fake DBN alert stub for testing purposes, which can be found in [PR #5260](https://github.com/NOAA-EMC/global-workflow/pull/5260).
+  - Initiated multiple in-progress branches, including global-workflow/bugfix/gaeac6-dtn for converting job script filenames to lowercase and adding module types, as well as global-workflow/feature/CDATE_and_JTWC to standardize date variable naming across workflows.
+  - Opened two issues in global-workflow, addressing the need for a C48 ATM forecast-only test on Ursa and the development of an ecFlow suite generator, referenced in [issue #5301](https://github.com/NOAA-EMC/global-workflow/issues/5301) and [issue #5300](https://github.com/NOAA-EMC/global-workflow/issues/5300).
+
 - **August 2026**:
   - Merged a pull request in global-workflow to fix the OCN product table's sentinel filename issue, resolving issue [#5209](https://github.com/NOAA-EMC/global-workflow/issues/5209).
   - Addressed the retention of per-product ATM dependency logs in COM to prevent deletion after each forecast hour in global-workflow.
