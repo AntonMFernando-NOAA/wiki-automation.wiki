@@ -1,3 +1,26 @@
+## September 30, 2026
+_Wednesday_
+
+### 🔀 Pull Requests
+| # | Repository | Title | Status |
+|---|------------|-------|--------|
+| [#5302](https://github.com/NOAA-EMC/global-workflow/pull/5302) | global-workflow | Add ecFlow suite generator for GFS forecast-only (C48 ATM) | 🟢 Open |
+
+### 🐛 Issues
+_No issue activity for this date._
+
+### 🌿 Work in Progress
+| Repository (branch) | Work Description |
+|---------------------|------------------|
+| global-workflow (feature/c48_gefs_test branch) | Update ecFlow workflow documentation and scripts |
+| global-workflow (feature/ecflow-c48-atm branch) | fix(detect_machine): refine hostname detection for Ursa nodes · docs(ecflow): Update README to clarify Ursa-specific paths and settings |
+
+
+### 💾 Work Summary
+Focused on enhancing the ecFlow suite generator for GFS forecast-only workflows in [#5302](https://github.com/NOAA-EMC/global-workflow/pull/5302), which mirrors the Rocoto architecture. Continued refining hostname detection for Ursa nodes, ensuring smoother operations across different machines, while also updating the README to clarify Ursa-specific paths and settings. This work, committed to the global-workflow repository, aims to improve usability and reliability for users working with the GFS model. Progress was made on the branch global-workflow/feature/c48_gefs_test, where documentation and scripts for the ecFlow workflow were updated to support ongoing development efforts, ultimately advancing the project's goal of robust forecasting capabilities.
+
+---
+
 ## September 29, 2026
 _Tuesday_
 
