@@ -1,3 +1,25 @@
+## October 1, 2026
+_Thursday_
+
+### 🔀 Pull Requests
+| # | Repository | Title | Status |
+|---|------------|-------|--------|
+| [#5302](https://github.com/NOAA-EMC/global-workflow/pull/5302) | global-workflow | Add ecFlow suite generator for GFS forecast-only (C48 ATM) | 🟢 Open |
+
+### 🐛 Issues
+_No issue activity for this date._
+
+### 🌿 Work in Progress
+| Repository (branch) | Work Description |
+|---------------------|------------------|
+| global-workflow (feature/ecflow-c48-atm branch) | fix(ecflow): update 'wavepostpnt' task type from 'verf' to 'product' |
+
+
+### 💾 Work Summary
+Focused on advancing the ecFlow suite generator for GFS forecast-only workflows in the global-workflow repository, specifically through the work detailed in pull request [#5302](https://github.com/NOAA-EMC/global-workflow/pull/5302). This enhancement mirrors the Rocoto architecture, which is essential for improving workflow management and efficiency in forecasting tasks. Continued refining the task types by updating the 'wavepostpnt' task from 'verf' to 'product', ensuring that the functionality aligns with the intended use cases. This adjustment was made in the branch global-workflow/feature/ecflow-c48-atm, further solidifying the integration of structured dicts within the EcFlowTasks and GFSEcFlowTasks, ultimately contributing to a more robust and reliable forecasting system.
+
+---
+
 ## September 30, 2026
 _Wednesday_
 
@@ -14,7 +36,6 @@ _No issue activity for this date._
 |---------------------|------------------|
 | global-workflow (feature/c48_gefs_test branch) | Update ecFlow workflow documentation and scripts |
 | global-workflow (feature/ecflow-c48-atm branch) | fix(detect_machine): refine hostname detection for Ursa nodes · docs(ecflow): Update README to clarify Ursa-specific paths and settings |
-
 
 ### 💾 Work Summary
 Focused on enhancing the ecFlow suite generator for GFS forecast-only workflows in [#5302](https://github.com/NOAA-EMC/global-workflow/pull/5302), which mirrors the Rocoto architecture. Continued refining hostname detection for Ursa nodes, ensuring smoother operations across different machines, while also updating the README to clarify Ursa-specific paths and settings. This work, committed to the global-workflow repository, aims to improve usability and reliability for users working with the GFS model. Progress was made on the branch global-workflow/feature/c48_gefs_test, where documentation and scripts for the ecFlow workflow were updated to support ongoing development efforts, ultimately advancing the project's goal of robust forecasting capabilities.
