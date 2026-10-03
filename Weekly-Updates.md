@@ -1,3 +1,23 @@
+## Week of 9/28/2026-10/2/2026
+_Automatically maintained log of weekly GitHub activity._
+
+### 🔀 Pull Requests
+| # | Repository | Title | Status |
+|---|------------|-------|--------|
+| [#5302](https://github.com/NOAA-EMC/global-workflow/pull/5302) | global-workflow | Add ecFlow suite generator for GFS forecast-only (C48 ATM) | 🟢 Open |
+
+### 🌿 Work in Progress
+| Repository (branch) | Work Description |
+|---------------------|------------------|
+| global-workflow (feature/c48_gefs_test branch) | fix(ecflow): Consolidate Slurm configuration into dedicated header file · fix(ecflow): Remove hardcoded ecFlow server connection settings from sui… · refactor(ecflow): Reorganize scripts and headers into category-based dir… |
+| global-workflow (feature/ecflow-c48-atm branch) | fix(ecflow): Consolidate Slurm configuration into dedicated header file · fix(ecflow): Remove hardcoded ecFlow server connection settings from sui… · refactor(ecflow): Reorganize scripts and headers into category-based dir… |
+
+
+### 💾 Work Summary
+Merged changes in the [global-workflow](https://github.com/NOAA-EMC/global-workflow) repository to enhance the ecFlow suite generator for GFS forecast-only workflows. This update introduces a generator that aligns with the Rocoto architecture, allowing for improved task management. On the configuration side, consolidated Slurm settings into a dedicated header file and removed hardcoded server connection details from the suite definition. Refactoring efforts reorganized scripts and headers into a more intuitive directory structure, improving overall maintainability. Additionally, documentation was updated to provide clearer guidance on setup and troubleshooting, including specific instructions for Ursa nodes. Two issues were opened this week, focusing on the C48 ATM forecast-only test and the ecFlow suite generator, which will further refine the workflow processes in the project. Comments were also provided on PR [#5302](https://github.com/NOAA-EMC/global-workflow/pull/5302) during the review process.
+
+---
+
 ## Week of 9/21/2026-9/25/2026
 _Automatically maintained log of weekly GitHub activity._
 
@@ -9,7 +29,6 @@ _No pull requests this week._
 |---------------------|------------------|
 | global-workflow (feature/c48_gefs_test branch) | feat(ecflow): Add C48_ATM ecFlow suite with task mappings and triggers · refactor(ecflow): Restructure task definitions into modular factory patt… · feat(ecflow): Add CLI overrides for pslot, expdir, and comroot |
 | global-workflow (feature/ecflow-c48-atm branch) | feat(ecflow): Add C48_ATM ecFlow suite with task mappings and triggers · refactor(ecflow): Restructure task definitions into modular factory patt… · feat(ecflow): Add CLI overrides for pslot, expdir, and comroot |
-
 
 ### 💾 Work Summary
 In-progress work on the branch global-workflow/feature/c48_gefs_test involved adding the C48_ATM ecFlow suite, complete with task mappings and triggers. Refactoring efforts focused on restructuring task definitions into a modular factory pattern, enhancing maintainability and scalability. Additionally, command-line interface overrides for parameters such as pslot, expdir, and comroot were introduced to improve user flexibility. In parallel, similar enhancements were made in the branch global-workflow/feature/ecflow-c48-atm, ensuring consistency across both branches. A review of PR [#185](https://github.com/NOAA-EMC/MOM6/pull/185) was conducted, which involved commenting on a refactor of the ufs-wm output log feature, aimed at improving logging functionality within the MOM6 repository. This week’s efforts contributed significantly to the ongoing development and refinement of the project.
