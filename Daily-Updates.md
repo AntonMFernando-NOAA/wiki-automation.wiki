@@ -1,3 +1,26 @@
+## October 5, 2026
+_Monday_
+
+### 🔀 Pull Requests
+| # | Repository | Title | Status |
+|---|------------|-------|--------|
+| [#5302](https://github.com/NOAA-EMC/global-workflow/pull/5302) | global-workflow | Add ecFlow suite generator for GFS forecast-only (C48 ATM) | 🟢 Open |
+
+### 🐛 Issues
+_No issue activity for this date._
+
+### 🌿 Work in Progress
+| Repository (branch) | Work Description |
+|---------------------|------------------|
+| global-workflow (feature/c48_gefs_test branch) | fix(gfs_cycled): Update task names handling to conditionally include arc… |
+| global-workflow (feature/ecflow-c48-atm branch) | fix(gfs_cycled): update task names to conditionally include 'earc_tars' · feat(ecflow): Enable arch_tars on Ursa in the C48_ATM_ecflow test · fix(ecflow): update YAML reference to use gfs_defaults_ci.yaml and remov… |
+
+
+### 💾 Work Summary
+Focused on enhancing the ecFlow suite generator for GFS forecast-only workflows in [#5302](https://github.com/NOAA-EMC/global-workflow/pull/5302), implementing features that improve task management and streamline configurations. Updated task names to conditionally include archiving tasks and refined YAML references to ensure compatibility with current standards. Enabled arch_tars on Ursa within the C48_ATM_ecflow test, which is crucial for maintaining the integrity of the workflow. Continued work on branches global-workflow/feature/c48_gefs_test and global-workflow/feature/ecflow-c48-atm, addressing similar updates and fixes to enhance overall functionality and support for future experiments. This collective effort advances the goal of robust and efficient forecasting capabilities within the global-workflow project.
+
+---
+
 ## October 2, 2026
 _Friday_
 
@@ -11,7 +34,6 @@ _No issue activity for this date._
 | Repository (branch) | Work Description |
 |---------------------|------------------|
 | global-workflow (feature/c48_gefs_test branch) | Refactor ECFlow scripts: Remove legacy scripts and add new implementatio… · Update ecFlow scripts for improved clarity and organization · fix(ecflow): Mirror repo script layout in GEFS ecf_scripts and drop slur… |
-
 
 ### 💾 Work Summary
 Refactored ECFlow scripts in the branch global-workflow/feature/c48_gefs_test to enhance clarity and organization, removing legacy scripts that cluttered the workflow. This effort aimed to streamline the process, making it easier for team members to navigate and understand the scripts, which is crucial for maintaining efficiency in project development. Updated the ecFlow scripts to mirror the repository's layout in GEFS ecf_scripts, ensuring consistency across the codebase and dropping the outdated slurm.h file. These changes not only improve the immediate usability of the scripts but also lay a solid foundation for future enhancements, ultimately advancing the project's overall goals.
