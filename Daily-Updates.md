@@ -1,3 +1,26 @@
+## October 6, 2026
+_Tuesday_
+
+### 🔀 Pull Requests
+| # | Repository | Title | Status |
+|---|------------|-------|--------|
+| [#5302](https://github.com/NOAA-EMC/global-workflow/pull/5302) | global-workflow | Add ecFlow suite generator for GFS forecast-only (C48 ATM) | 🟢 Open |
+
+### 🐛 Issues
+_No issue activity for this date._
+
+### 🌿 Work in Progress
+| Repository (branch) | Work Description |
+|---------------------|------------------|
+| global-workflow (feature/c48_gefs_test branch) | refactor(ecflow): update copy options for PSLOT files in expdir.yaml.j2 · feat(gfs): add dependency for enkfonly_atm ensemble post-processing · refactor(ecflow): rename entry point script to run_ecflow_case.py and up… |
+| global-workflow (feature/ecflow-c48-atm branch) | refactor(ecflow): update copy options for PSLOT files in expdir.yaml.j2 · feat(gfs): add dependency for enkfonly_atm ensemble post-processing · refactor(ecflow): rename entry point script to run_ecflow_case.py and up… |
+
+
+### 💾 Work Summary
+Focused on enhancing the ecFlow suite generator for GFS forecast-only workflows in the [global-workflow](https://github.com/NOAA-EMC/global-workflow) repository, which aims to streamline and improve the efficiency of weather forecasting processes. Commits included updating copy options for PSLOT files in `expdir.yaml.j2`, adding dependencies for `enkfonly_atm` ensemble post-processing, and renaming the entry point script to `run_ecflow_case.py`, ensuring clarity and consistency in the workflow. In-progress work on branches global-workflow/feature/c48_gefs_test and global-workflow/feature/ecflow-c48-atm continued to build on these improvements, reinforcing the architecture's alignment with Rocoto and enhancing overall functionality. This work is crucial for advancing the capabilities of the forecasting system, ultimately contributing to more accurate weather predictions.
+
+---
+
 ## October 5, 2026
 _Monday_
 
@@ -14,7 +37,6 @@ _No issue activity for this date._
 |---------------------|------------------|
 | global-workflow (feature/c48_gefs_test branch) | fix(gfs_cycled): Update task names handling to conditionally include arc… |
 | global-workflow (feature/ecflow-c48-atm branch) | fix(gfs_cycled): update task names to conditionally include 'earc_tars' · feat(ecflow): Enable arch_tars on Ursa in the C48_ATM_ecflow test · fix(ecflow): update YAML reference to use gfs_defaults_ci.yaml and remov… |
-
 
 ### 💾 Work Summary
 Focused on enhancing the ecFlow suite generator for GFS forecast-only workflows in [#5302](https://github.com/NOAA-EMC/global-workflow/pull/5302), implementing features that improve task management and streamline configurations. Updated task names to conditionally include archiving tasks and refined YAML references to ensure compatibility with current standards. Enabled arch_tars on Ursa within the C48_ATM_ecflow test, which is crucial for maintaining the integrity of the workflow. Continued work on branches global-workflow/feature/c48_gefs_test and global-workflow/feature/ecflow-c48-atm, addressing similar updates and fixes to enhance overall functionality and support for future experiments. This collective effort advances the goal of robust and efficient forecasting capabilities within the global-workflow project.
