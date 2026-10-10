@@ -1,3 +1,23 @@
+## Week of 10/5/2026-10/9/2026
+_Automatically maintained log of weekly GitHub activity._
+
+### 🔀 Pull Requests
+| # | Repository | Title | Status |
+|---|------------|-------|--------|
+| [#5302](https://github.com/NOAA-EMC/global-workflow/pull/5302) | global-workflow | Add ecFlow suite generator for GFS forecast-only (C48 ATM) | 🟢 Open |
+
+### 🌿 Work in Progress
+| Repository (branch) | Work Description |
+|---------------------|------------------|
+| global-workflow (feature/c48_gefs_test branch) | fix(gfs_cycled): Update task names handling to conditionally include arc… · fix(gfs_cycled): update task names to conditionally include 'earc_tars' · feat(ecflow): Enable arch_tars on Ursa in the C48_ATM_ecflow test |
+| global-workflow (feature/ecflow-c48-atm branch) | fix(gfs_cycled): update task names to conditionally include 'earc_tars' · feat(ecflow): Enable arch_tars on Ursa in the C48_ATM_ecflow test · fix(ecflow): update YAML reference to use gfs_defaults_ci.yaml and remov… |
+
+
+### 💾 Work Summary
+Merged updates to the ecFlow suite generator in the global-workflow repository, enhancing GFS forecast-only workflows to align with the Rocoto architecture. Improvements included enabling archiving tasks on Ursa for the C48_ATM test and updating task names to conditionally include archiving options. Additionally, configurations were refined by updating YAML references to utilize the latest defaults and removing obsolete files. In parallel, significant refactoring took place, including renaming tasks for clarity and removing unnecessary scripts. A new function was introduced to validate host compatibility, further streamlining workflow management. Reviewed and approved PR [#5328](https://github.com/NOAA-EMC/global-workflow/pull/5328), contributing to ongoing enhancements in the project. Work continues on branches focused on further refining task handling and configurations for the C48_GEFS test.
+
+---
+
 ## Week of 9/28/2026-10/2/2026
 _Automatically maintained log of weekly GitHub activity._
 
@@ -11,7 +31,6 @@ _Automatically maintained log of weekly GitHub activity._
 |---------------------|------------------|
 | global-workflow (feature/c48_gefs_test branch) | fix(ecflow): Consolidate Slurm configuration into dedicated header file · fix(ecflow): Remove hardcoded ecFlow server connection settings from sui… · refactor(ecflow): Reorganize scripts and headers into category-based dir… |
 | global-workflow (feature/ecflow-c48-atm branch) | fix(ecflow): Consolidate Slurm configuration into dedicated header file · fix(ecflow): Remove hardcoded ecFlow server connection settings from sui… · refactor(ecflow): Reorganize scripts and headers into category-based dir… |
-
 
 ### 💾 Work Summary
 Merged changes in the [global-workflow](https://github.com/NOAA-EMC/global-workflow) repository to enhance the ecFlow suite generator for GFS forecast-only workflows. This update introduces a generator that aligns with the Rocoto architecture, allowing for improved task management. On the configuration side, consolidated Slurm settings into a dedicated header file and removed hardcoded server connection details from the suite definition. Refactoring efforts reorganized scripts and headers into a more intuitive directory structure, improving overall maintainability. Additionally, documentation was updated to provide clearer guidance on setup and troubleshooting, including specific instructions for Ursa nodes. Two issues were opened this week, focusing on the C48 ATM forecast-only test and the ecFlow suite generator, which will further refine the workflow processes in the project. Comments were also provided on PR [#5302](https://github.com/NOAA-EMC/global-workflow/pull/5302) during the review process.
