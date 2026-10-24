@@ -1,3 +1,23 @@
+## Week of 10/19/2026-10/23/2026
+_Automatically maintained log of weekly GitHub activity._
+
+### 🔀 Pull Requests
+| # | Repository | Title | Status |
+|---|------------|-------|--------|
+| [#5302](https://github.com/NOAA-EMC/global-workflow/pull/5302) | global-workflow | Add ecFlow suite generator for GFS forecast-only (C48 ATM) | 🟢 Open |
+
+### 🌿 Work in Progress
+| Repository (branch) | Work Description |
+|---------------------|------------------|
+| global-workflow (feature/c48_gefs_test branch) | Rename dev/workflow/ecflow to ecflowgw to avoid shadowing the ecFlow Pyt… · Add GEFS test case YAML files and update documentation for ecFlow integr… · Add cycle management and trigger resolution for GFS ecFlow suite |
+| global-workflow (feature/ecflow-c48-atm branch) | Rename dev/workflow/ecflow to ecflowgw to avoid shadowing the ecFlow Pyt… |
+
+
+### 💾 Work Summary
+Merged a new ecFlow suite generator for GFS forecast-only workflows in [#5302](https://github.com/NOAA-EMC/global-workflow/pull/5302), designed to align with the existing Rocoto architecture. Continued work on renaming the development directory from `dev/workflow/ecflow` to `ecflowgw` to prevent conflicts with the ecFlow Python API. In parallel, added GEFS test case YAML files and updated documentation to enhance ecFlow integration. Cycle management and trigger resolution for the GFS ecFlow suite were also incorporated into this branch. Additionally, reviewed PR [#5302](https://github.com/NOAA-EMC/global-workflow/pull/5302) and provided comments to support further improvements. This week’s efforts focused on enhancing the functionality and organization within the global-workflow repository.
+
+---
+
 ## Week of 10/12/2026-10/16/2026
 _Automatically maintained log of weekly GitHub activity._
 
@@ -12,7 +32,6 @@ _Automatically maintained log of weekly GitHub activity._
 | global-workflow (feature/c48_ecflow_gaea branch) | Add automatic ecFlow server management and documentation · Enhance C48_ATM ecFlow test for Gaea C6 compatibility and improve enviro… |
 | global-workflow (feature/c48_gefs_test branch) | Add GFS cycled ecFlow suite support and update forecast-only suite · Enhance family determination logic in ecFlow classes and update module l… |
 | global-workflow (feature/ecflow-c48-atm branch) | Remove C48_ATM_ecflow.yaml configuration file · Add C48_ATM_ecflow.yaml configuration and update related documentation · Update usage instructions for load_ecflow_case.py to include alternative… |
-
 
 ### 💾 Work Summary
 Merged a new ecFlow suite generator into the global-workflow repository, designed to replicate the Rocoto architecture for GFS forecast-only workflows, as seen in PR [#5302](https://github.com/NOAA-EMC/global-workflow/pull/5302). On the configuration side, removed the outdated C48_ATM_ecflow.yaml file and added a new configuration file, updating related documentation to reflect these changes. Enhanced the usage instructions for load_ecflow_case.py to allow for alternative YAML paths, improving flexibility. Additionally, refactored the ecFlow setup to reduce dependencies on environment variables and streamlined server discovery processes. In parallel, ongoing work on the branch global-workflow/feature/c48_ecflow_gaea focuses on automatic ecFlow server management and improving compatibility with Gaea C6, while another branch aims to support GFS cycled ecFlow suites and enhance family determination logic.
