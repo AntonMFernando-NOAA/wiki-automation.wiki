@@ -1,11 +1,11 @@
 # Progress Report
 
 - **October 2026**:
-  - Updated the 'wavepostpnt' task type from 'verf' to 'product' in multiple branches, enhancing consistency across the develop branch of global-workflow.
-  - Refactored ECFlow scripts to remove legacy implementations and introduced new versions for better clarity and organization in the develop branch of global-workflow.
-  - Enabled arch_tars on Ursa in the C48_ATM_ecflow test, improving functionality in the develop branch of global-workflow.
-  - Conditioned task names to include 'earc_tars' in the gfs.v17 branch of global-workflow, ensuring more accurate task identification.
-  - Worked on various enhancements and fixes related to ECFlow tasks across multiple branches, contributing to overall project stability and performance in global-workflow.
+  - Updated the 'wavepostpnt' task type from 'verf' to 'product' across multiple branches in global-workflow, enhancing task clarity and functionality.
+  - Refactored ECFlow scripts in the develop branch of global-workflow by removing legacy scripts and implementing new versions for better organization and clarity.
+  - Enabled arch_tars on Ursa in the C48_ATM_ecflow test, contributing to improved testing capabilities in the develop branch of global-workflow.
+  - Conditioned task names to include 'earc_tars' in the gfs.v17 branch of global-workflow, ensuring more accurate task identification during execution.
+  - Worked on various enhancements and fixes in the develop branch of global-workflow, focusing on improving overall workflow efficiency and task management.
 
 - **September 2026**:
   - Merged several pull requests in the develop branch of global-workflow, including updates for consistent naming of ecFlow scripts and enhancements to GSI diagnostic staging, as seen in [PR #5275](https://github.com/NOAA-EMC/global-workflow/pull/5275) and [PR #5266](https://github.com/NOAA-EMC/global-workflow/pull/5266).
