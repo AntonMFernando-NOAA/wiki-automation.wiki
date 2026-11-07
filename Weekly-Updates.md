@@ -1,3 +1,22 @@
+## Week of 11/2/2026-11/6/2026
+_Automatically maintained log of weekly GitHub activity._
+
+### 🔀 Pull Requests
+| # | Repository | Title | Status |
+|---|------------|-------|--------|
+| [#5302](https://github.com/NOAA-EMC/global-workflow/pull/5302) | global-workflow | Add ecFlow suite generator for GFS forecast-only (C48 ATM) | 🟣 Merged |
+
+### 🌿 Work in Progress
+| Repository (branch) | Work Description |
+|---------------------|------------------|
+| global-workflow (ecflow_highres branch) | Add GFS File Service Manager scripts for atmospheric and oceanic workflo… · Add JGLOBAL_FORECAST_MANAGER and exglobal_fcst_manager scripts for forec… · Add JGLOBAL_MARINE_OBS_DUMP and exglobal_marine_obs_dump.py scripts for … |
+
+
+### 💾 Work Summary
+Merged a new ecFlow suite generator designed to align with the Rocoto architecture for GFS forecast-only workflows in the global-workflow repository, as detailed in PR [#5302](https://github.com/NOAA-EMC/global-workflow/pull/5302). This addition enhances the functionality of the system by providing structured methods for task management through `EcFlowTasks` and `GFSEcFlowTasks`. In parallel, work continues on the branch global-workflow/ecflow_highres, focusing on the development of GFS File Service Manager scripts to support both atmospheric and oceanic workflows. This includes the implementation of scripts for forecast management and marine observation processing, which are essential for improving operational efficiency and data handling in the forecasting process.
+
+---
+
 ## Week of 10/26/2026-10/30/2026
 _Automatically maintained log of weekly GitHub activity._
 
@@ -12,7 +31,6 @@ _Automatically maintained log of weekly GitHub activity._
 | global-workflow (feature/c48_ecflow_gaea branch) | docs: Add explicit build and link prerequisites to ecFlow README · docs: Add Step 3 - Build and Link section to ecFlow README · docs: Move Day-to-Day Operations to final section with build/link verifi… |
 | global-workflow (feature/c48_gefs_test branch) | Update README.md to clarify workflow component build and linking steps · Revise README.md to clarify workflow component build and linking steps · Revise README.md to streamline day-to-day operations and quick reference… |
 | global-workflow (feature/ecflow-c48-atm branch) | docs: Add explicit build and link prerequisites to ecFlow README · docs: Add Step 3 - Build and Link section to ecFlow README · docs: Move Day-to-Day Operations to final section with build/link verifi… |
-
 
 ### 💾 Work Summary
 Merged a new ecFlow suite generator for GFS forecast-only workflows, which aligns with the existing Rocoto architecture, in PR [#5302](https://github.com/NOAA-EMC/global-workflow/pull/5302). Documentation updates were made to enhance the ecFlow README by adding explicit build and link prerequisites, as well as a new section detailing the build and link process. Additionally, the Day-to-Day Operations section was reorganized to improve clarity and verification steps were included. In parallel, work on the branch global-workflow/feature/c48_ecflow_gaea continued, focusing on similar documentation enhancements. Updates were also made to the README in the branch global-workflow/feature/c48_gefs_test to clarify workflow component build and linking steps, streamlining the day-to-day operations for users. PR [#5302](https://github.com/NOAA-EMC/global-workflow/pull/5302) was reviewed with comments provided to improve the implementation.
