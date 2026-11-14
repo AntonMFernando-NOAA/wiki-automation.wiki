@@ -1,3 +1,23 @@
+## Week of 11/9/2026-11/13/2026
+_Automatically maintained log of weekly GitHub activity._
+
+### 🔀 Pull Requests
+| # | Repository | Title | Status |
+|---|------------|-------|--------|
+| [#5379](https://github.com/NOAA-EMC/global-workflow/pull/5379) | global-workflow | [dev/gfs.v17] Move enkfgdas forecast triggers to per-member tasks | 🟣 Merged |
+
+### 🌿 Work in Progress
+| Repository (branch) | Work Description |
+|---------------------|------------------|
+| global-workflow (ecflow_highres branch) | Improve cycle selection logic in ecflow setup script: automatically sele… · Refactor ecflow setup script: enhance step descriptions, add cycle selec… · Enhance ecflow server setup: improve host detection, add error handling,… |
+| global-workflow (gfsv17-trigger-change branch) | Implement code changes to enhance functionality and improve performance |
+
+
+### 💾 Work Summary
+Merged changes in [#5379](https://github.com/NOAA-EMC/global-workflow/pull/5379), which relocated the enkfgdas forecast triggers to individual member tasks within the analysis recenter, gcycle, and regrid processes. This adjustment involved updating the paths in `ecf/defs/gfs_prod.def` to enhance task organization. In parallel, work continues on the branch global-workflow/ecflow_highres, focusing on improving cycle selection logic in the ecflow setup script. Enhancements include automatic selection of the first cycle when none is provided, as well as refined step descriptions and added options for cycle selection and data staging. Additionally, efforts on the global-workflow/gfsv17-trigger-change branch aim to implement code changes that will boost functionality and performance. A PR review for [#5375](https://github.com/NOAA-EMC/global-workflow/pull/5375) was completed and approved this week.
+
+---
+
 ## Week of 11/2/2026-11/6/2026
 _Automatically maintained log of weekly GitHub activity._
 
@@ -10,7 +30,6 @@ _Automatically maintained log of weekly GitHub activity._
 | Repository (branch) | Work Description |
 |---------------------|------------------|
 | global-workflow (ecflow_highres branch) | Add GFS File Service Manager scripts for atmospheric and oceanic workflo… · Add JGLOBAL_FORECAST_MANAGER and exglobal_fcst_manager scripts for forec… · Add JGLOBAL_MARINE_OBS_DUMP and exglobal_marine_obs_dump.py scripts for … |
-
 
 ### 💾 Work Summary
 Merged a new ecFlow suite generator designed to align with the Rocoto architecture for GFS forecast-only workflows in the global-workflow repository, as detailed in PR [#5302](https://github.com/NOAA-EMC/global-workflow/pull/5302). This addition enhances the functionality of the system by providing structured methods for task management through `EcFlowTasks` and `GFSEcFlowTasks`. In parallel, work continues on the branch global-workflow/ecflow_highres, focusing on the development of GFS File Service Manager scripts to support both atmospheric and oceanic workflows. This includes the implementation of scripts for forecast management and marine observation processing, which are essential for improving operational efficiency and data handling in the forecasting process.
