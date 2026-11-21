@@ -1,3 +1,25 @@
+## Week of 11/16/2026-11/20/2026
+_Automatically maintained log of weekly GitHub activity._
+
+### 🔀 Pull Requests
+| # | Repository | Title | Status |
+|---|------------|-------|--------|
+| [#5410](https://github.com/NOAA-EMC/global-workflow/pull/5410) | global-workflow | [port/v17] Update `gfs-utils` for NIMBUS | 🟣 Merged |
+| [#184](https://github.com/NOAA-EMC/gfs-utils/pull/184) | gfs-utils | Update `gfs-utils` for NIMBUS | 🟢 Open |
+
+### 🌿 Work in Progress
+| Repository (branch) | Work Description |
+|---------------------|------------------|
+| global-workflow (ecflow_highres branch) | Add staging support for marine and prep/analysis tasks in ecflow setup |
+| global-workflow (nimbus_gfsv17 branch) | add module files · Add Nimbus as a separate build platform · Source Intel oneAPI vars.sh and detect Nimbus by hostname |
+| global-workflow (set_nimbus branch) | add env files · correct module files · change host |
+
+
+### 💾 Work Summary
+Merged updates to the `gfs-utils` submodule in [#5410](https://github.com/NOAA-EMC/global-workflow/pull/5410), successfully porting dev/gfs.v17 to NIMBUS. In parallel, work continued on the branch global-workflow/ecflow_highres to add staging support for marine and prep/analysis tasks within the ecflow setup. Additionally, the global-workflow/nimbus_gfsv17 branch saw the addition of module files and the implementation of Nimbus as a separate build platform, which includes sourcing Intel oneAPI vars.sh and detecting Nimbus by hostname. On the configuration side, progress was made in the global-workflow/set_nimbus branch by adding environment files, correcting module files, and making necessary host changes. This week also included the review and approval of PR [#5374](https://github.com/NOAA-EMC/global-workflow/pull/5374), contributing to ongoing improvements in the project.
+
+---
+
 ## Week of 11/9/2026-11/13/2026
 _Automatically maintained log of weekly GitHub activity._
 
@@ -11,7 +33,6 @@ _Automatically maintained log of weekly GitHub activity._
 |---------------------|------------------|
 | global-workflow (ecflow_highres branch) | Improve cycle selection logic in ecflow setup script: automatically sele… · Refactor ecflow setup script: enhance step descriptions, add cycle selec… · Enhance ecflow server setup: improve host detection, add error handling,… |
 | global-workflow (gfsv17-trigger-change branch) | Implement code changes to enhance functionality and improve performance |
-
 
 ### 💾 Work Summary
 Merged changes in [#5379](https://github.com/NOAA-EMC/global-workflow/pull/5379), which relocated the enkfgdas forecast triggers to individual member tasks within the analysis recenter, gcycle, and regrid processes. This adjustment involved updating the paths in `ecf/defs/gfs_prod.def` to enhance task organization. In parallel, work continues on the branch global-workflow/ecflow_highres, focusing on improving cycle selection logic in the ecflow setup script. Enhancements include automatic selection of the first cycle when none is provided, as well as refined step descriptions and added options for cycle selection and data staging. Additionally, efforts on the global-workflow/gfsv17-trigger-change branch aim to implement code changes that will boost functionality and performance. A PR review for [#5375](https://github.com/NOAA-EMC/global-workflow/pull/5375) was completed and approved this week.
