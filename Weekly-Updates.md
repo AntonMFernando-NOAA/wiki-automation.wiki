@@ -1,3 +1,26 @@
+## Week of 11/23/2026-11/27/2026
+_Automatically maintained log of weekly GitHub activity._
+
+### 🔀 Pull Requests
+| # | Repository | Title | Status |
+|---|------------|-------|--------|
+| [#5428](https://github.com/NOAA-EMC/global-workflow/pull/5428) | global-workflow | [port/gfs.v17] Remove GEMPAK-dependent rdbfmsua build | 🟢 Open |
+| [#184](https://github.com/NOAA-EMC/gfs-utils/pull/184) | gfs-utils | Update `gfs-utils` for NIMBUS | 🟢 Open |
+
+### 🌿 Work in Progress
+| Repository (branch) | Work Description |
+|---------------------|------------------|
+| gfs-utils (gfsv17_build branch) | Remove obsolete files related to the rdbfmsua project, including README,… · Remove rdbfmsua build logic and related checks from CMake and build scri… |
+| gfs-utils (gfsv17_build0 branch) | Remove obsolete files related to the rdbfmsua project, including README,… · Remove rdbfmsua build logic and related checks from CMake and build scri… |
+| global-workflow (gfsv17_nimbus_gfs_utils branch) | Fix branch name for gfs_utils submodule in .gitmodules · Update .gitignore to include additional file types and improve clarity |
+| global-workflow (nimbus_fix_c48_atm branch) | Add Nimbus support: update host configurations and add nimbus.yaml · Update Ursa GCS transfer documentation: add checks for scratch quota and… · Update Ursa GCS transfer documentation: enhance data descriptions and ad… |
+
+
+### 💾 Work Summary
+Merged changes in the [global-workflow](https://github.com/NOAA-EMC/global-workflow/pull/5428) repository to eliminate the GEMPAK-dependent build of `rdbfmsua.x`, streamlining the project by removing unnecessary dependencies. Continued enhancements in [gfs-utils](https://github.com/NOAA-EMC/gfs-utils/pull/184) by adding support for the Nimbus machine, including the creation of a dedicated configuration file that specifies paths and package versions. Additionally, obsolete files related to the `rdbfmsua` project were removed from the codebase, which included outdated README files and Fortran source code, thereby improving clarity and maintainability. On the configuration side, updates were made to the `.gitignore` file to include additional file types, enhancing the overall organization of the project. PRs were reviewed, including comments on [#5391](https://github.com/NOAA-EMC/global-workflow/pull/5391), contributing to ongoing discussions.
+
+---
+
 ## Week of 11/16/2026-11/20/2026
 _Automatically maintained log of weekly GitHub activity._
 
@@ -13,7 +36,6 @@ _Automatically maintained log of weekly GitHub activity._
 | global-workflow (ecflow_highres branch) | Add staging support for marine and prep/analysis tasks in ecflow setup |
 | global-workflow (nimbus_gfsv17 branch) | add module files · Add Nimbus as a separate build platform · Source Intel oneAPI vars.sh and detect Nimbus by hostname |
 | global-workflow (set_nimbus branch) | add env files · correct module files · change host |
-
 
 ### 💾 Work Summary
 Merged updates to the `gfs-utils` submodule in [#5410](https://github.com/NOAA-EMC/global-workflow/pull/5410), successfully porting dev/gfs.v17 to NIMBUS. In parallel, work continued on the branch global-workflow/ecflow_highres to add staging support for marine and prep/analysis tasks within the ecflow setup. Additionally, the global-workflow/nimbus_gfsv17 branch saw the addition of module files and the implementation of Nimbus as a separate build platform, which includes sourcing Intel oneAPI vars.sh and detecting Nimbus by hostname. On the configuration side, progress was made in the global-workflow/set_nimbus branch by adding environment files, correcting module files, and making necessary host changes. This week also included the review and approval of PR [#5374](https://github.com/NOAA-EMC/global-workflow/pull/5374), contributing to ongoing improvements in the project.
