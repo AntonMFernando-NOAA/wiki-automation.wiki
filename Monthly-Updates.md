@@ -1,5 +1,12 @@
 # Progress Report
 
+- **November 2026**:
+  - Merged updates to the `gfs-utils` submodule in [global-workflow PR #5410](https://github.com/NOAA-EMC/global-workflow/pull/5410) to support NIMBUS integration.
+  - Implemented changes in [global-workflow PR #5379](https://github.com/NOAA-EMC/global-workflow/pull/5379) to relocate enkfgdas forecast triggers to individual member tasks, enhancing task management.
+  - Added an ecFlow suite generator for GFS forecast-only workflows in [global-workflow PR #5302](https://github.com/NOAA-EMC/global-workflow/pull/5302), aligning with the existing Rocoto architecture.
+  - Removed obsolete files related to the rdbfmsua project in the gfs.v17 branch of gfs-utils, streamlining the codebase and eliminating outdated references.
+  - Developed new scripts for atmospheric and oceanic workflows in the develop branch of global-workflow, including management and processing tools for forecasts and marine observations.
+
 - **October 2026**:
   - Updated the 'wavepostpnt' task type from 'verf' to 'product' across multiple branches in global-workflow, enhancing task clarity and functionality.
   - Refactored ECFlow scripts in the develop branch of global-workflow by removing legacy scripts and implementing new versions for better organization and clarity.
