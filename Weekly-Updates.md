@@ -1,3 +1,29 @@
+## Week of 11/30/2026-12/4/2026
+_Automatically maintained log of weekly GitHub activity._
+
+### 🔀 Pull Requests
+| # | Repository | Title | Status |
+|---|------------|-------|--------|
+| [#5465](https://github.com/NOAA-EMC/global-workflow/pull/5465) | global-workflow | [port/gfs.v17_nimbus] fix ENSMEM checks and update run versions, FSYNC and docs | 🟣 Merged |
+| [#5444](https://github.com/NOAA-EMC/global-workflow/pull/5444) | global-workflow | [port/gfs.v17_nimbus] Enable running jobs on NIMBUS | 🟣 Merged |
+| [#184](https://github.com/NOAA-EMC/gfs-utils/pull/184) | gfs-utils | Update `gfs-utils` for NIMBUS | 🟣 Merged |
+| [#5475](https://github.com/NOAA-EMC/global-workflow/pull/5475) | global-workflow | [port/gfs.v17_nimbus] Update Scripts to RUN C96C48mx500_S2SW_cyc_gfs | ⬜ Draft |
+
+### 🌿 Work in Progress
+| Repository (branch) | Work Description |
+|---------------------|------------------|
+| gfs-utils (gfsv17_build branch) | Revert "Remove rdbfmsua build logic and related checks from CMake and bu… · Revert "Remove obsolete files related to the rdbfmsua project, including… |
+| global-workflow (nimbus_case_tests branch) | [port/gfs.v17_nimbus] Enable running jobs on NIMBUS (#5444) · Nimbus: fix ENSMEM checks and update run versions, FSYNC and docs · Build UFS with APP=S2SW and only the coupled CCPP suite |
+| global-workflow (nimbus_cycle_case branch) | [port/gfs.v17_nimbus] Enable running jobs on NIMBUS (#5444) · [port/gfs.v17_nimbus] fix ENSMEM checks and update run versions, FSYNC a… · Update module loading for Nimbus and remove unused ICS directory |
+| global-workflow (nimbus_fix_c48_atm branch) | Keep only files needed to run stage_ic for C48 ATM on Nimbus · Add guide for running stage_ic for C48 ATM on Nimbus · Write stage_ic C48 ATM outputs to /lfs-c1b/global_workflow_exp_data/<use… |
+| GDASApp (nimbus_v17_compute_build branch) | Use ecmwf-atlas/0.44.1 in nimbus.intel.lua for compute-node builds · Revert "Use ecmwf-atlas/0.44.1 in nimbus.intel.lua for compute-node buil… |
+
+
+### 💾 Work Summary
+Merged updates in the global-workflow repository to enhance support for running jobs on the NIMBUS platform, which included fixing ENSMEM checks and updating run versions, as detailed in [#5465](https://github.com/NOAA-EMC/global-workflow/pull/5465). Additionally, initial validation of workflow jobs on NIMBUS was achieved through [#5444](https://github.com/NOAA-EMC/global-workflow/pull/5444), establishing a specific environment and providing necessary testing scripts. In the gfs-utils repository, support for the Nimbus machine and module setup was integrated, including the addition of a new configuration file for IntelLLVM handling as seen in [#184](https://github.com/NOAA-EMC/gfs-utils/pull/184). Ongoing work in branches focuses on refining the build logic and ensuring compatibility with Nimbus, while preparations for running specific cases are also in progress.
+
+---
+
 ## Week of 11/23/2026-11/27/2026
 _Automatically maintained log of weekly GitHub activity._
 
@@ -14,7 +40,6 @@ _Automatically maintained log of weekly GitHub activity._
 | gfs-utils (gfsv17_build0 branch) | Remove obsolete files related to the rdbfmsua project, including README,… · Remove rdbfmsua build logic and related checks from CMake and build scri… |
 | global-workflow (gfsv17_nimbus_gfs_utils branch) | Fix branch name for gfs_utils submodule in .gitmodules · Update .gitignore to include additional file types and improve clarity |
 | global-workflow (nimbus_fix_c48_atm branch) | Add Nimbus support: update host configurations and add nimbus.yaml · Update Ursa GCS transfer documentation: add checks for scratch quota and… · Update Ursa GCS transfer documentation: enhance data descriptions and ad… |
-
 
 ### 💾 Work Summary
 Merged changes in the [global-workflow](https://github.com/NOAA-EMC/global-workflow/pull/5428) repository to eliminate the GEMPAK-dependent build of `rdbfmsua.x`, streamlining the project by removing unnecessary dependencies. Continued enhancements in [gfs-utils](https://github.com/NOAA-EMC/gfs-utils/pull/184) by adding support for the Nimbus machine, including the creation of a dedicated configuration file that specifies paths and package versions. Additionally, obsolete files related to the `rdbfmsua` project were removed from the codebase, which included outdated README files and Fortran source code, thereby improving clarity and maintainability. On the configuration side, updates were made to the `.gitignore` file to include additional file types, enhancing the overall organization of the project. PRs were reviewed, including comments on [#5391](https://github.com/NOAA-EMC/global-workflow/pull/5391), contributing to ongoing discussions.
