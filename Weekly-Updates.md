@@ -1,3 +1,28 @@
+## Week of 12/7/2026-12/11/2026
+_Automatically maintained log of weekly GitHub activity._
+
+### 🔀 Pull Requests
+| # | Repository | Title | Status |
+|---|------------|-------|--------|
+| [#5486](https://github.com/NOAA-EMC/global-workflow/pull/5486) | global-workflow | [port/gfs.v17_nimbus] Add Nimbus support for GFS cycled testing | 🟣 Merged |
+| [#5475](https://github.com/NOAA-EMC/global-workflow/pull/5475) | global-workflow | [port/gfs.v17_nimbus] Update Scripts to RUN C96C48mx500_S2SW_cyc_gfs | 🟣 Merged |
+| [#189](https://github.com/NOAA-EMC/gfs-utils/pull/189) | gfs-utils | [feature/v17_nimbus] Nimbus build | 🟢 Open |
+| [#5487](https://github.com/NOAA-EMC/global-workflow/pull/5487) | global-workflow | [port/gfs.v17_nimbus] Remove rdbfmsua from the workflow | 🟢 Open |
+
+### 🌿 Work in Progress
+| Repository (branch) | Work Description |
+|---------------------|------------------|
+| gfs-utils (nimbus_build branch) | Reapply "Remove obsolete files related to the rdbfmsua project, includin… · Reapply "Remove rdbfmsua build logic and related checks from CMake and b… |
+| global-workflow (gfs_utils_update branch) | [port/gfs.v17_nimbus] Update Scripts to RUN C96C48mx500_S2SW_cyc_gfs (#5… · [port/gfs.v17_nimbus] Add Nimbus support for GFS cycled testing (#5486) · Remove rdbfmsua.x and rdbfmsua.fd from the workflow execution list |
+| global-workflow (nimbus_half_cyc branch) | [port/gfs.v17_nimbus] Update Scripts to RUN C96C48mx500_S2SW_cyc_gfs (#5… · Update memory allocation for NIMBUS machine in config.resources · Set CRTM_FIX environment variable for GFS run on Nimbus |
+| global-workflow (nimbus_update_waveawips branch) | [port/gfs.v17_nimbus] Update Scripts to RUN C96C48mx500_S2SW_cyc_gfs (#5… · [port/gfs.v17_nimbus] Add Nimbus support for GFS cycled testing (#5486) · Add support for TOCGRIB2_STRIP_EXTRACT in waveawipsgridded step and upda… |
+
+
+### 💾 Work Summary
+Merged updates to enhance Nimbus support for GFS cycled testing in the [global-workflow](https://github.com/NOAA-EMC/global-workflow/pull/5486), which included necessary configurations for host and environment settings. Continued refining scripts to facilitate the execution of the C96C48mx500_S2SW_cyc_gfs case on Nimbus, as outlined in PR [#5475](https://github.com/NOAA-EMC/global-workflow/pull/5475). In parallel, work progressed on the gfs-utils/nimbus_build branch to remove obsolete files and build logic associated with the rdbfmsua project, streamlining the codebase. Additionally, an issue was opened regarding a segmentation fault in NCEPLIBS-g2 related to the tocgrib2 functionality, documented in [#856](https://github.com/NOAA-EMC/NCEPLIBS-g2/issues/856). PRs were reviewed, including comments on [#5486](https://github.com/NOAA-EMC/global-workflow/pull/5486).
+
+---
+
 ## Week of 11/30/2026-12/4/2026
 _Automatically maintained log of weekly GitHub activity._
 
@@ -17,7 +42,6 @@ _Automatically maintained log of weekly GitHub activity._
 | global-workflow (nimbus_cycle_case branch) | [port/gfs.v17_nimbus] Enable running jobs on NIMBUS (#5444) · [port/gfs.v17_nimbus] fix ENSMEM checks and update run versions, FSYNC a… · Update module loading for Nimbus and remove unused ICS directory |
 | global-workflow (nimbus_fix_c48_atm branch) | Keep only files needed to run stage_ic for C48 ATM on Nimbus · Add guide for running stage_ic for C48 ATM on Nimbus · Write stage_ic C48 ATM outputs to /lfs-c1b/global_workflow_exp_data/<use… |
 | GDASApp (nimbus_v17_compute_build branch) | Use ecmwf-atlas/0.44.1 in nimbus.intel.lua for compute-node builds · Revert "Use ecmwf-atlas/0.44.1 in nimbus.intel.lua for compute-node buil… |
-
 
 ### 💾 Work Summary
 Merged updates in the global-workflow repository to enhance support for running jobs on the NIMBUS platform, which included fixing ENSMEM checks and updating run versions, as detailed in [#5465](https://github.com/NOAA-EMC/global-workflow/pull/5465). Additionally, initial validation of workflow jobs on NIMBUS was achieved through [#5444](https://github.com/NOAA-EMC/global-workflow/pull/5444), establishing a specific environment and providing necessary testing scripts. In the gfs-utils repository, support for the Nimbus machine and module setup was integrated, including the addition of a new configuration file for IntelLLVM handling as seen in [#184](https://github.com/NOAA-EMC/gfs-utils/pull/184). Ongoing work in branches focuses on refining the build logic and ensuring compatibility with Nimbus, while preparations for running specific cases are also in progress.
