@@ -1,3 +1,38 @@
+## Week of 12/14/2026-12/18/2026
+_Automatically maintained log of weekly GitHub activity._
+
+### 🔀 Pull Requests
+| # | Repository | Title | Status |
+|---|------------|-------|--------|
+| [#5498](https://github.com/NOAA-EMC/global-workflow/pull/5498) | global-workflow | [port/gfs.v17_nimbus] Fix Rocoto dependencies for atmospheric and gridded-wave product tasks | 🟣 Merged |
+| [#5496](https://github.com/NOAA-EMC/global-workflow/pull/5496) | global-workflow | [port/gfs.v17_nimbus] Add Nimbus util_shared and AWIPS g2 workaround | 🟣 Merged |
+| [#189](https://github.com/NOAA-EMC/gfs-utils/pull/189) | gfs-utils | [feature/v17_nimbus] Nimbus build | 🟣 Merged |
+| [#1688](https://github.com/NOAA-EMC/UPP/pull/1688) | UPP | Update MODULEPATH for nco-core and crtm modules | 🟢 Open |
+
+### 🌿 Work in Progress
+| Repository (branch) | Work Description |
+|---------------------|------------------|
+| ufsatm (nimbus_update_path branch) | Update UPP submodule URL and branch for nimbus update path |
+| UPP (nimbus_update_path branch) | Update MODULEPATH for nco-core and crtm modules |
+| ufs-weather-model (nimbus_update_path branch) | Update Nimbus module path in regression testing script · Update MODULEPATH for Nimbus/Intel Classic environment · Update subproject commit reference for UFSATM |
+| GSI-ENKF (update_nimbus_path branch) | Update module file paths in gsi_nimbus.oneapi.lua for Nimbus compatibili… · Update module file paths in gsi_nimbus.oneapi.lua for compatibility with… · Update NCIO environment variables and adjust GSI binary source directory… |
+| GSI-utils (nimbus_path_update branch) | Fix MODULEPATH path in gsiutils_nimbus.oneapi.lua · Fix ncio_ROOT path handling for Nimbus installation |
+| gfs-utils (nimbus_path_update branch) | [feature/v17_nimbus] Nimbus build (#189) · Fix module path for Nimbus Spack stack in gfsutils_nimbus.intel.lua |
+| gfs-utils (nimbus_path_update0 branch) | Fix module path for stack_core in gfsutils_nimbus.intel.lua · Add additional module loads for dependencies in gfsutils_nimbus.intel.lu… |
+| global-workflow (bugfix/rocoto-product-sentinels branch) | Fix Rocoto product sentinel dependencies |
+| global-workflow (nimbus_ecflow_highres branch) | [port/gfs.v17_nimbus] Add Nimbus util_shared and AWIPS g2 workaround (#5… · [port/gfs.v17_nimbus] Fix Rocoto dependencies for atmospheric and gridde… · Add hpss_to_gcs.sh script for transferring data from HPSS to GCS and upd… |
+| global-workflow (nimbus_update_waveawips branch) | Update NIMBUS environment for waveawipsgridded step and add util_shared … · Refactor util_shared module loading in gw_run.nimbus.lua · Update util_shared setup in waveawipsbulls.sh and remove legacy module l… |
+| global-workflow (update_nimbus_paths branch) | [port/gfs.v17_nimbus] Add Nimbus util_shared and AWIPS g2 workaround (#5… · [port/gfs.v17_nimbus] Fix Rocoto dependencies for atmospheric and gridde… · Add hpss_to_gcs.sh script for transferring data from HPSS to GCS and upd… |
+| GDASApp (update_nimbus_path branch) | Update Nimbus module paths to reflect new directory structure · Update nimbus.intel.lua to include additional library loads and environm… · Update nimbus.intel.lua to change file paths for CRTM_FIX, GDASAPP_TESTD… |
+| GSI-Monitor (nimbus_update_path branch) | update MODULEPATH in nimbus modulefiles to correct file path |
+| UFS_UTILS (nimbus_update_path branch) | Update MODULEPATH for NIMBUS environment configurations · Add additional module loads for NIMBUS environment |
+
+
+### 💾 Work Summary
+Merged several important updates in the global-workflow repository, including fixes for Rocoto dependencies related to atmospheric and gridded-wave product tasks in PR [#5498](https://github.com/NOAA-EMC/global-workflow/pull/5498) and added Nimbus runtime support for the util_shared port in PR [#5496](https://github.com/NOAA-EMC/global-workflow/pull/5496). Continued work on the UPP repository by updating the MODULEPATH for NCO core and CRTM modules, which is currently open in PR [#1688](https://github.com/NOAA-EMC/UPP/pull/1688). In parallel, multiple branches focused on refining the Nimbus module paths and compatibility across various components, including updates for GSI and gfs-utils to ensure seamless integration with the Nimbus environment. Additionally, reviewed PR [#5496](https://github.com/NOAA-EMC/global-workflow/pull/5496) to provide feedback on the recent changes.
+
+---
+
 ## Week of 12/7/2026-12/11/2026
 _Automatically maintained log of weekly GitHub activity._
 
@@ -16,7 +51,6 @@ _Automatically maintained log of weekly GitHub activity._
 | global-workflow (gfs_utils_update branch) | [port/gfs.v17_nimbus] Update Scripts to RUN C96C48mx500_S2SW_cyc_gfs (#5… · [port/gfs.v17_nimbus] Add Nimbus support for GFS cycled testing (#5486) · Remove rdbfmsua.x and rdbfmsua.fd from the workflow execution list |
 | global-workflow (nimbus_half_cyc branch) | [port/gfs.v17_nimbus] Update Scripts to RUN C96C48mx500_S2SW_cyc_gfs (#5… · Update memory allocation for NIMBUS machine in config.resources · Set CRTM_FIX environment variable for GFS run on Nimbus |
 | global-workflow (nimbus_update_waveawips branch) | [port/gfs.v17_nimbus] Update Scripts to RUN C96C48mx500_S2SW_cyc_gfs (#5… · [port/gfs.v17_nimbus] Add Nimbus support for GFS cycled testing (#5486) · Add support for TOCGRIB2_STRIP_EXTRACT in waveawipsgridded step and upda… |
-
 
 ### 💾 Work Summary
 Merged updates to enhance Nimbus support for GFS cycled testing in the [global-workflow](https://github.com/NOAA-EMC/global-workflow/pull/5486), which included necessary configurations for host and environment settings. Continued refining scripts to facilitate the execution of the C96C48mx500_S2SW_cyc_gfs case on Nimbus, as outlined in PR [#5475](https://github.com/NOAA-EMC/global-workflow/pull/5475). In parallel, work progressed on the gfs-utils/nimbus_build branch to remove obsolete files and build logic associated with the rdbfmsua project, streamlining the codebase. Additionally, an issue was opened regarding a segmentation fault in NCEPLIBS-g2 related to the tocgrib2 functionality, documented in [#856](https://github.com/NOAA-EMC/NCEPLIBS-g2/issues/856). PRs were reviewed, including comments on [#5486](https://github.com/NOAA-EMC/global-workflow/pull/5486).
